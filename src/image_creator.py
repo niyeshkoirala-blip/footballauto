@@ -18,6 +18,8 @@ Layout (matches the "Post Design" mockup):
 """
 
 import os
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 from src.image_fetcher import fetch_story_image
@@ -47,6 +49,8 @@ RULE   = (46, 60, 82)      # navy + rgba(255,255,255,0.12)
 _FONT_DIR = os.path.join(os.path.dirname(__file__), "..", "fonts")
 DISPLAY   = os.path.join(_FONT_DIR, "Caprasimo-Regular.ttf")
 FIGTREE   = os.path.join(_FONT_DIR, "Figtree-Variable.ttf")
+FIXTURE_BACKGROUND = os.path.join(
+    os.path.dirname(__file__), "..", "assets", "fixture_background.jpg")
 
 _FALLBACK = [
     "/usr/share/fonts/truetype/lato/Lato-Black.ttf",
@@ -276,6 +280,228 @@ def create_post_image(
     # ponytail: no 36px corner radius — JPEG has no alpha and Facebook rounds
     # the post card itself. Add here only if we ever emit PNG.
     return canvas
+
+
+def create_fixture_schedule_image(
+    fixtures: list[dict],
+    schedule_date: str,
+    page_name: str = "PITCH SIDE NEWS",
+) -> Image.Image:
+    """Render one branded roundup graphic with every match over a stadium photo."""
+    if not fixtures:
+        raise ValueError("Cannot create a fixture schedule graphic with no matches.")
+
+    local_tz = ZoneInfo("Asia/Kathmandu")
+    width = WIDTH
+    margin = PAD_X
+    header_h = 250
+    footer_h = 100
+    min_row_h = 74
+    height = max(HEIGHT, header_h + len(fixtures) * min_row_h + footer_h)
+    footer_y = height - footer_h
+    available_h = footer_y - header_h
+    card_gap = 24
+    if len(fixtures) <= 8:
+        card_h = min(130, max(66,
+            (available_h - card_gap * (len(fixtures) - 1)) // len(fixtures)))
+        group_h = len(fixtures) * card_h + (len(fixtures) - 1) * card_gap
+        group_top = header_h + (available_h - group_h) // 2
+        slot_h = card_h + card_gap
+    else:
+        slot_h = available_h / len(fixtures)
+        card_h = min(130, max(66, int(slot_h - 12)))
+        group_top = header_h
+
+    if not os.path.isfile(FIXTURE_BACKGROUND):
+        raise RuntimeError(f"Fixture background image is missing: {FIXTURE_BACKGROUND}")
+    with Image.open(FIXTURE_BACKGROUND) as source:
+        background = source.convert("RGB")
+    scale = max(width / background.width, height / background.height)
+    resized = background.convert("RGB").resize(
+        (round(background.width * scale), round(background.height * scale)),
+        Image.Resampling.LANCZOS,
+    )
+    left = (resized.width - width) // 2
+    top = (resized.height - height) // 2
+    photo = resized.crop((left, top, left + width, top + height))
+    canvas = Image.blend(photo, Image.new("RGB", (width, height), NAVY), 0.45)
+    draw = ImageDraw.Draw(canvas)
+
+    # Simple graphic treatment keeps every matchup legible without unrelated stock photography.
+    draw.rectangle((0, 0, width, 14), fill=GREEN)
+    label_font = _body(20, "ExtraBold")
+    title_font = _display(62)
+    sub_font = _body(25, "SemiBold")
+    _draw_lines(draw, margin, 48, ["PITCH SIDE • FIXTURES"], label_font, 28, GREEN)
+    _draw_lines(draw, margin, 86, ["UPCOMING FIXTURES"], title_font, 72, WHITE)
+    day = datetime.strptime(schedule_date, "%Y-%m-%d").strftime("%A, %d %B %Y").upper()
+    _draw_lines(draw, margin, 172, [f"{day}  •  NEXT 24 HOURS  •  NEPAL TIME"],
+                sub_font, 34, BODY)
+    draw.line((margin, 222, width - margin, 222), fill=RULE, width=2)
+
+    schedule_day = datetime.strptime(schedule_date, "%Y-%m-%d").date()
+    comp_font = _body(18, "Bold")
+    for index, fixture in enumerate(fixtures):
+        if len(fixtures) <= 8:
+            y = group_top + index * slot_h
+        else:
+            slot_top = header_h + index * slot_h
+            y = round(slot_top + (slot_h - card_h) / 2)
+        card = (margin, y, width - margin, y + card_h)
+        draw.rounded_rectangle(card, radius=12, fill=(22, 43, 69))
+
+        kickoff = datetime.fromisoformat(fixture["kickoff"].replace("Z", "+00:00"))
+        local_kickoff = kickoff.astimezone(local_tz)
+        time_label = local_kickoff.strftime("%H:%M")
+        if local_kickoff.date() != schedule_day:
+            time_label = local_kickoff.strftime("%a %H:%M")
+        shown_time_font = _body(18 if len(time_label) > 5 else 23, "Bold")
+        _draw_lines(draw, margin + 16, y + 20, [time_label], shown_time_font, 32, GREEN)
+
+        text_x = margin + 145
+        text_w = width - margin - text_x - 18
+        text_top = y + max(4, (card_h - 58) // 2)
+        _draw_lines(draw, text_x, text_top, [fixture["category"].upper()],
+                    comp_font, 25, BODY)
+
+        matchup = f"{fixture['home']}  vs  {fixture['away']}"
+        size = 27
+        matchup_font = _body(size, "Bold")
+        while draw.textlength(matchup, font=matchup_font) > text_w and size > 18:
+            size -= 1
+            matchup_font = _body(size, "Bold")
+        _draw_lines(draw, text_x, text_top + 26, [matchup], matchup_font, 32, WHITE)
+
+    draw.line((margin, footer_y, width - margin, footer_y), fill=RULE, width=2)
+    brand_font = _display(28)
+    brand = page_name.upper()
+    brand_w = draw.textlength(brand, font=brand_font)
+    _draw_lines(draw, int((width - brand_w) / 2), footer_y + 30,
+                [brand], brand_font, 38, WHITE)
+    return canvas
+
+
+def create_result_scorecard(result: dict, page_name: str = "PITCH SIDE NEWS") -> Image.Image:
+    """Render a final-score card using the fixture stadium background and live team badges."""
+    width, height = WIDTH, HEIGHT
+    if not os.path.isfile(FIXTURE_BACKGROUND):
+        raise RuntimeError(f"Fixture background image is missing: {FIXTURE_BACKGROUND}")
+    with Image.open(FIXTURE_BACKGROUND) as source:
+        background = source.convert("RGB")
+    scale = max(width / background.width, height / background.height)
+    background = background.resize((round(background.width * scale), round(background.height * scale)),
+                                   Image.Resampling.LANCZOS)
+    left = (background.width - width) // 2
+    top = (background.height - height) // 2
+    canvas = Image.blend(background.crop((left, top, left + width, top + height)),
+                         Image.new("RGB", (width, height), NAVY), 0.48)
+    draw = ImageDraw.Draw(canvas)
+    draw.rectangle((0, 0, width, 15), fill=GREEN)
+    margin = 50
+    brand_font = _body(26, "ExtraBold")
+    title_font = _display(86)
+    comp_font = _body(34, "Bold")
+    score_font = _display(116)
+    detail_font = _body(30, "SemiBold")
+    _draw_lines(draw, margin, 52, [page_name.upper()], brand_font, 36, GREEN)
+    _draw_lines(draw, margin, 135, ["FULL TIME"], title_font, 98, WHITE)
+    competition_y = 252
+    if result.get("demo"):
+        sample_font = _body(20, "ExtraBold")
+        _draw_lines(draw, margin, 245, ["SAMPLE ONLY · NOT A REAL RESULT"],
+                    _body(24, "ExtraBold"), 32, GREEN)
+        competition_y = 285
+    _draw_lines(draw, margin, competition_y, [result["competition"].upper()], comp_font, 42, BODY)
+    venue = result.get("match_details", {}).get("venue", "")
+    venue_parts = [venue, result.get("match_details", {}).get("city", ""),
+                   result.get("match_details", {}).get("country", "")]
+    venue_label = " · ".join(part for part in venue_parts if part)
+    if venue_label:
+        venue_font = _body(28, "SemiBold")
+        while draw.textlength(venue_label, font=venue_font) > width - margin * 2 and venue_font.size > 16:
+            venue_font = _body(venue_font.size - 1, "SemiBold")
+        _draw_lines(draw, margin, competition_y + 42, [venue_label], venue_font, 34, WHITE)
+
+    # Translucent score panel keeps both short and long club names readable.
+    panel = (margin, 390, width - margin, 925)
+    draw.rounded_rectangle(panel, radius=22, fill=(13, 28, 50))
+    home, away = result["home"], result["away"]
+    _draw_team_badge(canvas, home.get("logo", ""), 300, 545, home.get("name", ""))
+    _draw_team_badge(canvas, away.get("logo", ""), 780, 545, away.get("name", ""))
+    label_font = _body(32, "Bold")
+    for team, x in ((home, 300), (away, 780)):
+        name = team["name"]
+        size = 35
+        font = _body(size, "Bold")
+        while draw.textlength(name, font=font) > 330 and size > 20:
+            size -= 1
+            font = _body(size, "Bold")
+        _draw_lines(draw, int(x - draw.textlength(name, font=font) / 2), 680,
+                    [name], font, 42, WHITE)
+    score_text = f"{home['score']}  –  {away['score']}"
+    score_w = draw.textlength(score_text, font=score_font)
+    _draw_lines(draw, int((width - score_w) / 2), 750, [score_text], score_font, 122, WHITE)
+
+    mode = result.get("status", "FT")
+    mode_label = {"PEN": "AFTER PENALTIES", "AET": "AFTER EXTRA TIME"}.get(mode, "FULL TIME")
+    mode_w = draw.textlength(mode_label, font=label_font)
+    _draw_lines(draw, int((width - mode_w) / 2), 865, [mode_label], label_font, 36, GREEN)
+
+    detail_y = 980
+    if mode == "PEN" and home.get("shootout") is not None and away.get("shootout") is not None:
+        pens = f"PENALTIES  {home['shootout']} – {away['shootout']}"
+        tw = draw.textlength(pens, font=detail_font)
+        _draw_lines(draw, int((width - tw) / 2), 920, [pens], detail_font, 40, GREEN)
+    halves = [home.get("halftime"), away.get("halftime")]
+    if all(value is not None for value in halves):
+        halftime = f"HALF TIME  {halves[0]} – {halves[1]}"
+        tw = draw.textlength(halftime, font=detail_font)
+        _draw_lines(draw, int((width - tw) / 2), detail_y, [halftime], detail_font, 40, BODY)
+        detail_y += 54
+    scorers = result.get("scorers") or []
+    if scorers:
+        scorer_font = _body(28, "SemiBold")
+        columns = (scorers[::2], scorers[1::2])
+        for col, entries in enumerate(columns):
+            x = 72 if col == 0 else 552
+            for row, line in enumerate(entries[:6]):
+                line = line.replace("⚽", "").replace("′", " min").strip()
+                while draw.textlength(line, font=scorer_font) > 445 and len(line) > 10:
+                    line = line[:-2] + "…"
+                _draw_lines(draw, x, detail_y + row * 38, [line], scorer_font, 36, WHITE)
+    draw.line((margin, 1280, width - margin, 1280), fill=RULE, width=2)
+    brand_w = draw.textlength(page_name.upper(), font=_display(28))
+    _draw_lines(draw, int((width - brand_w) / 2), 1290,
+                [page_name.upper()], _display(28), 38, WHITE)
+    return canvas
+
+
+def _draw_team_badge(canvas: Image.Image, url: str, center_x: int, center_y: int,
+                     team_name: str = "") -> None:
+    """Fetch and draw a team badge; use a neutral initial if the provider omits it."""
+    size = 132
+    badge = None
+    if url:
+        try:
+            import requests
+            from io import BytesIO
+            response = requests.get(url, timeout=12)
+            response.raise_for_status()
+            with Image.open(BytesIO(response.content)) as source:
+                badge = source.convert("RGBA")
+                badge.thumbnail((size - 12, size - 12), Image.Resampling.LANCZOS)
+        except Exception as exc:
+            print(f"  [result graphic] Could not load team badge: {exc}")
+    draw = ImageDraw.Draw(canvas)
+    draw.ellipse((center_x - size // 2, center_y - size // 2,
+                  center_x + size // 2, center_y + size // 2), fill=(245, 247, 250))
+    if badge:
+        canvas.paste(badge, (center_x - badge.width // 2, center_y - badge.height // 2), badge)
+    elif team_name:
+        initials = "".join(part[0] for part in team_name.split()[:2]).upper()
+        font = _body(38, "ExtraBold")
+        draw.text((center_x - draw.textlength(initials, font=font) / 2, center_y - 23),
+                  initials, font=font, fill=NAVY)
 
 
 def save_image(img: Image.Image, path: str) -> None:

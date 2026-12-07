@@ -28,11 +28,12 @@ load_dotenv()
 
 from src.news_fetcher      import (explain_story, fetch_news, same_event,
                                    score_story, is_priority_story)
-from src.match_fetcher     import fetch_matches
 from src.content_formatter import format_caption, format_image_brief
 from src.image_creator     import create_post_image, save_image
 from src.graph_poster      import post_photo, post_reel
 from src.reel_creator      import create_reel, select_song
+from src.fixture_schedule  import run_daily_fixture_schedule
+from src.result_publisher  import run_result_publisher
 from src.story_tracker     import (is_posted, mark_posted,
                                    telegram_was_notified,
                                    mark_telegram_notifications)
@@ -44,14 +45,8 @@ _STATE_COMMIT_LOCK = threading.Lock()
 
 
 def _gather(max_stories: int, rejected: list[dict] | None = None) -> list[dict]:
-    """RSS news plus imminent kick-offs and fresh full-times. Both sources
-    yield the same story shape, so everything downstream is unchanged. One
-    reader, again so --preview cannot disagree with run()."""
-    news    = fetch_news(max_stories=max_stories, rejected=rejected)
-    matches = fetch_matches()
-    if matches:
-        print(f"    +{len(matches)} live fixture/result card(s).")
-    return news + matches
+    """RSS news; fixture roundups and final scores have their own publishers."""
+    return fetch_news(max_stories=max_stories, rejected=rejected)
 
 
 def _send_telegram_decisions(decisions: list[dict]) -> bool:
@@ -208,7 +203,7 @@ def run(dry_run: bool = False) -> int:
         return 0
 
     # BBC articles no longer need a high keyword score to post. Keep the
-    # existing score gate for generated fixture/result cards, which are not
+    # existing score gate for generated result cards, which are not
     # RSS articles, and drain larger backlogs over successive polls.
     shortlist = [
         story for story in new_stories
@@ -285,6 +280,8 @@ def _commit_state() -> None:
         os.system(  # ponytail: best-effort; workflow final commit is the backstop
             "git add posted_stories.json && "
             "if [ -f question_of_day.json ]; then git add question_of_day.json; fi && "
+            "if [ -f daily_fixtures.json ]; then git add daily_fixtures.json; fi && "
+            "if [ -f match_results.json ]; then git add match_results.json; fi && "
             'git -c user.name="github-actions[bot]" '
             '-c user.email="github-actions[bot]@users.noreply.github.com" '
             'commit -m "chore: update bot state [skip ci]" && '
@@ -292,8 +289,8 @@ def _commit_state() -> None:
         )
 
 
-def _question_scheduler(stop_at: float, poll_seconds: int) -> None:
-    """Check QOTD independently so a long news batch cannot delay 05:00."""
+def _scheduled_posts_scheduler(stop_at: float, poll_seconds: int) -> None:
+    """Check daily QOTD and fixture jobs independently from the news queue."""
     poll_seconds = max(1, poll_seconds)
     while time.time() < stop_at:
         try:
@@ -301,6 +298,16 @@ def _question_scheduler(stop_at: float, poll_seconds: int) -> None:
                 _commit_state()
         except Exception as exc:
             print(f"❌  Question of the Day error: {exc}")
+        try:
+            if run_daily_fixture_schedule():
+                _commit_state()
+        except Exception as exc:
+            print(f"❌  Daily fixture schedule error: {exc}")
+        try:
+            if run_result_publisher():
+                _commit_state()
+        except Exception as exc:
+            print(f"❌  Match result publisher error: {exc}")
         time.sleep(min(poll_seconds, max(1, stop_at - time.time())))
 
 
@@ -314,9 +321,9 @@ def daemon() -> None:
     stop_at = start + max_min * 60
 
     threading.Thread(
-        target=_question_scheduler,
+        target=_scheduled_posts_scheduler,
         args=(stop_at, poll),
-        name="question-of-the-day",
+        name="daily-scheduled-posts",
         daemon=True,
     ).start()
 

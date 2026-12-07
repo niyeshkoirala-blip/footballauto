@@ -44,7 +44,7 @@ in BBC's rolling RSS feed are skipped without one alert per stale article.
 
 ---
 
-## What you need (all free)
+## Whatgi you need (all free)
 
 | Service | What for | Link |
 |---------|----------|------|
@@ -128,6 +128,8 @@ TELEGRAM_CHAT_ID=123456789
 |---|---|---|
 | `FB_PAGE_ID` | — | **Required.** Facebook Page ID |
 | `FB_PAGE_ACCESS_TOKEN` | — | **Required.** Page token with content publishing access |
+| `IG_USER_ID` | — | Optional; otherwise discovered from the linked Facebook Page |
+| `IG_ACCESS_TOKEN` | — | Optional; defaults to the Page token, which needs Instagram publishing access |
 | `GRAPH_API_VERSION` | `v27.0` | Graph API version |
 | `PEXELS_API_KEY` | — | **Required.** Fallback photo search |
 | `GROQ_API_KEY` | — | **Required for Question of the Day**; also writes AI captions |
@@ -145,6 +147,25 @@ appear on a generic football crowd image and matching Reel; neither visual searc
 image text receives the answer. The answer is appended to both captions and posted in a
 comment on both the photo and Reel. Progress is saved in `question_of_day.json` so a
 retry can resume after a partial Meta publish without posting the same item twice.
+
+The daemon snapshots fixtures from the configured leagues at **07:30 Asia/Kathmandu**,
+collecting matches scheduled in the following 24 hours. It stores the snapshot in
+`daily_fixtures.json` and publishes one combined fixture graphic and caption at
+**08:00 Asia/Kathmandu**. A separate 24/7 results worker watches every fixture in
+those snapshots, publishes confirmed FT/AET/penalty scorecards to Facebook, then
+publishes the same image to Instagram when `IG_USER_ID` and publishing access are
+configured. Each platform has its own retry record in `match_results.json`; postponed,
+cancelled and abandoned matches are recorded without a final-score post. The result
+graphic uses the project football background, team badges, score, half-time score when
+the feed supplies it, and goal scorers when ESPN's match summary provides them.
+The first result check runs 3 hours 15 minutes after scheduled kickoff. If the provider
+has not confirmed the final score yet, it retries every 15 minutes; it makes one
+additional check 24 hours after publication for a possible provider correction.
+For Instagram, the Meta app/token also needs `instagram_basic` and
+`instagram_content_publish` for the Facebook Login flow. Meta fetches the image from
+its public URL, so the worker publishes to Facebook first and passes that image URL
+to Instagram. Add optional Instagram overrides as GitHub Actions secrets if your
+Page token cannot publish to the linked account.
 
 To enable Telegram, create a bot with [@BotFather](https://t.me/BotFather), send
 it `/start` (or add it to a group and send a message there), then set its token

@@ -1,0 +1,71 @@
+{
+  "source": "ESPN scoreboard API",
+  "timezone": "Asia/Kathmandu",
+  "window_start": "2026-12-08T07:30:00+05:45",
+  "window_end": "2026-12-09T07:30:00+05:45",
+  "fixtures": [
+    {
+      "id": "401915290",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam"
+    },
+    {
+      "id": "401915372",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "home": "Villarreal",
+      "away": "Sabah FK"
+    },
+    {
+      "id": "401915289",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "AEK Athens",
+      "away": "Galatasaray"
+    },
+    {
+      "id": "401915288",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "AS Roma",
+      "away": "Sporting CP"
+    },
+    {
+      "id": "401915286",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain"
+    },
+    {
+      "id": "401915285",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Manchester City"
+    },
+    {
+      "id": "401915284",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague"
+    },
+    {
+      "id": "401915371",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig"
+    },
+    {
+      "id": "401915287",
+      "category": "Champions League",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "home": "Napoli",
+      "away": "Club Brugge"
+    }
+  ]
+}

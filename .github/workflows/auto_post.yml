@@ -49,6 +49,8 @@ jobs:
         env:
           FB_PAGE_ID:             ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN:   ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID:             ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN:        ${{ secrets.IG_ACCESS_TOKEN }}
           GRAPH_API_VERSION:      "v27.0"
           PEXELS_API_KEY:         ${{ secrets.PEXELS_API_KEY }}
           GROQ_API_KEY:           ${{ secrets.GROQ_API_KEY }}
@@ -70,6 +72,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add posted_stories.json
           if [ -f question_of_day.json ]; then git add question_of_day.json; fi
+          if [ -f daily_fixtures.json ]; then git add daily_fixtures.json; fi
+          if [ -f match_results.json ]; then git add match_results.json; fi
           git diff --staged --quiet || git commit -m "chore: update posted stories [skip ci]"
           git push
 

@@ -1,0 +1,537 @@
+{
+  "id": "401882781",
+  "league": "esp.1",
+  "competition": "La Liga",
+  "kickoff": "2026-12-06T13:00Z",
+  "status": "FT",
+  "home": {
+    "name": "Osasuna",
+    "score": 2,
+    "halftime": 1,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "shootout": null
+  },
+  "away": {
+    "name": "Elche",
+    "score": 0,
+    "halftime": 0,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "shootout": null
+  },
+  "scorers": [
+    "⚽ Aimar Oroz 3' (assist: Raúl Moro)",
+    "⚽ Ante Budimir 50'"
+  ],
+  "match_details": {
+    "venue": "El Sadar",
+    "city": "Pamplona",
+    "country": "Spain",
+    "attendance": 18712,
+    "events": [
+      {
+        "minute": "3'",
+        "type": "Goal",
+        "text": "⚽ Aimar Oroz (assist Raúl Moro)"
+      },
+      {
+        "minute": "20'",
+        "type": "Yellow Card",
+        "text": "🟨 Javi Morcillo (Elche)"
+      },
+      {
+        "minute": "33'",
+        "type": "Yellow Card",
+        "text": "🟨 Lucas Torró (Osasuna)"
+      },
+      {
+        "minute": "45'",
+        "type": "Substitution",
+        "text": "🔁 Osasuna. Iker Muñoz for Lucas Torró"
+      },
+      {
+        "minute": "50'",
+        "type": "Penalty - Scored",
+        "text": "⚽ Ante Budimir (penalty)"
+      },
+      {
+        "minute": "59'",
+        "type": "Substitution",
+        "text": "🔁 Elche. Thomas Lemar for Javi Morcillo"
+      },
+      {
+        "minute": "59'",
+        "type": "Substitution",
+        "text": "🔁 Elche. Grady Diangana for Lucas Cepeda"
+      },
+      {
+        "minute": "73'",
+        "type": "Substitution",
+        "text": "🔁 Osasuna. Romain Del Castillo for Rubén García"
+      },
+      {
+        "minute": "73'",
+        "type": "Substitution",
+        "text": "🔁 Elche. Ezequiel Ponce for Martim Neto"
+      },
+      {
+        "minute": "73'",
+        "type": "Substitution",
+        "text": "🔁 Osasuna. Raúl García for Ante Budimir"
+      },
+      {
+        "minute": "80'",
+        "type": "Substitution",
+        "text": "🔁 Osasuna. Kike Barja for Raúl Moro"
+      },
+      {
+        "minute": "83'",
+        "type": "Substitution",
+        "text": "🔁 Elche. Marc Aguado for Gonzalo Villar"
+      },
+      {
+        "minute": "83'",
+        "type": "Substitution",
+        "text": "🔁 Elche. Josan for Federico Redondo"
+      },
+      {
+        "minute": "86'",
+        "type": "Substitution",
+        "text": "🔁 Osasuna. Asier Osambela for Aimar Oroz"
+      }
+    ],
+    "team_stats": {
+      "home": [
+        {
+          "name": "foulsCommitted",
+          "label": "Fouls",
+          "value": "15",
+          "raw": "15"
+        },
+        {
+          "name": "yellowCards",
+          "label": "Yellow Cards",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "redCards",
+          "label": "Red Cards",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "offsides",
+          "label": "Offsides",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "wonCorners",
+          "label": "Corner Kicks",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "saves",
+          "label": "Saves",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "possessionPct",
+          "label": "Possession",
+          "value": "28.6",
+          "raw": "28.6"
+        },
+        {
+          "name": "totalShots",
+          "label": "SHOTS",
+          "value": "11",
+          "raw": "11"
+        },
+        {
+          "name": "shotsOnTarget",
+          "label": "ON GOAL",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "shotPct",
+          "label": "On Target %",
+          "value": "0.4",
+          "raw": "0.4"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "label": "Penalty Goals",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "penaltyKickShots",
+          "label": "Penalty Kicks Taken",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "accuratePasses",
+          "label": "Accurate Passes",
+          "value": "181",
+          "raw": "181"
+        },
+        {
+          "name": "totalPasses",
+          "label": "Passes",
+          "value": "243",
+          "raw": "243"
+        },
+        {
+          "name": "passPct",
+          "label": "Pass Completion %",
+          "value": "0.7",
+          "raw": "0.7"
+        },
+        {
+          "name": "accurateCrosses",
+          "label": "Accurate Crosses",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "totalCrosses",
+          "label": "Crosses",
+          "value": "15",
+          "raw": "15"
+        },
+        {
+          "name": "crossPct",
+          "label": "Cross %",
+          "value": "0.3",
+          "raw": "0.3"
+        },
+        {
+          "name": "totalLongBalls",
+          "label": "Long Balls",
+          "value": "40",
+          "raw": "40"
+        },
+        {
+          "name": "accurateLongBalls",
+          "label": "Accurate Long Balls",
+          "value": "18",
+          "raw": "18"
+        },
+        {
+          "name": "longballPct",
+          "label": "Long Balls %",
+          "value": "0.5",
+          "raw": "0.5"
+        },
+        {
+          "name": "blockedShots",
+          "label": "Blocked Shots",
+          "value": "2",
+          "raw": "2"
+        },
+        {
+          "name": "effectiveTackles",
+          "label": "Effective Tackles",
+          "value": "6",
+          "raw": "6"
+        },
+        {
+          "name": "totalTackles",
+          "label": "Tackles",
+          "value": "10",
+          "raw": "10"
+        },
+        {
+          "name": "tacklePct",
+          "label": "Tackle %",
+          "value": "0.6",
+          "raw": "0.6"
+        },
+        {
+          "name": "interceptions",
+          "label": "Interceptions",
+          "value": "10",
+          "raw": "10"
+        },
+        {
+          "name": "effectiveClearance",
+          "label": "Effective Clearances",
+          "value": "30",
+          "raw": "30"
+        },
+        {
+          "name": "totalClearance",
+          "label": "Clearances",
+          "value": "30",
+          "raw": "30"
+        }
+      ],
+      "away": [
+        {
+          "name": "foulsCommitted",
+          "label": "Fouls",
+          "value": "12",
+          "raw": "12"
+        },
+        {
+          "name": "yellowCards",
+          "label": "Yellow Cards",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "redCards",
+          "label": "Red Cards",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "offsides",
+          "label": "Offsides",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "wonCorners",
+          "label": "Corner Kicks",
+          "value": "11",
+          "raw": "11"
+        },
+        {
+          "name": "saves",
+          "label": "Saves",
+          "value": "2",
+          "raw": "2"
+        },
+        {
+          "name": "possessionPct",
+          "label": "Possession",
+          "value": "71.4",
+          "raw": "71.4"
+        },
+        {
+          "name": "totalShots",
+          "label": "SHOTS",
+          "value": "15",
+          "raw": "15"
+        },
+        {
+          "name": "shotsOnTarget",
+          "label": "ON GOAL",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "shotPct",
+          "label": "On Target %",
+          "value": "0.3",
+          "raw": "0.3"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "label": "Penalty Goals",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "penaltyKickShots",
+          "label": "Penalty Kicks Taken",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "accuratePasses",
+          "label": "Accurate Passes",
+          "value": "557",
+          "raw": "557"
+        },
+        {
+          "name": "totalPasses",
+          "label": "Passes",
+          "value": "619",
+          "raw": "619"
+        },
+        {
+          "name": "passPct",
+          "label": "Pass Completion %",
+          "value": "0.9",
+          "raw": "0.9"
+        },
+        {
+          "name": "accurateCrosses",
+          "label": "Accurate Crosses",
+          "value": "5",
+          "raw": "5"
+        },
+        {
+          "name": "totalCrosses",
+          "label": "Crosses",
+          "value": "33",
+          "raw": "33"
+        },
+        {
+          "name": "crossPct",
+          "label": "Cross %",
+          "value": "0.2",
+          "raw": "0.2"
+        },
+        {
+          "name": "totalLongBalls",
+          "label": "Long Balls",
+          "value": "43",
+          "raw": "43"
+        },
+        {
+          "name": "accurateLongBalls",
+          "label": "Accurate Long Balls",
+          "value": "26",
+          "raw": "26"
+        },
+        {
+          "name": "longballPct",
+          "label": "Long Balls %",
+          "value": "0.6",
+          "raw": "0.6"
+        },
+        {
+          "name": "blockedShots",
+          "label": "Blocked Shots",
+          "value": "2",
+          "raw": "2"
+        },
+        {
+          "name": "effectiveTackles",
+          "label": "Effective Tackles",
+          "value": "5",
+          "raw": "5"
+        },
+        {
+          "name": "totalTackles",
+          "label": "Tackles",
+          "value": "14",
+          "raw": "14"
+        },
+        {
+          "name": "tacklePct",
+          "label": "Tackle %",
+          "value": "0.4",
+          "raw": "0.4"
+        },
+        {
+          "name": "interceptions",
+          "label": "Interceptions",
+          "value": "7",
+          "raw": "7"
+        },
+        {
+          "name": "effectiveClearance",
+          "label": "Effective Clearances",
+          "value": "16",
+          "raw": "16"
+        },
+        {
+          "name": "totalClearance",
+          "label": "Clearances",
+          "value": "16",
+          "raw": "16"
+        }
+      ]
+    },
+    "lineups": {
+      "home": {
+        "team": "Osasuna",
+        "formation": "4-2-3-1",
+        "starters": [
+          "Sergio Herrera",
+          "Alejandro Catena",
+          "Enzo Boyomo",
+          "Diego Rico",
+          "Valentin Rosier",
+          "Aimar Oroz",
+          "Lucas Torró",
+          "Jon Moncayola",
+          "Ante Budimir",
+          "Raúl Moro",
+          "Rubén García"
+        ]
+      },
+      "away": {
+        "team": "Elche",
+        "formation": "4-3-3",
+        "starters": [
+          "Matías Dituro",
+          "Víctor Chust",
+          "Federico Redondo",
+          "Roy Revivo",
+          "Buba Sangaré",
+          "Javier Morcillo",
+          "Martim Neto",
+          "Gonzalo Villar",
+          "Fer Niño",
+          "Germán Valera",
+          "Lucas Cepeda"
+        ]
+      }
+    },
+    "player_leaders": [
+      {
+        "team": "Osasuna",
+        "leaders": [
+          {
+            "category": "Total Shots",
+            "player": "Aimar Oroz",
+            "value": "2"
+          },
+          {
+            "category": "Accurate Passes",
+            "player": "Alejandro Catena",
+            "value": "29"
+          },
+          {
+            "category": "Defensive Interventions",
+            "player": "Jon Moncayola",
+            "value": "11"
+          },
+          {
+            "category": "Saves",
+            "player": "Sergio Herrera",
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "team": "Elche",
+        "leaders": [
+          {
+            "category": "Total Shots",
+            "player": "Roy Revivo",
+            "value": "3"
+          },
+          {
+            "category": "Accurate Passes",
+            "player": "Víctor Chust",
+            "value": "95"
+          },
+          {
+            "category": "Defensive Interventions",
+            "player": "Víctor Chust",
+            "value": "11"
+          },
+          {
+            "category": "Saves",
+            "player": "Matías Dituro",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "broadcasts": [
+      "ESPN Deportes",
+      "ESPN+"
+    ]
+  }
+}

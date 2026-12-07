@@ -1,0 +1,25 @@
+{
+  "id": "401915285",
+  "competition": "Champions League",
+  "status": "FT",
+  "demo": true,
+  "home": {
+    "name": "Barcelona",
+    "score": 2,
+    "halftime": 1,
+    "logo": "",
+    "shootout": null
+  },
+  "away": {
+    "name": "Manchester City",
+    "score": 1,
+    "halftime": 0,
+    "logo": "",
+    "shootout": null
+  },
+  "scorers": [
+    "⚽ Sample Player A · 23 min",
+    "⚽ Sample Player B · 57 min",
+    "⚽ Sample Player C · 78 min"
+  ]
+}

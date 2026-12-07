@@ -55,6 +55,75 @@ def post_photo(caption: str, image) -> str:
     return result.get("post_id") or result["id"]
 
 
+def get_public_photo_url(photo_id: str) -> str:
+    """Resolve a Facebook photo node to the public CDN image URL Instagram can fetch."""
+    page_id, token, version = _creds()
+    photo = _check(requests.get(
+        f"{GRAPH}/{version}/{photo_id}",
+        params={"fields": "images", "access_token": token}, timeout=30,
+    ), "result photo URL")
+    images = photo.get("images") or []
+    return images[0].get("source", "") if images else ""
+
+
+def post_result_facebook(caption: str, image) -> tuple[str, str, str]:
+    """Publish a result card and return (Page post ID, public image URL, photo ID)."""
+    from io import BytesIO
+    page_id, token, version = _creds()
+    buffer = BytesIO()
+    image.save(buffer, format="JPEG", quality=90, optimize=True)
+    result = _check(requests.post(
+        f"{GRAPH}/{version}/{page_id}/photos",
+        data={"caption": caption, "published": "true", "access_token": token},
+        files={"source": ("match_result.jpg", buffer.getvalue(), "image/jpeg")},
+        timeout=120,
+    ), "result photo")
+    photo_id = result["id"]
+    post_id = result.get("post_id") or photo_id
+    image_url = ""
+    try:
+        image_url = get_public_photo_url(photo_id)
+    except Exception as exc:
+        print(f"  [Instagram] Facebook post succeeded; could not fetch its image URL yet: {exc}")
+    return str(post_id), image_url, str(photo_id)
+
+
+def post_result_instagram(caption: str, image_url: str) -> str:
+    """Publish a JPEG URL to the linked Instagram professional account."""
+    ig_user_id = os.getenv("IG_USER_ID", "").strip()
+    page_id, page_token, version = _creds()
+    token = os.getenv("IG_ACCESS_TOKEN", "").strip() or page_token
+    if not ig_user_id:
+        page = _check(requests.get(
+            f"{GRAPH}/{version}/{page_id}",
+            params={"fields": "instagram_business_account", "access_token": page_token},
+            timeout=30,
+        ), "linked Instagram account lookup")
+        ig_user_id = str((page.get("instagram_business_account") or {}).get("id", ""))
+    if not ig_user_id:
+        raise RuntimeError("No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.")
+    created = _check(requests.post(
+        f"{GRAPH}/{version}/{ig_user_id}/media",
+        data={"image_url": image_url, "caption": caption, "access_token": token},
+        timeout=60,
+    ), "Instagram media container")
+    published = _check(requests.post(
+        f"{GRAPH}/{version}/{ig_user_id}/media_publish",
+        data={"creation_id": created["id"], "access_token": token},
+        timeout=90,
+    ), "Instagram result publish")
+    return str(published["id"])
+
+
+def update_facebook_post_caption(post_id: str, caption: str) -> None:
+    """Update the text of an existing Page post after the provider corrects a result."""
+    _, token, version = _creds()
+    _check(requests.post(
+        f"{GRAPH}/{version}/{post_id}",
+        data={"message": caption, "access_token": token}, timeout=45,
+    ), "corrected result caption")
+
+
 def post_reel(caption: str, video_path: str) -> str:
     """Publish video_path as a Reel on the page. Returns the video id."""
     page_id, token, version = _creds()
