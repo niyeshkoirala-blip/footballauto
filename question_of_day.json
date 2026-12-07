@@ -142,12 +142,14 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 1,
+  "next_index": 2,
   "seen": [
-    "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5"
+    "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
+    "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478"
   ],
   "used_fact_keys": [
-    "Hakan_Sukur_fastest_hat_trick"
+    "Hakan_Sukur_fastest_hat_trick",
+    "Real_Madrid_first_Euro_Cup"
   ],
   "days": {
     "2026-12-07": {
@@ -163,6 +165,21 @@
       "photo_id": "1205292719333556_122134969677378089",
       "photo_comment_done": true,
       "reel_id": "1217740613911860",
+      "reel_comment_done": true
+    },
+    "2026-12-08": {
+      "question": {
+        "question": "Which club won the first European Cup in 1955?",
+        "answer": "Real Madrid",
+        "fact_key": "Real_Madrid_first_Euro_Cup",
+        "source_url": "https://www.uefa.com/uefachampionsleague/history/seasons/1955/",
+        "fingerprint": "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478"
+      },
+      "caption_copy": "Witness the stadium’s finest showcase of trivia bravado—fans ready to claim the crown of confidence, one question at a time.",
+      "image_brief": "Witness the stadium’s finest showcase of trivia bravado—fans ready to claim the crown...",
+      "photo_id": "1205292719333556_122135060835378089",
+      "photo_comment_done": true,
+      "reel_id": "1867160257842040",
       "reel_comment_done": true
     }
   }
