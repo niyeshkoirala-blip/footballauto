@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "days": {
+    "2026-12-07": {
+      "window_start": "2026-12-07T07:30:00+05:45",
+      "window_end": "2026-12-08T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401875011",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-07T17:30:00+00:00",
+          "home": "Venezia",
+          "away": "Sassuolo"
+        },
+        {
+          "id": "401875107",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-07T19:45:00+00:00",
+          "home": "Fiorentina",
+          "away": "Cagliari"
+        },
+        {
+          "id": "401882778",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-07T20:00:00+00:00",
+          "home": "Sevilla",
+          "away": "Málaga"
+        }
+      ],
+      "status": "published",
+      "post_id": "1205292719333556_122134992153378089",
+      "published_at": "2026-12-07T16:19:20.355946+05:45"
+    }
+  }
+}
