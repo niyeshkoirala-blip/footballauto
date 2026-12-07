@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "matches": {
+    "401875011": {
+      "fixture": {
+        "id": "401875011",
+        "league": "ita.1",
+        "category": "Serie A",
+        "kickoff": "2026-12-07T17:30:00+00:00",
+        "home": "Venezia",
+        "away": "Sassuolo"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-07T10:34:28.751907+00:00",
+      "next_result_check_at": "2026-12-07T20:45:00+00:00"
+    },
+    "401875107": {
+      "fixture": {
+        "id": "401875107",
+        "league": "ita.1",
+        "category": "Serie A",
+        "kickoff": "2026-12-07T19:45:00+00:00",
+        "home": "Fiorentina",
+        "away": "Cagliari"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-07T10:34:28.751907+00:00",
+      "next_result_check_at": "2026-12-07T23:00:00+00:00"
+    },
+    "401882778": {
+      "fixture": {
+        "id": "401882778",
+        "league": "esp.1",
+        "category": "La Liga",
+        "kickoff": "2026-12-07T20:00:00+00:00",
+        "home": "Sevilla",
+        "away": "Málaga"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-07T10:34:28.751907+00:00",
+      "next_result_check_at": "2026-12-07T23:15:00+00:00"
+    }
+  }
+}
