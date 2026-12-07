@@ -2,7 +2,7 @@
 Fixtures and results from ESPN's public scoreboard API.
 
 Returns story dicts in the *same shape* as news_fetcher.fetch_news(), so they
-ride the existing dedup → image → caption → webhook pipeline untouched.
+ride the existing dedup → image → caption → Meta publishing pipeline untouched.
 
 Two kinds, each gated by a time window rather than by keyword score — a match
 is newsworthy because of when it is, not because of what words are in it:

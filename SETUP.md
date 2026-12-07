@@ -1,41 +1,46 @@
 # Setup Guide — Automatic Football Facebook Page Bot
 
-Everything is **100% free**. No Facebook Developer account, no browser automation.
+The bot publishes directly to a Facebook Page through Meta's Graph API. You need
+a Meta developer app and a Page access token.
 
 ---
 
 ## What the bot does
 
-A daemon polls **BBC Sport football** once a minute. When a story appears that is
-both **new** (published in the last 30 minutes) and **significant enough**
-(keyword score ≥ 50), it builds a branded image and posts it to your Facebook
-Page through a Make.com webhook — typically within a minute of the story landing
-in the feed.
+A daemon polls **BBC Sport football** every 30 seconds. Each new item that is
+football-related, postable, within the 30-minute freshness window, and not a
+duplicate is queued for the Facebook Page. Its score orders items with the same
+publication time; it no longer blocks lower-scoring news.
+Stories naming major clubs from the top five leagues or national teams are
+prioritized ahead of other new items, even if another story is slightly newer.
+This check matches whole club/country names in the headline and summary against
+the maintained `_MAJOR_TEAMS` list in `src/news_fetcher.py`; it does not query
+live league tables or national rankings.
 
 ```
-BBC RSS ──poll 60s──▶ filter ──▶ image + caption ──▶ Make.com ──▶ Facebook Page
+BBC RSS ──poll 30s──▶ filter ──▶ image + caption ──▶ Meta Graph API ──▶ Facebook Page
                         │
                         ├─ published < 30 min ago?
                         ├─ actually football?
-                        ├─ score ≥ BREAKING_THRESHOLD?
+                        ├─ postable content?
                         ├─ not already posted / not a retelling?
-                        └─ daily budget left?
+                        └─ no daily post cap
 ```
 
-Every story that clears the filter in a given poll is queued, so two stories
-landing in the same minute both go out (spaced 25–35 s apart).
-
-Volume is bounded at both ends: **at least 4 posts/day** (if the bot falls
-behind pace the score threshold is lowered in proportion to the shortfall, but
-never below `RELAX_FLOOR_PCT`% of `BREAKING_THRESHOLD` — 80% by default, so a
-relaxed run still refuses filler) and **at most 12/day**. In practice BBC
-supplies ~12 qualifying stories/day, so the relaxation does engage.
+Up to 20 new stories are handled per pass, newest first, with no added wait
+between stories. Each photo is published first, followed by its matching Reel;
+upload and video processing time still affect when later stories finish.
 
 Each post is a branded 1080×1350 image with the headline overlaid, plus an
 AI-written caption (hook, context, fan question, hashtags, source credit).
 After the normal post is confirmed, the same image and exact caption are made
-into a 10-second Reel and published through the Reel webhook. A failed Reel
+into a 10-second Reel and published through the Graph API. A failed Reel
 never removes or retries the successful normal post.
+
+If Telegram credentials are configured, each new RSS item is reported once in
+a compact decision digest: ✅ approved items are queued for Facebook, while ❌
+rejected new items include the filter reason and source link. Old items retained
+in BBC's rolling RSS feed are skipped without one alert per stale article.
 
 ---
 
@@ -43,41 +48,32 @@ never removes or retries the successful normal post.
 
 | Service | What for | Link |
 |---------|----------|------|
-| **Make.com** | Posts to your Facebook Page | make.com |
+| **Meta Developer app** | Facebook Page publishing access | developers.facebook.com |
 | **Pexels** | Fallback background photos | pexels.com/api |
 | **Groq** *(optional)* | AI-written captions via Llama 3.1 | console.groq.com |
+| **Telegram Bot** *(optional)* | Approved/rejected story notifications | t.me/BotFather |
 | **GitHub** | Free hosting + 24/7 scheduler | github.com |
 
 ---
 
-## Step 1 — Set up the Make.com webhook
+## Step 1 — Create a Meta app and Page access token
 
-This is how posts reach Facebook. It is **required** — the bot exits at startup
-without it.
+1. Create an app at [Meta for Developers](https://developers.facebook.com/) and
+   add the Facebook Login product.
+2. Make sure your Facebook account has the Page task that allows creating
+   content. The app needs `pages_manage_posts`, `pages_read_engagement`,
+   `pages_show_list`, and `pages_manage_engagement` for the answer comment. The
+   person authorizing the app needs the Page's `CREATE_CONTENT` task.
+3. Run `.venv-meta/bin/python get_token.py`, then open Graph API Explorer,
+   select your app, and generate a user token with `pages_show_list`,
+   `pages_read_engagement`, `pages_manage_posts`, and
+   `pages_manage_engagement`. Paste that token into the script and select your
+   Page. It saves `FB_PAGE_ID` and
+   `FB_PAGE_ACCESS_TOKEN` in `.env`.
+4. For a production app or Pages you don't own/manage as an app developer, Meta
+   may require app review and Advanced Access for the requested permissions.
 
-1. Sign up at **make.com** (free tier: 1,000 operations/month)
-2. Create a new scenario
-3. First module: **Webhooks → Custom webhook** → Add → copy the URL
-4. Second module: **Facebook Pages → Create a Post**, connected to your Page
-5. Map the fields:
-
-   | Facebook field | Value |
-   |---|---|
-   | Message | `{{1.message}}` |
-   | Photo | `{{1.photo}}` *(the binary file, not a URL)* |
-
-6. Set the scenario schedule to **Immediately** — on an interval it will batch
-   your posts and nothing above will feel instant
-7. Turn the scenario **ON**
-
-> **More than 1,000 posts/month?** `MAKE_WEBHOOK_URL` accepts several
-> comma-separated URLs, one per free Make account. Each post picks one at random
-> and falls through to the others on a hard error, so five accounts give roughly
-> 5× the quota.
-
-> **Watch out:** Make returns HTTP 200 even when an account is out of
-> operations, so an exhausted account looks like success and the post silently
-> disappears. Rotation only protects against hard errors, not quota exhaustion.
+Keep the Page token private. The bot uses it for both photo posts and Reels.
 
 ---
 
@@ -111,33 +107,50 @@ nano .env
 ```
 
 ```
-# Required
-MAKE_WEBHOOK_URL=https://hook.eu2.make.com/xxxxxxxx
-PEXELS_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxx
+# Required Meta Page credentials
+FB_PAGE_ID=123456789
+FB_PAGE_ACCESS_TOKEN=EA...
+GRAPH_API_VERSION=v27.0
 
-# Required for post-matched Reels
-MAKE_REEL_WEBHOOK_URL=https://hook.../reel-a,https://hook.../reel-b
+# Required image fallback
+PEXELS_API_KEY=xxxxxxxxxxxxxxxxxxxxxxxx
 
 # Optional
 GROQ_API_KEY=gsk_xxxxx...
 PAGE_NAME=FOOTBALL NEWS
+TELEGRAM_BOT_TOKEN=123456:abc...
+TELEGRAM_CHAT_ID=123456789
 ```
 
 ### All settings
 
 | Variable | Default | What it does |
 |---|---|---|
-| `MAKE_WEBHOOK_URL` | — | **Required.** One or more comma-separated Make webhook URLs |
+| `FB_PAGE_ID` | — | **Required.** Facebook Page ID |
+| `FB_PAGE_ACCESS_TOKEN` | — | **Required.** Page token with content publishing access |
+| `GRAPH_API_VERSION` | `v27.0` | Graph API version |
 | `PEXELS_API_KEY` | — | **Required.** Fallback photo search |
-| `GROQ_API_KEY` | — | AI captions; falls back to RSS text if unset |
+| `GROQ_API_KEY` | — | **Required for Question of the Day**; also writes AI captions and Reel mood |
+| `TELEGRAM_BOT_TOKEN` | — | Optional Telegram bot token for status notifications |
+| `TELEGRAM_CHAT_ID` | — | Optional personal or group chat receiving status digests |
 | `PAGE_NAME` | `FOOTBALL NEWS` | Branding printed on the image |
-| `BREAKING_THRESHOLD` | `50` | Score a story must reach to post |
 | `MAX_AGE_MINUTES` | `30` | How new a story must be. This is the freshness gate |
-| `MIN_POSTS_PER_DAY` | `10` | Floor — threshold relaxes if behind pace |
-| `MAX_POSTS_PER_DAY` | `60` | Hard daily cap, survives across runs |
-| `POLL_SECONDS` | `60` | How often the daemon re-reads the feed |
-| `POST_DELAY_MIN` / `MAX` | `25` / `35` | Seconds between posts within one run |
+| `POLL_SECONDS` | `30` | How often the daemon re-reads the feed |
 | `MAX_RUNTIME_MIN` | `290` | Daemon lifetime before it hands off to the next job |
+
+The daemon also publishes one football Question of the Day at **05:00 Asia/Kathmandu**.
+It generates a bank of 20 short, sourced questions, uses one per day, then creates a new
+bank while checking saved fact keys to avoid repeats. The question and its playful copy
+appear on a generic football crowd image and matching Reel; neither visual search nor
+image text receives the answer. The answer is appended to both captions and posted in a
+comment on both the photo and Reel. Progress is saved in `question_of_day.json` so a
+retry can resume after a partial Meta publish without posting the same item twice.
+
+To enable Telegram, create a bot with [@BotFather](https://t.me/BotFather), send
+it `/start` (or add it to a group and send a message there), then set its token
+and that chat's ID in `.env`. Add the same values as GitHub Actions secrets
+`TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. The bot reports each RSS story once
+and records sent decision IDs in `posted_stories.json` to avoid repeat alerts.
 
 ---
 
@@ -172,11 +185,12 @@ audio from that category's folder. Short tracks loop; long tracks are trimmed.
 
 ## Step 6 — Test before going live
 
-### Preview — scores and ranks stories, posts nothing, creates no images
+### Preview — lists fresh eligible stories, posts nothing, creates no images
 
 ```bash
-python main.py --preview       # top 15
-python main.py --preview 30    # top 30
+python main.py --preview       # next 15, newest first
+python main.py --preview 30    # next 30
+python main.py --telegram-dry-run  # send labeled decisions to Telegram; no Facebook post
 ```
 
 ### Dry run — builds the real image, skips the upload
@@ -196,19 +210,9 @@ python3 make.py           # one pass
 python main.py --daemon   # continuous, this is what CI runs
 ```
 
-### Verify a Make webhook before adding it to GitHub Secrets
-
-These isolated setup checks send fake, clearly labelled content through the
-same multipart request and response validation as the production publishers.
-They do not read RSS, update `posted_stories.json`, or rotate accounts.
-
-```bash
-python3 sendpostdata.py https://your-post-webhook
-python3 sendreeldata.py https://your-reel-webhook
-```
-
-The Reel check creates a temporary 10-second vertical MP4 and deletes all
-temporary files after the request. Both commands require FFmpeg.
+To verify credentials, run `python main.py --preview` first. A live `python
+main.py` publishes to the configured Page, so use it only when you intend to
+publish.
 
 ---
 
@@ -239,9 +243,9 @@ a one-signal story instead of everything tying at a ceiling.
 Squad names are pulled live from TheSportsDB and cached for 7 days — no manual
 maintenance.
 
-**Score decides *whether* a story posts. Publication time decides *when*.**
-Stories go out newest-first; a high-scoring story from an hour ago never jumps
-ahead of one published five minutes ago.
+Scores still appear in preview output and break ties when stories share a
+publication time. Every fresh story that passes the content and duplicate
+filters is eligible to post, regardless of its score.
 
 Non-football stories are rejected outright, so a horse race cannot score its way
 onto your page.
@@ -256,9 +260,12 @@ onto your page.
 
    | Secret | Value |
    |--------|-------|
-   | `MAKE_WEBHOOK_URL` | From Step 1 |
+   | `FB_PAGE_ID` | From `python get_token.py` |
+   | `FB_PAGE_ACCESS_TOKEN` | From `python get_token.py` |
    | `PEXELS_API_KEY` | From Step 2 |
    | `GROQ_API_KEY` | From Step 3 *(optional)* |
+   | `TELEGRAM_BOT_TOKEN` | From `@BotFather` *(optional)* |
+   | `TELEGRAM_CHAT_ID` | Your Telegram chat or group ID *(optional)* |
    | `PAGE_NAME` | e.g. `FOOTBALL NEWS` |
 
    Everything else is set as plain `env:` values in the workflow file — edit
@@ -277,12 +284,12 @@ Two consequences worth knowing:
 
 - There is a **~1–2 minute gap** at each handoff (checkout + pip install) where
   nothing is polling.
-- Because the freshness window is 30 minutes and there is no backfill, **news
-  published while the bot is down is lost permanently**. That is the deliberate
-  trade for never posting stale news.
+- The bot can catch up after a short interruption if a story remains in the RSS
+  feed and is still within the 30-minute freshness window. Older items are
+  skipped as stale.
 
-State (`posted_stories.json`) is committed back to the repo after each post, so
-the bot never reposts and the daily counter survives restarts.
+State (`posted_stories.json`) is committed back to the repo after each polling
+pass, so the bot can recognize stories it already published after a restart.
 
 ---
 
@@ -290,8 +297,8 @@ the bot never reposts and the daily counter survives restarts.
 
 | Command | What it does |
 |---------|-------------|
-| `python main.py --preview` | Score and rank — nothing posted |
-| `python main.py --preview 30` | Same, show top 30 |
+| `python main.py --preview` | List the next 15 fresh stories — nothing posted |
+| `python main.py --preview 30` | Same, show next 30 |
 | `python main.py --dry-run` | Build image, skip the upload |
 | `python main.py` | One pass — post everything new that qualifies |
 | `python main.py --daemon` | Continuous polling; what GitHub Actions runs |
@@ -314,11 +321,11 @@ the bot never reposts and the daily counter survives restarts.
 
 | Symptom | Cause |
 |---|---|
-| `❌ Missing environment variable(s): MAKE_WEBHOOK_URL` | Secret not set. The bot refuses to start rather than fail silently |
-| Nothing posts, no errors | Nothing scored ≥ `BREAKING_THRESHOLD` in the last 30 min. Run `--preview` to see scores |
-| Posts appear minutes late | Make scenario is on an interval schedule, not "Immediately" |
-| Posts stop mid-day | Daily cap hit, or the Make account ran out of operations (returns 200 regardless) |
-| A story you saw on BBC never posted | It scored below threshold, or arrived during a job handoff |
+| `❌ Missing environment variable(s): FB_PAGE_ID, FB_PAGE_ACCESS_TOKEN` | Add the Page credentials as GitHub Actions secrets |
+| Nothing posts, no errors | No new postable BBC stories appeared in the freshness window. Run `--preview` to inspect the feed |
+| Graph API returns a permissions error | Check Page access, token permissions, and app review status |
+| Posts stop mid-day | Daily cap hit or Page token/app access needs attention |
+| A story you saw on BBC never posted | It may have been filtered as non-postable, duplicated, or older than the freshness window |
 
 ---
 
@@ -326,7 +333,7 @@ the bot never reposts and the daily counter survives restarts.
 
 | Item | Cost |
 |------|------|
-| Make.com | Free (1,000 ops/month per account) |
+| Meta Graph API | No per-post publishing fee |
 | Pexels API | Free |
 | Groq API | Free |
 | TheSportsDB API | Free |

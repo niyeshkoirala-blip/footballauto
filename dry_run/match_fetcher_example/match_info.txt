@@ -1,0 +1,8 @@
+Match Fetcher dry run — no post was published.
+Historical real event selected from individual ESPN daily scoreboard responses.
+Event: Atlético Madrid 5-6 Real Betis
+Category: La Liga
+Kickoff: 2026-12-06T20:00Z
+Venue: Riyadh Air Metropolitano
+Image subject: Real Betis
+Image size: 1080x1350

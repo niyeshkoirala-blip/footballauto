@@ -1,14 +1,7 @@
 #!/usr/bin/env python3
-"""
-Get a permanent Facebook Page Access Token without the Graph API Explorer.
+"""Exchange a Graph API Explorer user token for a Facebook Page token."""
 
-Run:  python get_token.py
-It will guide you through the steps and save the token to .env automatically.
-"""
-
-import json
 import os
-import re
 import sys
 import webbrowser
 
@@ -18,114 +11,108 @@ from dotenv import load_dotenv, set_key
 load_dotenv()
 
 ENV_FILE = ".env"
+GRAPH = "https://graph.facebook.com"
+VERSION = os.getenv("GRAPH_API_VERSION", "v27.0")
 
-print("=" * 60)
-print("  Facebook Page Token Setup")
-print("=" * 60)
-print()
-print("You need two things from your Meta Developer App dashboard:")
-print("  developers.facebook.com → Your App → Settings → Basic")
-print()
 
-app_id     = input("Paste your App ID:     ").strip()
-app_secret = input("Paste your App Secret: ").strip()
+def _get_json(response: requests.Response, action: str) -> dict:
+    try:
+        body = response.json()
+    except ValueError:
+        body = {}
+    if not response.ok or "error" in body:
+        message = body.get("error", {}).get("message", response.text[:300])
+        raise RuntimeError(f"{action} failed: {message}")
+    return body
 
-if not app_id or not app_secret:
-    print("❌  App ID and App Secret are required.")
-    sys.exit(1)
 
-# Build the OAuth URL — user visits this, logs in, allows permissions
-oauth_url = (
-    f"https://www.facebook.com/dialog/oauth"
-    f"?client_id={app_id}"
-    f"&redirect_uri=https://www.facebook.com/connect/login_success.html"
-    f"&scope=pages_manage_posts,pages_read_engagement,pages_show_list"
-    f"&response_type=token"
-)
+def main() -> None:
+    print("=" * 60)
+    print(" Facebook Page Token Setup")
+    print("=" * 60)
+    print("This setup uses Graph API Explorer; it does not use a Facebook URL callback.")
+    print("Use the same Meta app whose App ID and App Secret you enter here.\n")
 
-print()
-print("─" * 60)
-print("STEP 1 — Opening a browser window…")
-print("  Log in if asked, then click 'Continue as ...' or 'Allow'.")
-print("  You'll land on a blank page — that's normal.")
-print("─" * 60)
-webbrowser.open(oauth_url)
+    app_id = input("App ID: ").strip()
+    app_secret = input("App Secret: ").strip()
+    if not app_id or not app_secret:
+        print("App ID and App Secret are required.")
+        sys.exit(1)
 
-print()
-print("After you click Allow, the browser URL bar will look like:")
-print("  https://www.facebook.com/connect/login_success.html#access_token=EAA...")
-print()
-raw = input("Paste the FULL URL from your browser here:\n> ").strip()
+    print("\nOpening Graph API Explorer…")
+    print("Select your app, choose Get User Access Token, and grant these permissions:")
+    print("  pages_show_list, pages_read_engagement, pages_manage_posts,")
+    print("  pages_manage_engagement")
+    print("Then copy the generated USER access token and paste it below.\n")
+    webbrowser.open("https://developers.facebook.com/tools/explorer/")
+    user_token = input("Paste the Graph API Explorer user access token: ").strip()
+    if not user_token:
+        print("An access token is required.")
+        sys.exit(1)
 
-# Extract token from the URL
-m = re.search(r'access_token=([A-Za-z0-9_\-]+)', raw)
-if not m:
-    print("❌  Could not find access_token in that URL. Make sure you copied the full URL.")
-    sys.exit(1)
+    print("\nExchanging for a long-lived user token…")
+    try:
+        exchange = requests.get(
+            f"{GRAPH}/{VERSION}/oauth/access_token",
+            params={
+                "grant_type": "fb_exchange_token",
+                "client_id": app_id,
+                "client_secret": app_secret,
+                "fb_exchange_token": user_token,
+            },
+            timeout=20,
+        )
+        token_data = _get_json(exchange, "Token exchange")
+        long_token = token_data["access_token"]
 
-short_token = m.group(1)
-print(f"\n✅  Short-lived token captured.")
+        print("Loading Pages available to this account…")
+        pages_response = requests.get(
+            f"{GRAPH}/{VERSION}/me/accounts",
+            params={
+                "fields": "id,name,access_token,tasks",
+                "access_token": long_token,
+            },
+            timeout=20,
+        )
+        pages = _get_json(pages_response, "Page lookup").get("data", [])
+    except (requests.RequestException, RuntimeError, KeyError) as exc:
+        print(f"Could not get Page access: {exc}")
+        print("Check that the Explorer used your app and granted all four permissions.")
+        sys.exit(1)
 
-# Exchange for a long-lived user token (60-day)
-print("   Exchanging for long-lived token…")
-r = requests.get(
-    "https://graph.facebook.com/oauth/access_token",
-    params={
-        "grant_type":       "fb_exchange_token",
-        "client_id":        app_id,
-        "client_secret":    app_secret,
-        "fb_exchange_token": short_token,
-    },
-    timeout=15,
-)
-r.raise_for_status()
-long_token = r.json()["access_token"]
-print("✅  Long-lived user token obtained (valid 60 days).")
+    if not pages:
+        print("No Pages returned. Check that your account can create content on the Page,")
+        print("and that pages_show_list was granted to the selected app.")
+        sys.exit(1)
 
-# Get the permanent Page Access Token
-print("   Fetching permanent Page Access Token…")
-r = requests.get(
-    "https://graph.facebook.com/me/accounts",
-    params={"access_token": long_token},
-    timeout=15,
-)
-r.raise_for_status()
-pages = r.json().get("data", [])
+    print("\nPages available:")
+    for index, page in enumerate(pages):
+        print(f"  [{index}] {page.get('name', '(unnamed)')} (ID: {page['id']})")
 
-if not pages:
-    print("❌  No pages found for this account. Make sure you granted pages_show_list.")
-    sys.exit(1)
+    if len(pages) == 1:
+        choice = 0
+    else:
+        try:
+            choice = int(input("\nSelect the Page number: ").strip())
+            if not 0 <= choice < len(pages):
+                raise ValueError
+        except ValueError:
+            print("Invalid Page selection.")
+            sys.exit(1)
 
-print()
-print("Pages found on your account:")
-for i, page in enumerate(pages):
-    print(f"  [{i}]  {page['name']}  (ID: {page['id']})")
+    page = pages[choice]
+    page_id = page["id"]
+    page_token = page.get("access_token")
+    if not page_token:
+        print("Meta did not return a Page token. Check the Page role and permissions.")
+        sys.exit(1)
 
-print()
-if len(pages) == 1:
-    choice = 0
-else:
-    choice = int(input("Enter the number of your PITCH SIDE News page: ").strip())
+    set_key(ENV_FILE, "FB_PAGE_ID", page_id)
+    set_key(ENV_FILE, "FB_PAGE_ACCESS_TOKEN", page_token)
+    set_key(ENV_FILE, "GRAPH_API_VERSION", VERSION)
+    print(f"\nSaved Page ID and Page access token for {page.get('name', page_id)} to {ENV_FILE}.")
+    print("The token value was not printed. Keep .env private and out of Git.")
 
-chosen = pages[choice]
-page_id    = chosen["id"]
-page_token = chosen["access_token"]
 
-print()
-print(f"✅  Permanent Page Access Token for: {chosen['name']}")
-print(f"    Page ID: {page_id}")
-print(f"    Token:   {page_token[:20]}…  (saved to .env)")
-
-# Save to .env
-set_key(ENV_FILE, "FB_PAGE_ID",           page_id)
-set_key(ENV_FILE, "FB_PAGE_ACCESS_TOKEN", page_token)
-
-print()
-print("=" * 60)
-print("  Done! Your .env now has:")
-print(f"    FB_PAGE_ID           = {page_id}")
-print(f"    FB_PAGE_ACCESS_TOKEN = (permanent, never expires)")
-print()
-print("  Run:  python main.py --dry-run   to test")
-print("  Then: python main.py             to post for real")
-print("=" * 60)
+if __name__ == "__main__":
+    main()

@@ -502,6 +502,17 @@ def fetch_story_image(story: dict, pexels_api_key: str = "") -> Image.Image | No
     Return the most accurate, most current image for this story.
     Falls back through sources until one works.
     """
+    if story.get("image_mode") == "generic_football":
+        # Question cards must never fetch a portrait, badge, or image tied to
+        # the answer. Keep the search terms fixed and broad.
+        queries = ["football crowd in stadium", "football fans cheering"]
+        if not pexels_api_key:
+            raise RuntimeError("PEXELS_API_KEY is required for Question of the Day images.")
+        img = _pexels(queries, pexels_api_key)
+        if img:
+            return img
+        raise RuntimeError("Could not fetch a generic football crowd image for Question of the Day.")
+
     text = (story["title"] + " " + story.get("description", "")).lower()
 
     # A story that knows its own subject says so (match_fetcher names the

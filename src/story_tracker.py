@@ -1,7 +1,7 @@
 """
 Persists a list of already-posted story IDs in posted_stories.json
-so the bot never reposts the same news story, plus a per-day post
-counter so the daily budget (MAX_POSTS_PER_DAY) survives across runs.
+so the bot never reposts the same news story. Daily counters are retained for
+legacy state compatibility; posting is not limited by a daily quota.
 """
 
 import json
@@ -23,12 +23,14 @@ def _load() -> dict:
             tracker = json.load(f)
             tracker.setdefault("daily", {})   # older files lack the keys
             tracker.setdefault("reels", {})
+            tracker.setdefault("telegram_notified", [])
             return tracker
-    return {"posted": [], "daily": {}, "reels": {}}
+    return {"posted": [], "daily": {}, "reels": {}, "telegram_notified": []}
 
 
 def _save(tracker: dict) -> None:
     tracker["posted"] = tracker["posted"][-MAX_ENTRIES:]
+    tracker["telegram_notified"] = tracker["telegram_notified"][-MAX_ENTRIES:]
     # keep only the newest DAILY_KEEP day-counters
     for counter in ("daily", "reels"):
         tracker[counter] = dict(sorted(tracker[counter].items())[-DAILY_KEEP:])
@@ -38,6 +40,24 @@ def _save(tracker: dict) -> None:
 
 def is_posted(story_id: str) -> bool:
     return story_id in _load()["posted"]
+
+
+def telegram_was_notified(notification_id: str) -> bool:
+    return notification_id in _load()["telegram_notified"]
+
+
+def mark_telegram_notified(notification_id: str) -> None:
+    mark_telegram_notifications([notification_id])
+
+
+def mark_telegram_notifications(notification_ids: list[str]) -> None:
+    tracker = _load()
+    notified = set(tracker["telegram_notified"])
+    for notification_id in notification_ids:
+        if notification_id not in notified:
+            tracker["telegram_notified"].append(notification_id)
+            notified.add(notification_id)
+    _save(tracker)
 
 
 def posts_today() -> int:
@@ -76,16 +96,14 @@ def reels_today() -> int:
 
 
 def mark_reel() -> None:
-    """Reels are counted separately from photo posts — a reel spends a slot in
-    both budgets, but REELS_PER_DAY is the tighter of the two."""
+    """Keep the legacy Reel counter for compatibility with existing state."""
     tracker = _load()
     tracker["reels"][_today()] = tracker["reels"].get(_today(), 0) + 1
     _save(tracker)
 
 
 def mark_posted(story_id: str, count: bool = True) -> None:
-    """Record a story as seen. count=False suppresses it without spending
-    daily budget — used for duplicate retellings we deliberately skip."""
+    """Record a story as seen. count=False suppresses duplicate retellings."""
     tracker = _load()
     if story_id not in tracker["posted"]:
         tracker["posted"].append(story_id)
@@ -124,7 +142,7 @@ def _demo() -> None:
         mark_posted("dup", count=False)               # suppressed, not published
         assert is_posted("dup") and posts_today() == 2
 
-        # Reels count on their own budget, and never disturb the post counter
+        # Legacy Reel counters remain separate from the post counter.
         assert reels_today() == 0
         mark_reel(); mark_reel()
         assert reels_today() == 2 and posts_today() == 2

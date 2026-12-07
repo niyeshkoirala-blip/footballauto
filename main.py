@@ -7,17 +7,18 @@ and publishes it to a Facebook Page — all using free services.
 
 Usage:
   python main.py --daemon         # 24/7: poll every POLL_SECONDS, post fresh news
-  python main.py                  # one pass: post whatever is new and qualifies
+  python main.py                  # one pass: post fresh eligible stories
   python main.py --dry-run        # fetch + score + create image; skip the upload
-  python main.py --preview        # show top 15 stories with scores; posts nothing
-  python main.py --preview 30     # same but show top 30
+  python main.py --preview        # show next 15 stories; posts nothing
+  python main.py --preview 30     # same but show next 30
   python main.py --preview --why  # also show which terms made each score
+  python main.py --question-of-day # manually publish today's QOTD now
 """
 
 import os
-import random
 import sys
 import tempfile
+import threading
 import time
 from pathlib import Path
 
@@ -26,38 +27,55 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from src.news_fetcher      import (explain_story, fetch_news, same_event,
-                                   score_story)
+                                   score_story, is_priority_story)
 from src.match_fetcher     import fetch_matches
 from src.content_formatter import format_caption, format_image_brief
 from src.image_creator     import create_post_image, save_image
-from src.webhook_poster    import post_via_webhook, post_reel_via_webhook
+from src.graph_poster      import post_photo, post_reel
 from src.reel_creator      import classify_mood, create_reel, select_song
-from src.story_tracker     import (behind_pace, is_posted, mark_posted,
-                                   posts_today, relaxed_threshold)
+from src.story_tracker     import (is_posted, mark_posted,
+                                   telegram_was_notified,
+                                   mark_telegram_notifications)
+from src.question_of_day  import run_question_of_day
+from src.telegram_notifier import is_configured as telegram_is_configured
+from src.telegram_notifier import send_status_batch as telegram_send_status_batch
+
+_STATE_COMMIT_LOCK = threading.Lock()
 
 
-def _threshold() -> int:
-    """Score a story must reach to be posted. One reader so --preview can
-    never disagree with what run() would actually do."""
-    return int(os.getenv("BREAKING_THRESHOLD", "50"))
-
-
-def _gather(max_stories: int) -> list[dict]:
+def _gather(max_stories: int, rejected: list[dict] | None = None) -> list[dict]:
     """RSS news plus imminent kick-offs and fresh full-times. Both sources
     yield the same story shape, so everything downstream is unchanged. One
     reader, again so --preview cannot disagree with run()."""
-    news    = fetch_news(max_stories=max_stories)
+    news    = fetch_news(max_stories=max_stories, rejected=rejected)
     matches = fetch_matches()
     if matches:
         print(f"    +{len(matches)} live fixture/result card(s).")
     return news + matches
 
 
+def _send_telegram_decisions(decisions: list[dict]) -> bool:
+    """Send each decision once; rejected RSS rows are seen again every poll."""
+    if not telegram_is_configured() or not decisions:
+        return False
+    pending = [d for d in decisions
+               if not telegram_was_notified(d["notification_id"])]
+    if not pending:
+        return False
+    sent = telegram_send_status_batch(pending)
+    if sent:
+        mark_telegram_notifications(list(sent))
+    return bool(sent)
+
+
+def _is_stale_rss_rejection(item: dict) -> bool:
+    """Old archive entries are not new-post decisions; don't alert per item."""
+    return item.get("reason", "").startswith("older than ")
+
+
 def validate_config(dry_run: bool) -> None:
     # A normal post is always the first publishing action. Reel configuration
-    # is intentionally checked only after that post succeeds, so a missing Reel
-    # account never prevents the existing photo pipeline from running.
-    required = ["PEXELS_API_KEY", "MAKE_WEBHOOK_URL"]
+    required = ["PEXELS_API_KEY", "FB_PAGE_ID", "FB_PAGE_ACCESS_TOKEN"]
     if dry_run:
         required = ["PEXELS_API_KEY"]
 
@@ -102,7 +120,7 @@ def _publish(story: dict, dry_run: bool, pexels_api_key: str, page_name: str,
             print(f"    [DRY RUN] Image saved to {image_path} — skipping post upload.")
         else:
             print("[POST] Publishing normal post…")
-            post_via_webhook(caption, image)
+            post_photo(caption, image)
             print("[POST] Published successfully")
             mark_posted(story["id"])
 
@@ -134,7 +152,7 @@ def _run_reel_pipeline(caption: str, image_path: Path, reel_path: Path, dry_run:
             print(f"[REEL] [DRY RUN] Video saved to {reel_path}; upload skipped")
             return
         print("[REEL] Publishing…")
-        post_reel_via_webhook(caption, str(reel_path))
+        post_reel(caption, str(reel_path))
         print("[REEL] Reel published successfully")
     except Exception as exc:
         print(f"[REEL] Failed: {exc}")
@@ -142,11 +160,10 @@ def _run_reel_pipeline(caption: str, image_path: Path, reel_path: Path, dry_run:
 
 
 def _publication_order(stories: list[dict]) -> list[dict]:
-    """Newest first, to the nearest 5 minutes. Feeds timestamp to the second,
-    so without the bucket a filler item that beat a major story into the window
-    by 30s leads the run. Anything genuinely fresher still goes first — news
-    must never queue behind a stale high scorer."""
-    return sorted(stories, key=lambda s: (int(s["age_hours"] * 60) // 5, -s["score"]))
+    """Prioritize major clubs/nations, then freshness, then story score."""
+    return sorted(stories, key=lambda s: (
+        not is_priority_story(s), s["age_hours"], -s["score"],
+    ))
 
 
 def run(dry_run: bool = False) -> int:
@@ -154,53 +171,60 @@ def run(dry_run: bool = False) -> int:
 
     pexels_api_key    = os.getenv("PEXELS_API_KEY", "")
     page_name         = os.getenv("PAGE_NAME", "FOOTBALL NEWS")
-    breaking_threshold = _threshold()
-
-    print(f"⚽  Football Page Bot starting… [threshold={breaking_threshold}]\n")
+    print("⚽  Football Page Bot starting… [post each fresh eligible story]\n")
 
     print("🔍  Fetching latest football news…")
-    stories = _gather(200)   # cap must exceed a day's supply or later feeds starve
+    rejected_rss: list[dict] = []
+    stories = _gather(200, rejected=rejected_rss)
+    decisions = [
+        {
+            "notification_id": f"{item['id']}:rejected",
+            "status": "rejected", "story": item, "reason": item["reason"],
+        }
+        for item in rejected_rss
+        if not is_posted(item["id"])
+        and not telegram_was_notified(f"{item['id']}:approved")
+        and not _is_stale_rss_rejection(item)
+    ]
 
     if not stories:
+        if not dry_run and _send_telegram_decisions(decisions):
+            _commit_state()
         print("    No stories found. Will retry next run.")
         return 0
 
-    # Best first — but this order only decides what SURVIVES the [:20] and
-    # budget cuts below, never what goes out first. Publication order is put
-    # back to newest-first at `to_post`, so a story that has been sitting in
-    # the window for two hours still cannot queue ahead of one that just
-    # landed; it is simply no longer the story we keep when something must go.
+    # Detect every valid fresh item. Score no longer decides whether a BBC
+    # article is posted; it only breaks exact publication-time ties.
     new_stories = [s for s in stories if not is_posted(s["id"])]
-    new_stories.sort(key=lambda s: -s["score"])
+    new_stories = _publication_order(new_stories)
 
     print(f"    Found {len(stories)} stories, {len(new_stories)} new.\n")
+    priority_count = sum(1 for story in new_stories if is_priority_story(story))
+    if priority_count:
+        print(f"    ⚡ {priority_count} major-club/nation priority story(s) queued first.")
 
     if not new_stories:
+        if not dry_run and _send_telegram_decisions(decisions):
+            _commit_state()
         print("📭  No new stories to post.")
         return 0
 
-    # Randomised delay range between consecutive posts (seconds)
-    delay_min = int(os.getenv("POST_DELAY_MIN", "25"))
-    delay_max = int(os.getenv("POST_DELAY_MAX", "35"))
-
-    # Daily budget — hard cap across all runs (counter lives in posted_stories.json)
-    max_per_day = int(os.getenv("MAX_POSTS_PER_DAY", "60"))
-    min_per_day = int(os.getenv("MIN_POSTS_PER_DAY", "10"))
-    budget      = max_per_day - posts_today()
-    if budget <= 0:
-        print(f"📭  Daily budget reached ({max_per_day} posts today). Next run tomorrow.")
-        return 0
-    print(f"    Daily budget: {budget} of {max_per_day} posts remaining.")
-
-    # Keyword score is the only filter. Behind the daily minimum we lower the
-    # bar in proportion to the shortfall — never to zero, which published the
-    # feed's lock-screen promos and quiz pages under our own brand.
-    threshold = relaxed_threshold(breaking_threshold, behind_pace(min_per_day))
-    if threshold < breaking_threshold:
-        print(f"    Behind pace for {min_per_day} posts/day — "
-              f"threshold {breaking_threshold} → {threshold}.")
-
-    shortlist = [s for s in new_stories if s["score"] >= threshold][:20]
+    # BBC articles no longer need a high keyword score to post. Keep the
+    # existing score gate for generated fixture/result cards, which are not
+    # RSS articles, and drain larger backlogs over successive polls.
+    shortlist = [
+        story for story in new_stories
+        if (not story["id"].startswith(("fixture-", "result-")) or story["score"] >= 50)
+    ][:20]
+    rejected_matches = [
+        story for story in new_stories
+        if story["id"].startswith(("fixture-", "result-")) and story["score"] < 50
+    ]
+    decisions.extend({
+        "notification_id": f"{story['id']}:rejected",
+        "status": "rejected", "story": story,
+        "reason": "match card did not meet its score gate",
+    } for story in rejected_matches)
 
     # Collapse retellings of one event. BBC lists some stories under two URLs,
     # so the id (a hash of the link) differs while the headline is identical —
@@ -208,34 +232,42 @@ def run(dry_run: bool = False) -> int:
     deduped: list[dict] = []
     for s in shortlist:
         if any(same_event(s["title"], kept["title"]) for kept in deduped):
-            mark_posted(s["id"], count=False)   # suppress without spending budget
+            mark_posted(s["id"], count=False)   # suppress without counting a post
+            decisions.append({
+                "notification_id": f"{s['id']}:rejected",
+                "status": "rejected", "story": s,
+                "reason": "duplicate coverage of an event already queued",
+            })
             continue
         deduped.append(s)
     if len(deduped) < len(shortlist):
         print(f"    Collapsed {len(shortlist) - len(deduped)} duplicate retelling(s).")
     shortlist = deduped
 
-    # Everything that survived the cuts goes out this run, not one per poll,
-    # and in publication order — newest first (see _publication_order).
-    # Match cards are time-critical and score a flat 55, so ranking by score
-    # buried them behind news on a busy matchday. They take the budget first;
-    # `_gather` only ever emits a handful and they are worthless once stale.
-    cards = [s for s in shortlist if s["id"].startswith(("fixture-", "result-"))]
-    rest  = [s for s in shortlist if s not in cards]
-    to_post = _publication_order((cards + rest)[:budget])
+    # Publish every remaining item immediately, newest first, without a delay.
+    to_post = _publication_order(shortlist)
     print(f"    Queued {len(to_post)} story(s) to post.\n")
+    decisions.extend({
+        "notification_id": f"{story['id']}:approved",
+        "status": "approved", "story": story,
+        "reason": "passed the football, freshness, and duplicate filters",
+    } for story in to_post)
+    if not dry_run and _send_telegram_decisions(decisions):
+        _commit_state()
 
     posted_count = 0
     for story in to_post:
-        if posted_count > 0 and not dry_run:
-            delay = random.uniform(delay_min, delay_max)
-            print(f"⏱   Waiting {delay:.1f}s before next post…")
-            time.sleep(delay)
-
         try:
             ok = _publish(story, dry_run, pexels_api_key, page_name)
             if ok:
                 posted_count += 1
+            elif not dry_run:
+                if _send_telegram_decisions([{
+                    "notification_id": f"{story['id']}:failed",
+                    "status": "failed", "story": story,
+                    "reason": "Facebook upload failed; see bot logs",
+                }]):
+                    _commit_state()
         except Exception as exc:
             print(f"❌  Error: {exc}\n")
 
@@ -251,27 +283,49 @@ def _commit_state() -> None:
     survives even if the long-running job is cancelled mid-flight."""
     if not os.getenv("GITHUB_ACTIONS"):
         return
-    os.system(  # ponytail: best-effort; the workflow's final commit step is the backstop
-        "git add posted_stories.json && "
-        'git -c user.name="github-actions[bot]" '
-        '-c user.email="github-actions[bot]@users.noreply.github.com" '
-        'commit -m "chore: update posted stories [skip ci]" && '
-        "git pull --rebase --autostash && git push"
-    )
+    with _STATE_COMMIT_LOCK:
+        os.system(  # ponytail: best-effort; workflow final commit is the backstop
+            "git add posted_stories.json && "
+            "if [ -f question_of_day.json ]; then git add question_of_day.json; fi && "
+            'git -c user.name="github-actions[bot]" '
+            '-c user.email="github-actions[bot]@users.noreply.github.com" '
+            'commit -m "chore: update bot state [skip ci]" && '
+            "git pull --rebase --autostash && git push"
+        )
+
+
+def _question_scheduler(stop_at: float, poll_seconds: int) -> None:
+    """Check QOTD independently so a long news batch cannot delay 05:00."""
+    poll_seconds = max(1, poll_seconds)
+    while time.time() < stop_at:
+        try:
+            if run_question_of_day():
+                _commit_state()
+        except Exception as exc:
+            print(f"❌  Question of the Day error: {exc}")
+        time.sleep(min(poll_seconds, max(1, stop_at - time.time())))
 
 
 def daemon() -> None:
     """Listen continuously: poll the feeds every POLL_SECONDS, post fresh
     worthy news immediately. Exits after MAX_RUNTIME_MIN so the next
     scheduled GitHub Actions job can take over (24/7 via chained jobs)."""
-    poll    = int(os.getenv("POLL_SECONDS", "60"))
+    poll    = max(1, int(os.getenv("POLL_SECONDS", "30")))
     max_min = int(os.getenv("MAX_RUNTIME_MIN", "290"))
     start   = time.time()
+    stop_at = start + max_min * 60
+
+    threading.Thread(
+        target=_question_scheduler,
+        args=(stop_at, poll),
+        name="question-of-the-day",
+        daemon=True,
+    ).start()
 
     print(f"👂  Daemon mode: polling every {poll}s for {max_min} min "
-          f"(MAX_POSTS_PER_DAY is the only brake)\n")
+          "(no daily post cap)\n")
 
-    while time.time() - start < max_min * 60:
+    while time.time() < stop_at:
         try:
             if run() > 0:
                 _commit_state()
@@ -306,10 +360,8 @@ def _why(story: dict) -> None:
 
 
 def preview(count: int = 15, why: bool = False) -> None:
-    """Show upcoming stories ranked by score. No images created, nothing posted."""
-    breaking_threshold = _threshold()
-
-    print(f"⚽  Football Page Bot — PREVIEW MODE  (threshold={breaking_threshold})\n")
+    """Show fresh eligible stories in publication order. No images or posts."""
+    print("⚽  Football Page Bot — PREVIEW MODE  (all eligible fresh stories)\n")
     print("🔍  Fetching latest football news…")
     stories = _gather(100)
 
@@ -317,7 +369,7 @@ def preview(count: int = 15, why: bool = False) -> None:
         print("    No stories found.")
         return
 
-    stories.sort(key=lambda s: s["score"], reverse=True)
+    stories = _publication_order(stories)
     new_stories     = [s for s in stories if not is_posted(s["id"])]
     posted_stories  = [s for s in stories if     is_posted(s["id"])]
 
@@ -328,11 +380,11 @@ def preview(count: int = 15, why: bool = False) -> None:
     sep   = "─" * 72
 
     print(sep)
-    print(f"  TOP {len(shown)} NEW STORIES  (sorted by score)\n")
+    print(f"  NEXT {len(shown)} NEW STORIES  (newest first)\n")
 
     for i, story in enumerate(shown, 1):
-        passes    = story["score"] >= breaking_threshold
-        label     = "✅  WOULD POST NOW" if passes else "⏭   would skip (score too low)"
+        label     = ("⚡ PRIORITY — WOULD POST" if is_priority_story(story)
+                     else "✅  WOULD POST")
         filled    = min(10, story["score"] // 10)   # bar caps at 10 blocks
         score_bar = "█" * filled + "░" * (10 - filled)
 
@@ -343,12 +395,57 @@ def preview(count: int = 15, why: bool = False) -> None:
             _why(story)
         print()
 
-    would_post = sum(1 for s in new_stories if s["score"] >= breaking_threshold)
     print(sep)
-    print(f"  {would_post} of {len(new_stories)} new stories would be posted right now.")
+    print(f"  {len(new_stories)} new eligible stories would be posted.")
     if len(new_stories) > count:
         print(f"  Showing {count} of {len(new_stories)} — run  --preview {count + 15}  to see more.")
     print()
+
+
+def telegram_dry_run() -> None:
+    """Send labeled live-feed decisions to Telegram without posting or state writes."""
+    if not telegram_is_configured():
+        print("Telegram dry run needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID in .env.")
+        return
+
+    rejected_rss: list[dict] = []
+    stories = _gather(200, rejected=rejected_rss)
+    decisions = [
+        {
+            "notification_id": f"{item['id']}:rejected",
+            "status": "rejected", "story": item, "reason": item["reason"],
+        }
+        for item in rejected_rss
+        if not is_posted(item["id"]) and not _is_stale_rss_rejection(item)
+    ]
+    new_stories = _publication_order(
+        [story for story in stories if not is_posted(story["id"])]
+    )
+    shortlist = [
+        story for story in new_stories
+        if (not story["id"].startswith(("fixture-", "result-")) or story["score"] >= 50)
+    ][:20]
+    deduped = []
+    for story in shortlist:
+        if any(same_event(story["title"], prior["title"]) for prior in deduped):
+            decisions.append({
+                "notification_id": f"{story['id']}:rejected",
+                "status": "rejected", "story": story,
+                "reason": "duplicate coverage of an event already queued",
+            })
+        else:
+            deduped.append(story)
+    decisions.extend({
+        "notification_id": f"{story['id']}:approved",
+        "status": "approved", "story": story,
+        "reason": "passed the football, freshness, and duplicate filters",
+    } for story in deduped)
+
+    approved = sum(item["status"] == "approved" for item in decisions)
+    rejected = sum(item["status"] == "rejected" for item in decisions)
+    print(f"Telegram dry run: {approved} would approve, {rejected} would reject.")
+    sent = telegram_send_status_batch(decisions, dry_run=True)
+    print(f"Telegram accepted {len(sent)} dry-run status item(s). No state was changed.")
 
 
 if __name__ == "__main__":
@@ -356,6 +453,13 @@ if __name__ == "__main__":
 
     if "--daemon" in sys.argv:
         daemon()
+    elif "--telegram-dry-run" in sys.argv:
+        telegram_dry_run()
+    elif "--question-of-day" in sys.argv:
+        # Manual invocation posts today's QOTD immediately; the normal daemon
+        # waits until 05:00 Asia/Kathmandu.
+        if run_question_of_day(force=True):
+            _commit_state()
     elif "--preview" in sys.argv:
         idx = sys.argv.index("--preview")
         try:

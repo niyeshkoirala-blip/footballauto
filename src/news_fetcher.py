@@ -1,5 +1,6 @@
 import re
 import hashlib
+import os
 import feedparser
 
 # ── Breaking-news significance scoring ────────────────────────────────────────
@@ -71,6 +72,19 @@ _MAJOR_TEAMS: list[str] = [
     "japan", "south korea", "iran", "saudi arabia", "australia",
     "qatar", "uae", "china", "india",
 ]
+
+# Shared queue-priority matcher: clubs and national teams already maintained
+# by the football relevance scorer. Matches whole names in headlines/summaries.
+_PRIORITY_ENTITY_PATTERNS = [
+    re.compile(rf"(?<!\w){re.escape(name)}(?!\w)", re.IGNORECASE)
+    for name in _MAJOR_TEAMS
+]
+
+
+def is_priority_story(story: dict) -> bool:
+    """True when the headline or summary names a major club or national team."""
+    text = f"{story.get('title', '')} {story.get('description', '')}"
+    return any(pattern.search(text) for pattern in _PRIORITY_ENTITY_PATTERNS)
 
 _BREAKING_SIGNALS: list[tuple[list[str], int]] = [
 
@@ -1383,8 +1397,8 @@ def same_event(a: str, b: str) -> bool:
 
 # ── Public API ─────────────────────────────────────────────────────────────────
 
-def fetch_news(max_stories: int = 20) -> list[dict]:
-    """Return a deduplicated list of football story dicts."""
+def fetch_news(max_stories: int = 20, rejected: list[dict] | None = None) -> list[dict]:
+    """Return eligible stories and optionally report RSS items filtered out."""
     import socket
     stories: list[dict] = []
     seen_ids: set[str] = set()
@@ -1409,9 +1423,21 @@ def fetch_news(max_stories: int = 20) -> list[dict]:
 
             title = entry.get("title", "").strip()
             if not title:
+                if rejected is not None:
+                    rejected.append({
+                        "id": story_id, "title": "(untitled RSS item)",
+                        "link": entry.get("link", ""), "source": feed_info["source"],
+                        "reason": "missing headline",
+                    })
                 continue
 
             if _too_old(entry):
+                if rejected is not None:
+                    rejected.append({
+                        "id": story_id, "title": title, "link": entry.get("link", ""),
+                        "source": feed_info["source"],
+                        "reason": f"older than {os.getenv('MAX_AGE_MINUTES', '30')} minute freshness window",
+                    })
                 continue
 
             description = _strip_html(
@@ -1419,9 +1445,19 @@ def fetch_news(max_stories: int = 20) -> list[dict]:
             ).strip()
 
             if not _is_football(title, description):
+                if rejected is not None:
+                    rejected.append({
+                        "id": story_id, "title": title, "link": entry.get("link", ""),
+                        "source": feed_info["source"], "reason": "not football-related",
+                    })
                 continue
 
             if not _is_postable(title):
+                if rejected is not None:
+                    rejected.append({
+                        "id": story_id, "title": title, "link": entry.get("link", ""),
+                        "source": feed_info["source"], "reason": "blocked by post-quality filter",
+                    })
                 continue
 
             category = _categorize(title, description)
