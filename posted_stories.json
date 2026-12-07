@@ -1006,5 +1006,8 @@
     "2026-12-06": 12,
     "2026-12-07": 2
   },
-  "reels": {}
+  "reels": {},
+  "telegram_notified": [
+    "ad69fa908bea1e4ef7acb49b60310c5a:rejected"
+  ]
 }
