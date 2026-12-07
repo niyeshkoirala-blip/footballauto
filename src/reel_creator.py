@@ -1,13 +1,9 @@
 """Create a ten-second, 9:16 Reel from a completed football post image."""
 
-import os
 import random
-import re
 import subprocess
-import time
 from pathlib import Path
 
-MOODS = {"happy", "energetic", "sad"}
 REEL_DURATION = 10
 REEL_GREEN = "0x39c66b"
 REEL_BLUE = "0x0f2038"
@@ -17,65 +13,18 @@ SONGS_DIR = PROJECT_ROOT / "songs"
 AUDIO_EXTENSIONS = {".mp3", ".wav", ".m4a", ".aac", ".ogg"}
 
 
-def classify_mood(caption: str, retries: int = 3) -> str:
-    """Ask Groq for one of the three supported moods, without guessing."""
-    api_key = os.getenv("GROQ_API_KEY", "").strip()
-    if not api_key:
-        print("    [REEL] GROQ_API_KEY is missing; using energetic fallback")
-        return "energetic"
-    try:
-        from groq import Groq
-    except Exception as exc:
-        print(f"    [REEL] Groq client unavailable; using energetic fallback: {exc}")
-        return "energetic"
+def select_song(folder: str | None = None) -> Path:
+    """Choose a random supported audio file from the songs library.
 
-    client = Groq(api_key=api_key)
-    last_error: Exception | None = None
-    for attempt in range(1, retries + 1):
-        try:
-            completion = client.chat.completions.create(
-                # gpt-oss-20b is currently available through Groq and can be
-                # overridden without code changes if the account has another model.
-                model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
-                messages=[
-                    {"role": "system", "content": (
-                        "Classify the football post mood. "
-                        "Allowed outputs are exactly one lowercase word: happy, energetic, or sad. "
-                        "Return only that one word. No explanation, punctuation, quotes, or extra words."
-                    )},
-                    {"role": "user", "content": f"<football_post>\n{caption}\n</football_post>"},
-                ],
-                # Reasoning-capable Groq models consume part of this budget
-                # internally before emitting the required one-word response.
-                max_tokens=256,
-                temperature=0,
-            )
-            response = (completion.choices[0].message.content or "").strip().lower()
-            mood = next((candidate for candidate in ("happy", "energetic", "sad")
-                          if re.search(rf"\b{re.escape(candidate)}\b", response)), None)
-            if mood:
-                return mood
-            last_error = RuntimeError(f"Groq returned invalid mood {response!r}")
-        except Exception as exc:
-            last_error = exc
-        print(f"    [REEL] Mood classification attempt {attempt}/{retries} failed: {last_error}")
-        if attempt < retries:
-            time.sleep(attempt)
-    print(f"    [REEL] Using energetic fallback after classification failure: {last_error}")
-    return "energetic"
-
-
-def select_song(mood: str) -> Path:
-    """Select an audio file only from the requested mood directory."""
-    mood = mood.strip().lower()
-    if mood not in MOODS:
-        raise ValueError(f"Unsupported Reel mood: {mood!r}")
-    folder = SONGS_DIR / mood
-    songs = ([path for path in folder.iterdir()
-              if path.is_file() and path.suffix.lower() in AUDIO_EXTENSIONS]
-             if folder.is_dir() else [])
+    When folder is omitted, all files in songs/ and its subfolders are eligible.
+    """
+    library = SONGS_DIR / folder if folder else SONGS_DIR
+    songs = sorted(
+        path for path in library.rglob("*")
+        if path.is_file() and path.suffix.lower() in AUDIO_EXTENSIONS
+    ) if library.is_dir() else []
     if not songs:
-        raise RuntimeError(f"No supported audio files found in {folder} for mood '{mood}'.")
+        raise RuntimeError(f"No supported audio files found in {library}.")
     return random.choice(songs)
 
 

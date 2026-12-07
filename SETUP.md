@@ -130,7 +130,7 @@ TELEGRAM_CHAT_ID=123456789
 | `FB_PAGE_ACCESS_TOKEN` | — | **Required.** Page token with content publishing access |
 | `GRAPH_API_VERSION` | `v27.0` | Graph API version |
 | `PEXELS_API_KEY` | — | **Required.** Fallback photo search |
-| `GROQ_API_KEY` | — | **Required for Question of the Day**; also writes AI captions and Reel mood |
+| `GROQ_API_KEY` | — | **Required for Question of the Day**; also writes AI captions |
 | `TELEGRAM_BOT_TOKEN` | — | Optional Telegram bot token for status notifications |
 | `TELEGRAM_CHAT_ID` | — | Optional personal or group chat receiving status digests |
 | `PAGE_NAME` | `FOOTBALL NEWS` | Branding printed on the image |
@@ -170,16 +170,16 @@ sudo apt-get install ffmpeg       # Ubuntu/Debian
 
 GitHub Actions installs it automatically.
 
-Place licensed audio files in exactly one matching mood folder:
+Place licensed audio files anywhere inside the `songs/` folder. The Reel creator
+randomly chooses from all supported files (`.mp3`, `.wav`, `.m4a`, `.aac`, `.ogg`),
+including files in nested folders:
 
 ```text
-songs/happy/
-songs/energetic/
-songs/sad/
+songs/track-one.mp3
+songs/collection/track-two.wav
 ```
 
-The Reel classifier accepts only `happy`, `energetic`, or `sad`, and only picks
-audio from that category's folder. Short tracks loop; long tracks are trimmed.
+Short tracks loop; long tracks are trimmed.
 
 ---
 

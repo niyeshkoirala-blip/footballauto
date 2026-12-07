@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 from src.graph_poster import post_comment, post_photo, post_reel
 from src.image_creator import create_post_image, save_image
-from src.reel_creator import classify_mood, create_reel, select_song
+from src.reel_creator import create_reel, select_song
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 STATE_FILE = PROJECT_ROOT / "question_of_day.json"
@@ -323,8 +323,7 @@ def run_question_of_day(force: bool = False) -> bool:
         reel_path = image_path.with_suffix(".mp4")
         try:
             save_image(image, image_path)
-            mood = classify_mood(caption)
-            song = select_song(mood)
+            song = select_song()
             if not create_reel(image_path, reel_path, song):
                 raise RuntimeError("Reel video generation failed")
             reel_id = post_reel(caption, str(reel_path))

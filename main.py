@@ -32,7 +32,7 @@ from src.match_fetcher     import fetch_matches
 from src.content_formatter import format_caption, format_image_brief
 from src.image_creator     import create_post_image, save_image
 from src.graph_poster      import post_photo, post_reel
-from src.reel_creator      import classify_mood, create_reel, select_song
+from src.reel_creator      import create_reel, select_song
 from src.story_tracker     import (is_posted, mark_posted,
                                    telegram_was_notified,
                                    mark_telegram_notifications)
@@ -140,10 +140,8 @@ def _run_reel_pipeline(caption: str, image_path: Path, reel_path: Path, dry_run:
     """The second half of the pipeline; errors never undo a successful post."""
     print("[REEL] Starting Reel pipeline…")
     try:
-        print("[REEL] Asking Groq AI for mood…")
-        mood = classify_mood(caption)
-        print(f"[REEL] Mood: {mood}")
-        song = select_song(mood)
+        print("[REEL] Choosing a random song from the songs library…")
+        song = select_song()
         print(f"[REEL] Song: {song.relative_to(Path.cwd()) if song.is_relative_to(Path.cwd()) else song}")
         print("[REEL] Creating 10-second video…")
         if not create_reel(image_path, reel_path, song):
