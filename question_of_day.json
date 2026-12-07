@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "bank": [
+    {
+      "question": "Which player scored the fastest hat‑trick in FIFA World Cup history?",
+      "answer": "Hakan Şükür",
+      "fact_key": "Hakan_Sukur_fastest_hat_trick",
+      "source_url": "https://en.wikipedia.org/wiki/Hakan_S%C3%BCk%C3%BCr",
+      "fingerprint": "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5"
+    },
+    {
+      "question": "Which club won the first European Cup in 1955?",
+      "answer": "Real Madrid",
+      "fact_key": "Real_Madrid_first_Euro_Cup",
+      "source_url": "https://www.uefa.com/uefachampionsleague/history/seasons/1955/",
+      "fingerprint": "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478"
+    },
+    {
+      "question": "Who is the all‑time leading scorer for the Brazilian national team?",
+      "answer": "Pelé",
+      "fact_key": "Pelé_Brazil_top_scorer",
+      "source_url": "https://en.wikipedia.org/wiki/P%C3%A9l%C3%A9",
+      "fingerprint": "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43"
+    },
+    {
+      "question": "In which season did the UEFA Champions League first use a group stage?",
+      "answer": "1991‑92",
+      "fact_key": "UEFA_CL_group_stage_start",
+      "source_url": "https://www.uefa.com/uefachampionsleague/history/seasons/1991-92/",
+      "fingerprint": "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21"
+    },
+    {
+      "question": "Which country hosted the 1974 FIFA World Cup?",
+      "answer": "West Germany",
+      "fact_key": "1974_World_Cup_host",
+      "source_url": "https://www.fifa.com/worldcup/archive/1974",
+      "fingerprint": "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5"
+    },
+    {
+      "question": "Who won the Ballon d’Or in 1988?",
+      "answer": "Marco van Basten",
+      "fact_key": "BallonDor_1988_winner",
+      "source_url": "https://en.wikipedia.org/wiki/Mario_Van_Basten",
+      "fingerprint": "54443bc22863562033f99939bac8a7b06b1152f2e7acd5e052eab9f409a987af"
+    },
+    {
+      "question": "Which club holds the record for most consecutive UEFA Champions League titles?",
+      "answer": "Real Madrid (3 consecutive)",
+      "fact_key": "Real_Madrid_consecutive_CL_titles",
+      "source_url": "https://www.uefa.com/uefachampionsleague/history/seasons/2018-19/",
+      "fingerprint": "2001b4120d4fe8f1b4d2ba1a2d0f56598116d1617b5b493c93500479e89175b8"
+    },
+    {
+      "question": "Who scored the winning goal in the 1999 UEFA Champions League final?",
+      "answer": "Dennis Bergkamp",
+      "fact_key": "1999_CL_final_winner_goal",
+      "source_url": "https://www.uefa.com/uefachampionsleague/history/season=1999/matches/round=1345/match=59981/",
+      "fingerprint": "a0a6f3a31362122e1b68a4b40003b4ee89a5a24902055cef18ed00bbfbca2e29"
+    },
+    {
+      "question": "Who holds the record for most international caps?",
+      "answer": "Ahmed Hassan (184 caps)",
+      "fact_key": "Ahmed_Hassan_most_caps",
+      "source_url": "https://en.wikipedia.org/wiki/Ahmed_Hassan",
+      "fingerprint": "7791a9f90722b9b08b884b1a0db0b9dcedfa1b6d24e2173c29814c781a43c4d4"
+    },
+    {
+      "question": "Who was the first African player to win FIFA World Player of the Year?",
+      "answer": "George Weah",
+      "fact_key": "George_Weah_first_African_WPOY",
+      "source_url": "https://en.wikipedia.org/wiki/George_Weah",
+      "fingerprint": "c0bc75778dbc00853ae6b5154efd648d42a0fcc87ca0e8aa46163f38344e0c7e"
+    },
+    {
+      "question": "Which club won the inaugural Premier League title in 1992?",
+      "answer": "Manchester United",
+      "fact_key": "Premier_League_1992_winner",
+      "source_url": "https://www.premierleague.com/history/1992-93",
+      "fingerprint": "71e3ee19fdf7593775fcf8e743275b9a9e9226481c4ac25c8d9b40ea795d6ee4"
+    },
+    {
+      "question": "Who scored the first goal in the history of the English Premier League?",
+      "answer": "Dennis Bergkamp",
+      "fact_key": "Premier_League_first_goal",
+      "source_url": "https://www.premierleague.com/match/1",
+      "fingerprint": "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a"
+    },
+    {
+      "question": "Which country won the first FIFA Women’s World Cup?",
+      "answer": "United States",
+      "fact_key": "First_Womens_World_Cup_Winner",
+      "source_url": "https://www.fifa.com/womensworldcup/archive/usa1991",
+      "fingerprint": "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c"
+    },
+    {
+      "question": "Who was the youngest player to score in a World Cup final?",
+      "answer": "Pelé (17 years)",
+      "fact_key": "Pelé_youngest_World_Cup_final_goal",
+      "source_url": "https://en.wikipedia.org/wiki/P%C3%A9l%C3%A9",
+      "fingerprint": "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d"
+    },
+    {
+      "question": "Which club won the 2005 UEFA Champions League final known as the ‘Miracle of Istanbul’?",
+      "answer": "Liverpool",
+      "fact_key": "2005_CL_final_Miracle_of_Istanbul",
+      "source_url": "https://www.uefa.com/uefachampionsleague/history/season=2005/matches/round=2205/match=2032047/",
+      "fingerprint": "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb"
+    },
+    {
+      "question": "Who holds the record for most goals in a single Premier League season?",
+      "answer": "Alan Shearer (34 goals, 1992‑93)",
+      "fact_key": "Alan_Shearer_single_Premier_League_season_record",
+      "source_url": "https://www.premierleague.com/stats/top/players/goals?se=0&ha=0",
+      "fingerprint": "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754"
+    },
+    {
+      "question": "Which player scored the most goals in a single World Cup tournament?",
+      "answer": "Just Fontaine (13 goals, 1958)",
+      "fact_key": "Just_Fontaine_world_cup_goal_record",
+      "source_url": "https://en.wikipedia.org/wiki/Just_Fontaine",
+      "fingerprint": "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e"
+    },
+    {
+      "question": "Which club has won the most Serie A titles?",
+      "answer": "Juventus",
+      "fact_key": "Juventus_most_Serie_A_titles",
+      "source_url": "https://www.legaseriea.it/en/serie-a/history",
+      "fingerprint": "dddfc3bfc8af23162beaeb1490613c9cf31ad2ee75452264355f6bb5962793c3"
+    },
+    {
+      "question": "Which player scored the most goals in a calendar year?",
+      "answer": "Lionel Messi (91 goals, 2012)",
+      "fact_key": "Messi_91_goals_calendar_year",
+      "source_url": "https://www.fifa.com/news/record-breaking-messi-2012",
+      "fingerprint": "0fc15a7e90eac35801c7a68c70a9f5bb2d537a8263e4a7cdc4d2e50c4cb70542"
+    },
+    {
+      "question": "Which national team won the 2010 FIFA World Cup?",
+      "answer": "Spain",
+      "fact_key": "Spain_2010_World_Cup_winner",
+      "source_url": "https://www.fifa.com/worldcup/archive/southafrica2010",
+      "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
+    }
+  ],
+  "next_index": 1,
+  "seen": [
+    "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5"
+  ],
+  "used_fact_keys": [
+    "Hakan_Sukur_fastest_hat_trick"
+  ],
+  "days": {
+    "2026-12-07": {
+      "question": {
+        "question": "Which player scored the fastest hat‑trick in FIFA World Cup history?",
+        "answer": "Hakan Şükür",
+        "fact_key": "Hakan_Sukur_fastest_hat_trick",
+        "source_url": "https://en.wikipedia.org/wiki/Hakan_S%C3%BCk%C3%BCr",
+        "fingerprint": "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5"
+      },
+      "caption_copy": "Prepare to witness the most epic clash of confidence, as fans throw their hats into the ring of trivia. Who will claim the crown of certainty?",
+      "image_brief": "Prepare to witness the most epic clash of confidence, as fans throw their hats into...",
+      "photo_id": "1205292719333556_122134969677378089",
+      "photo_comment_done": true,
+      "reel_id": "1217740613911860",
+      "reel_comment_done": true
+    }
+  }
+}
