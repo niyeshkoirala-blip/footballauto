@@ -21,9 +21,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 3,
+          "attempts": 4,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-07T21:06:23.147612+00:00"
+          "next_attempt_at": "2026-12-07T22:06:24.980751+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -595,7 +595,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 2, \"shootout\": null}, \"scorers\": [\"\\u26bd Kieron Bowie 11'\", \"\\u26bd Andrea Adorante 48' (assist: Antoine Hainaut)\", \"\\u26bd Andrea Adorante 73'\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T20:45:14.941166+00:00",
       "correction_check_due_at": "2026-12-08T20:45:14.941166+00:00",
-      "updated_at": "2026-12-07T20:51:23.147612+00:00"
+      "updated_at": "2026-12-07T21:06:24.980751+00:00"
     },
     "401875107": {
       "fixture": {
