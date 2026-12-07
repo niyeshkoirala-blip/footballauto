@@ -39,7 +39,7 @@ LEAGUES = {
     "uefa.champions": "Champions League",
 }
 
-CACHE_TTL = 600          # 10 min; 18 calls per refresh, the daemon polls every 30s
+CACHE_TTL = 600          # 10 min; 6 calls per refresh, the daemon polls every 60s
 _cache: tuple[float, list] = (0.0, [])
 
 
@@ -48,7 +48,6 @@ def _fetch(league: str, date_range: str) -> list[dict]:
     try:
         r = requests.get(SCOREBOARD.format(league=league),
                          params={"dates": date_range}, timeout=15)
-        r.raise_for_status()
         events = r.json().get("events") or []
     except Exception as e:                     # network hiccup must not kill a poll
         print(f"  [match_fetcher] {league}: {e}")
@@ -65,19 +64,9 @@ def _all_events(now: datetime) -> list[dict]:
     if time.time() - _cache[0] < CACHE_TTL:
         return _cache[1]
 
-    # ESPN accepts a single scoreboard date here; multi-day ranges return HTTP 400.
-    # Query the three dates separately so yesterday's results and tomorrow's
-    # fixtures are still available to the existing time-window filters.
-    dates = [(now + timedelta(days=offset)).strftime("%Y%m%d")
-             for offset in (-1, 0, 1)]
-    events = []
-    seen_ids = set()
-    for date in dates:
-        for league in LEAGUES:
-            for event in _fetch(league, date):
-                if event["id"] not in seen_ids:
-                    seen_ids.add(event["id"])
-                    events.append(event)
+    span   = "{}-{}".format((now - timedelta(days=1)).strftime("%Y%m%d"),
+                            (now + timedelta(days=1)).strftime("%Y%m%d"))
+    events = [e for league in LEAGUES for e in _fetch(league, span)]
     _cache = (time.time(), events)
     return events
 
