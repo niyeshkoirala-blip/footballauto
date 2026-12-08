@@ -142,14 +142,16 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 2,
+  "next_index": 3,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
-    "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478"
+    "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
+    "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
-    "Real_Madrid_first_Euro_Cup"
+    "Real_Madrid_first_Euro_Cup",
+    "Pelé_Brazil_top_scorer"
   ],
   "days": {
     "2026-12-07": {
@@ -180,6 +182,21 @@
       "photo_id": "1205292719333556_122135060835378089",
       "photo_comment_done": true,
       "reel_id": "1867160257842040",
+      "reel_comment_done": true
+    },
+    "2026-12-09": {
+      "question": {
+        "question": "Who is the all‑time leading scorer for the Brazilian national team?",
+        "answer": "Pelé",
+        "fact_key": "Pelé_Brazil_top_scorer",
+        "source_url": "https://en.wikipedia.org/wiki/P%C3%A9l%C3%A9",
+        "fingerprint": "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43"
+      },
+      "caption_copy": "When the arena lights blaze, the boldest fans step up, trumpeting their trivia prowess—only to find that the only thing certain is that the next question will still surprise them.",
+      "image_brief": "When the arena lights blaze, the boldest fans step up, trumpeting their trivia...",
+      "photo_id": "1205292719333556_122135182191378089",
+      "photo_comment_done": true,
+      "reel_id": "1157665977146976",
       "reel_comment_done": true
     }
   }
