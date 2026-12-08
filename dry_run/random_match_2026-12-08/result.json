@@ -1,0 +1,595 @@
+{
+  "id": "401882778",
+  "league": "esp.1",
+  "competition": "La Liga",
+  "kickoff": "2026-12-07T20:00:00+00:00",
+  "home": {
+    "name": "Sevilla",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "score": 6,
+    "halftime": 2,
+    "shootout": null
+  },
+  "away": {
+    "name": "Málaga",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "score": 1,
+    "halftime": 1,
+    "shootout": null
+  },
+  "status": "FT",
+  "status_detail": "FT",
+  "scorers": [
+    {
+      "text": "⚽ Rubén Vargas 8' (assist: Lucas Stassin)",
+      "team": "home"
+    },
+    {
+      "text": "⚽ Enrique Salas 13'",
+      "team": "away"
+    },
+    {
+      "text": "⚽ Gabriel Suazo 30' (assist: Juan Iglesias)",
+      "team": "home"
+    },
+    {
+      "text": "⚽ Youssouf Fofana 50' (assist: Felix Correia)",
+      "team": "home"
+    },
+    {
+      "text": "⚽ Rubén Vargas 68' (assist: Chidera Ejuke)",
+      "team": "home"
+    },
+    {
+      "text": "⚽ Peque 81' (assist: Chidera Ejuke)",
+      "team": "home"
+    },
+    {
+      "text": "⚽ Isaac Romero 85' (assist: Enrique Salas)",
+      "team": "home"
+    }
+  ],
+  "match_details": {
+    "venue": "Ramón Sánchez Pizjuán Stadium",
+    "city": "Sevilla",
+    "country": "Spain",
+    "attendance": 0,
+    "events": [
+      {
+        "minute": "8'",
+        "type": "Goal",
+        "text": "⚽ Rubén Vargas (assist Lucas Stassin)"
+      },
+      {
+        "minute": "27'",
+        "type": "Yellow Card",
+        "text": "🟨 Rubén Vargas (Sevilla)"
+      },
+      {
+        "minute": "30'",
+        "type": "Goal",
+        "text": "⚽ Gabriel Suazo (assist Juan Iglesias)"
+      },
+      {
+        "minute": "38'",
+        "type": "Yellow Card",
+        "text": "🟨 Ángel Recio (Malaga)"
+      },
+      {
+        "minute": "50'",
+        "type": "Goal",
+        "text": "⚽ Youssouf Fofana (assist Felix Correia)"
+      },
+      {
+        "minute": "55'",
+        "type": "Yellow Card",
+        "text": "🟨 Diego Murillo (Malaga)"
+      },
+      {
+        "minute": "56'",
+        "type": "Substitution",
+        "text": "🔁 Malaga. Ramón Enríquez for Joaquín Muñoz"
+      },
+      {
+        "minute": "56'",
+        "type": "Substitution",
+        "text": "🔁 Malaga. José Salinas for Ángel Recio"
+      },
+      {
+        "minute": "59'",
+        "type": "Yellow Card",
+        "text": "🟨 Carlos Puga (Malaga)"
+      },
+      {
+        "minute": "65'",
+        "type": "Substitution",
+        "text": "🔁 Sevilla. Chidera Ejuke for Félix Correia"
+      },
+      {
+        "minute": "65'",
+        "type": "Substitution",
+        "text": "🔁 Sevilla. Isaac Romero for Lucas Stassin"
+      },
+      {
+        "minute": "68'",
+        "type": "Goal",
+        "text": "⚽ Rubén Vargas (assist Chidera Ejuke)"
+      },
+      {
+        "minute": "70'",
+        "type": "Substitution",
+        "text": "🔁 Malaga. Dani Lorenzo for Izan Merino"
+      },
+      {
+        "minute": "70'",
+        "type": "Substitution",
+        "text": "🔁 Malaga. Juan Cruz for Jens Cajuste"
+      },
+      {
+        "minute": "74'",
+        "type": "Substitution",
+        "text": "🔁 Sevilla. Robbie Ure for Rubén Vargas"
+      },
+      {
+        "minute": "74'",
+        "type": "Substitution",
+        "text": "🔁 Sevilla. Peque Fernández for Lucien Agoumé"
+      },
+      {
+        "minute": "80'",
+        "type": "Substitution",
+        "text": "🔁 Malaga. Juan Berrocal for Carlos Puga"
+      },
+      {
+        "minute": "81'",
+        "type": "Goal",
+        "text": "⚽ Peque (assist Chidera Ejuke)"
+      },
+      {
+        "minute": "84'",
+        "type": "Substitution",
+        "text": "🔁 Sevilla. Arouna Sangante for Juan Iglesias"
+      },
+      {
+        "minute": "90'",
+        "type": "Yellow Card",
+        "text": "🟨 Giorgi Kochorashvili (Sevilla)"
+      }
+    ],
+    "team_stats": {
+      "home": [
+        {
+          "name": "foulsCommitted",
+          "label": "Fouls",
+          "value": "18",
+          "raw": "18"
+        },
+        {
+          "name": "yellowCards",
+          "label": "Yellow Cards",
+          "value": "2",
+          "raw": "2"
+        },
+        {
+          "name": "redCards",
+          "label": "Red Cards",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "offsides",
+          "label": "Offsides",
+          "value": "3",
+          "raw": "3"
+        },
+        {
+          "name": "wonCorners",
+          "label": "Corner Kicks",
+          "value": "5",
+          "raw": "5"
+        },
+        {
+          "name": "saves",
+          "label": "Saves",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "possessionPct",
+          "label": "Possession",
+          "value": "50.9",
+          "raw": "50.9"
+        },
+        {
+          "name": "totalShots",
+          "label": "SHOTS",
+          "value": "17",
+          "raw": "17"
+        },
+        {
+          "name": "shotsOnTarget",
+          "label": "ON GOAL",
+          "value": "9",
+          "raw": "9"
+        },
+        {
+          "name": "shotPct",
+          "label": "On Target %",
+          "value": "0.5",
+          "raw": "0.5"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "label": "Penalty Goals",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "penaltyKickShots",
+          "label": "Penalty Kicks Taken",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "accuratePasses",
+          "label": "Accurate Passes",
+          "value": "301",
+          "raw": "301"
+        },
+        {
+          "name": "totalPasses",
+          "label": "Passes",
+          "value": "406",
+          "raw": "406"
+        },
+        {
+          "name": "passPct",
+          "label": "Pass Completion %",
+          "value": "0.7",
+          "raw": "0.7"
+        },
+        {
+          "name": "accurateCrosses",
+          "label": "Accurate Crosses",
+          "value": "10",
+          "raw": "10"
+        },
+        {
+          "name": "totalCrosses",
+          "label": "Crosses",
+          "value": "19",
+          "raw": "19"
+        },
+        {
+          "name": "crossPct",
+          "label": "Cross %",
+          "value": "0.5",
+          "raw": "0.5"
+        },
+        {
+          "name": "totalLongBalls",
+          "label": "Long Balls",
+          "value": "50",
+          "raw": "50"
+        },
+        {
+          "name": "accurateLongBalls",
+          "label": "Accurate Long Balls",
+          "value": "22",
+          "raw": "22"
+        },
+        {
+          "name": "longballPct",
+          "label": "Long Balls %",
+          "value": "0.4",
+          "raw": "0.4"
+        },
+        {
+          "name": "blockedShots",
+          "label": "Blocked Shots",
+          "value": "3",
+          "raw": "3"
+        },
+        {
+          "name": "effectiveTackles",
+          "label": "Effective Tackles",
+          "value": "17",
+          "raw": "17"
+        },
+        {
+          "name": "totalTackles",
+          "label": "Tackles",
+          "value": "24",
+          "raw": "24"
+        },
+        {
+          "name": "tacklePct",
+          "label": "Tackle %",
+          "value": "0.7",
+          "raw": "0.7"
+        },
+        {
+          "name": "interceptions",
+          "label": "Interceptions",
+          "value": "14",
+          "raw": "14"
+        },
+        {
+          "name": "effectiveClearance",
+          "label": "Effective Clearances",
+          "value": "16",
+          "raw": "16"
+        },
+        {
+          "name": "totalClearance",
+          "label": "Clearances",
+          "value": "16",
+          "raw": "16"
+        }
+      ],
+      "away": [
+        {
+          "name": "foulsCommitted",
+          "label": "Fouls",
+          "value": "11",
+          "raw": "11"
+        },
+        {
+          "name": "yellowCards",
+          "label": "Yellow Cards",
+          "value": "3",
+          "raw": "3"
+        },
+        {
+          "name": "redCards",
+          "label": "Red Cards",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "offsides",
+          "label": "Offsides",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "wonCorners",
+          "label": "Corner Kicks",
+          "value": "4",
+          "raw": "4"
+        },
+        {
+          "name": "saves",
+          "label": "Saves",
+          "value": "3",
+          "raw": "3"
+        },
+        {
+          "name": "possessionPct",
+          "label": "Possession",
+          "value": "49.1",
+          "raw": "49.1"
+        },
+        {
+          "name": "totalShots",
+          "label": "SHOTS",
+          "value": "9",
+          "raw": "9"
+        },
+        {
+          "name": "shotsOnTarget",
+          "label": "ON GOAL",
+          "value": "1",
+          "raw": "1"
+        },
+        {
+          "name": "shotPct",
+          "label": "On Target %",
+          "value": "0.1",
+          "raw": "0.1"
+        },
+        {
+          "name": "penaltyKickGoals",
+          "label": "Penalty Goals",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "penaltyKickShots",
+          "label": "Penalty Kicks Taken",
+          "value": "0",
+          "raw": "0"
+        },
+        {
+          "name": "accuratePasses",
+          "label": "Accurate Passes",
+          "value": "309",
+          "raw": "309"
+        },
+        {
+          "name": "totalPasses",
+          "label": "Passes",
+          "value": "394",
+          "raw": "394"
+        },
+        {
+          "name": "passPct",
+          "label": "Pass Completion %",
+          "value": "0.8",
+          "raw": "0.8"
+        },
+        {
+          "name": "accurateCrosses",
+          "label": "Accurate Crosses",
+          "value": "2",
+          "raw": "2"
+        },
+        {
+          "name": "totalCrosses",
+          "label": "Crosses",
+          "value": "17",
+          "raw": "17"
+        },
+        {
+          "name": "crossPct",
+          "label": "Cross %",
+          "value": "0.1",
+          "raw": "0.1"
+        },
+        {
+          "name": "totalLongBalls",
+          "label": "Long Balls",
+          "value": "58",
+          "raw": "58"
+        },
+        {
+          "name": "accurateLongBalls",
+          "label": "Accurate Long Balls",
+          "value": "20",
+          "raw": "20"
+        },
+        {
+          "name": "longballPct",
+          "label": "Long Balls %",
+          "value": "0.3",
+          "raw": "0.3"
+        },
+        {
+          "name": "blockedShots",
+          "label": "Blocked Shots",
+          "value": "3",
+          "raw": "3"
+        },
+        {
+          "name": "effectiveTackles",
+          "label": "Effective Tackles",
+          "value": "8",
+          "raw": "8"
+        },
+        {
+          "name": "totalTackles",
+          "label": "Tackles",
+          "value": "13",
+          "raw": "13"
+        },
+        {
+          "name": "tacklePct",
+          "label": "Tackle %",
+          "value": "0.6",
+          "raw": "0.6"
+        },
+        {
+          "name": "interceptions",
+          "label": "Interceptions",
+          "value": "11",
+          "raw": "11"
+        },
+        {
+          "name": "effectiveClearance",
+          "label": "Effective Clearances",
+          "value": "27",
+          "raw": "27"
+        },
+        {
+          "name": "totalClearance",
+          "label": "Clearances",
+          "value": "27",
+          "raw": "27"
+        }
+      ]
+    },
+    "lineups": {
+      "home": {
+        "team": "Sevilla",
+        "formation": "4-2-3-1",
+        "starters": [
+          "Odisseas Vlachodimos",
+          "Enrique Salas",
+          "Andrés Castrín",
+          "Gabriel Suazo",
+          "Juan Iglesias",
+          "Youssouf Fofana",
+          "Lucien Agoumé",
+          "Giorgi Kochorashvili",
+          "Lucas Stassin",
+          "Felix Correia",
+          "Rubén Vargas"
+        ]
+      },
+      "away": {
+        "team": "Málaga",
+        "formation": "3-5-2",
+        "starters": [
+          "Alfonso Herrero",
+          "Diego Murillo",
+          "Ángel Recio",
+          "Carlos Puga",
+          "Pablo Martínez",
+          "Jens Cajuste",
+          "Izan Merino",
+          "Joaquín Muñoz",
+          "David Larrubia",
+          "Adrián Niño",
+          "Chupete"
+        ]
+      }
+    },
+    "player_leaders": [
+      {
+        "team": "Sevilla",
+        "leaders": [
+          {
+            "category": "Total Shots",
+            "player": "Rubén Vargas",
+            "value": "3"
+          },
+          {
+            "category": "Accurate Passes",
+            "player": "Giorgi Kochorashvili",
+            "value": "43"
+          },
+          {
+            "category": "Defensive Interventions",
+            "player": "Enrique Salas",
+            "value": "13"
+          },
+          {
+            "category": "Saves",
+            "player": "Odisseas Vlachodimos",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "team": "Málaga",
+        "leaders": [
+          {
+            "category": "Total Shots",
+            "player": "Chupete",
+            "value": "4"
+          },
+          {
+            "category": "Accurate Passes",
+            "player": "Diego Murillo",
+            "value": "56"
+          },
+          {
+            "category": "Defensive Interventions",
+            "player": "Diego Murillo",
+            "value": "14"
+          },
+          {
+            "category": "Saves",
+            "player": "Alfonso Herrero",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "broadcasts": [
+      "ESPN Deportes",
+      "ESPN+"
+    ]
+  },
+  "demo": true
+}

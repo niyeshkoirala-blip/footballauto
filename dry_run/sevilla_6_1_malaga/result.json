@@ -1,0 +1,18 @@
+{
+  "id": "dry-run-sevilla-malaga",
+  "competition": "La Liga",
+  "status": "FT",
+  "demo": true,
+  "home": {"name": "Sevilla", "score": 6, "halftime": 2, "logo": "", "shootout": null},
+  "away": {"name": "Málaga", "score": 1, "halftime": 1, "logo": "", "shootout": null},
+  "match_details": {"venue": "Ramón Sánchez Pizjuán Stadium", "city": "Sevilla", "country": "Spain"},
+  "scorers": [
+    {"team": "home", "text": "⚽ Rubén Vargas 8' (assist: Lucas St...)"},
+    {"team": "away", "text": "⚽ Enrique Salas 13'"},
+    {"team": "home", "text": "⚽ Gabriel Suazo 30' (assist: Juan Igl...)"},
+    {"team": "away", "text": "⚽ Youssouf Fofana 50' (assist: Felix...)"},
+    {"team": "home", "text": "⚽ Rubén Vargas 68' (assist: Chidera Ejuke)"},
+    {"team": "away", "text": "⚽ Peque 81' (assist: Chidera Ejuke)"},
+    {"team": "home", "text": "⚽ Isaac Romero 85' (assist: Enrique ...)"}
+  ]
+}

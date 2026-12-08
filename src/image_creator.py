@@ -403,7 +403,7 @@ def create_result_scorecard(result: dict, page_name: str = "PITCH SIDE NEWS") ->
     comp_font = _body(34, "Bold")
     score_font = _display(116)
     detail_font = _body(30, "SemiBold")
-    _draw_lines(draw, margin, 52, [page_name.upper()], brand_font, 36, GREEN)
+    _draw_lines(draw, margin, 52, ["MATCH RESULT"], brand_font, 36, GREEN)
     _draw_lines(draw, margin, 135, ["FULL TIME"], title_font, 98, WHITE)
     competition_y = 252
     if result.get("demo"):
@@ -426,9 +426,15 @@ def create_result_scorecard(result: dict, page_name: str = "PITCH SIDE NEWS") ->
     panel = (margin, 390, width - margin, 925)
     draw.rounded_rectangle(panel, radius=22, fill=(13, 28, 50))
     home, away = result["home"], result["away"]
+    # Green divider separates the team areas and ends before the score row.
+    draw.rounded_rectangle((536, 465, 544, 716), radius=4, fill=GREEN)
     _draw_team_badge(canvas, home.get("logo", ""), 300, 545, home.get("name", ""))
     _draw_team_badge(canvas, away.get("logo", ""), 780, 545, away.get("name", ""))
     label_font = _body(32, "Bold")
+    home_score, away_score = int(home.get("score", 0)), int(away.get("score", 0))
+    if result.get("status") == "PEN" and home.get("shootout") is not None and away.get("shootout") is not None:
+        home_score, away_score = int(home["shootout"]), int(away["shootout"])
+    winner_side = "home" if home_score > away_score else "away" if away_score > home_score else ""
     for team, x in ((home, 300), (away, 780)):
         name = team["name"]
         size = 35
@@ -438,6 +444,15 @@ def create_result_scorecard(result: dict, page_name: str = "PITCH SIDE NEWS") ->
             font = _body(size, "Bold")
         _draw_lines(draw, int(x - draw.textlength(name, font=font) / 2), 680,
                     [name], font, 42, WHITE)
+    if winner_side:
+        winner_x = 300 if winner_side == "home" else 780
+        tag_font = _body(19, "ExtraBold")
+        tag_text = "WINNER"
+        tag_width = draw.textlength(tag_text, font=tag_font) + 24
+        tag_box = (winner_x - tag_width / 2, 445, winner_x + tag_width / 2, 477)
+        draw.rounded_rectangle(tag_box, radius=10, fill=GREEN)
+        draw.text((winner_x - draw.textlength(tag_text, font=tag_font) / 2, 450),
+                  tag_text, font=tag_font, fill=NAVY)
     score_text = f"{home['score']}  –  {away['score']}"
     score_w = draw.textlength(score_text, font=score_font)
     _draw_lines(draw, int((width - score_w) / 2), 750, [score_text], score_font, 122, WHITE)
@@ -460,15 +475,42 @@ def create_result_scorecard(result: dict, page_name: str = "PITCH SIDE NEWS") ->
         detail_y += 54
     scorers = result.get("scorers") or []
     if scorers:
-        scorer_font = _body(28, "SemiBold")
-        columns = (scorers[::2], scorers[1::2])
-        for col, entries in enumerate(columns):
+        columns = ([], [])
+        for scorer_index, item in enumerate(scorers):
+            if isinstance(item, dict):
+                line, side = item.get("text", ""), item.get("team", "")
+                side = str(side).casefold()
+                col = 0 if side == "home" or side == home.get("name", "").casefold() else 1
+            else:
+                line, col = str(item), scorer_index % 2
+            line = line.replace("⚽", "").replace("′", " min").strip()
+            columns[col].append(line)
+        font_size = 26
+        wrapped = None
+        while font_size >= 14:
+            font = _body(font_size, "SemiBold")
+            wrapped = []
+            for entries in columns:
+                out = []
+                for line in entries:
+                    words, row = line.split(), ""
+                    for word in words:
+                        candidate = f"{row} {word}".strip()
+                        if row and draw.textlength(candidate, font=font) > 445:
+                            out.append(row); row = word
+                        else:
+                            row = candidate
+                    if row: out.append(row)
+                wrapped.append(out)
+            if max((len(c) for c in wrapped), default=0) * (font_size + 8) <= 220:
+                break
+            font_size -= 2
+        font = _body(font_size, "SemiBold")
+        for col, rows in enumerate(wrapped or []):
             x = 72 if col == 0 else 552
-            for row, line in enumerate(entries[:6]):
-                line = line.replace("⚽", "").replace("′", " min").strip()
-                while draw.textlength(line, font=scorer_font) > 445 and len(line) > 10:
-                    line = line[:-2] + "…"
-                _draw_lines(draw, x, detail_y + row * 38, [line], scorer_font, 36, WHITE)
+            for row, line in enumerate(rows):
+                _draw_lines(draw, x, detail_y + row * (font_size + 8), [line], font,
+                            font_size + 6, WHITE)
     draw.line((margin, 1280, width - margin, 1280), fill=RULE, width=2)
     brand_w = draw.textlength(page_name.upper(), font=_display(28))
     _draw_lines(draw, int((width - brand_w) / 2), 1290,

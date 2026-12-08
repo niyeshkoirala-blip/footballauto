@@ -182,7 +182,12 @@ def _add_scorers(result: dict) -> bool:
                 description = f"⚽ {scorer}{f' {minute}' if minute else ''}"
                 if assist:
                     description += f" (assist: {assist})"
-                names.append(description)
+                team = play.get("team") or {}
+                team_name = team.get("displayName", "") if isinstance(team, dict) else ""
+                side = next((side for side in ("home", "away")
+                             if team_name and team_name.casefold() ==
+                             result.get(side, {}).get("name", "").casefold()), "")
+                names.append({"text": description, "team": side or team_name})
         result["scorers"] = names[:12]
 
         key_events = summary.get("keyEvents") or []
