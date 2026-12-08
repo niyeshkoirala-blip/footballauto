@@ -17,7 +17,8 @@
           "post_id": "1205292719333556_122135051355378089",
           "photo_id": "122135051325378089",
           "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/944215042_122135051331378089_633800703071025257_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=WwJU6ZmJTz8Q7kNvwHA5Nnf&_nc_oc=AdrhjEzEJ44blwySV5ubtEDMFUe4qeQ3bvysOfBQqpPHj_FVCq6GAzJPQn5ieZ1Iq3c&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=xMsYtUm6EjiCaEdhHLG5Fw&_nc_tpa=Q5bMBQIJk0j14cGF2UM9m6UzCuJdTAz8kXOUWxq1-5k5acbxL0RNqojF6VAlkNUgrB3CxZchqP1mdDVFtg&oh=00_AQU3RDXhDEG0fKb_M5mzK7tofrrdWM5OJGaruWD-DAqlNQ&oe=6B1CE77B",
-          "published_at": "2026-12-07T20:45:14.941166+00:00"
+          "published_at": "2026-12-07T20:45:14.941166+00:00",
+          "correction_updated_at": "2026-12-08T20:45:15.511010+00:00"
         },
         "instagram": {
           "status": "retry",
@@ -38,14 +39,14 @@
           "name": "Venezia",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
           "score": 2,
-          "halftime": 0,
+          "halftime": null,
           "shootout": null
         },
         "away": {
           "name": "Sassuolo",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
           "score": 1,
-          "halftime": 1,
+          "halftime": null,
           "shootout": null
         },
         "status": "FT",
@@ -54,548 +55,42 @@
           "⚽ Kieron Bowie 11'",
           "⚽ Andrea Adorante 48' (assist: Antoine Hainaut)",
           "⚽ Andrea Adorante 73'"
-        ],
-        "match_details": {
-          "venue": "Stadio Pier Luigi Penzo",
-          "city": "Venezia",
-          "country": "Italy",
-          "attendance": 0,
-          "events": [
-            {
-              "minute": "11'",
-              "type": "Goal",
-              "text": "⚽ Kieron Bowie"
-            },
-            {
-              "minute": "18'",
-              "type": "Red Card",
-              "text": "🟥 Kieron Bowie (Sassuolo)"
-            },
-            {
-              "minute": "22'",
-              "type": "Yellow Card",
-              "text": "🟨 Simon Sohm (Venezia)"
-            },
-            {
-              "minute": "45'",
-              "type": "Yellow Card",
-              "text": "🟨 Matías Moreno (Venezia)"
-            },
-            {
-              "minute": "45'",
-              "type": "Substitution",
-              "text": "🔁 Venezia. Andrea Adorante for Matías Moreno"
-            },
-            {
-              "minute": "45'",
-              "type": "Substitution",
-              "text": "🔁 Sassuolo. Ignace Van der Brempt for Darryl Bakola"
-            },
-            {
-              "minute": "45'",
-              "type": "Substitution",
-              "text": "🔁 Venezia. Matteo Dagasso for Simon Sohm"
-            },
-            {
-              "minute": "48'",
-              "type": "Goal",
-              "text": "⚽ Andrea Adorante (assist Antoine Hainaut)"
-            },
-            {
-              "minute": "49'",
-              "type": "Yellow Card",
-              "text": "🟨 Kike Pérez (Venezia)"
-            },
-            {
-              "minute": "53'",
-              "type": "Substitution",
-              "text": "🔁 Venezia. Toma Basic for Kike Pérez"
-            },
-            {
-              "minute": "64'",
-              "type": "Yellow Card",
-              "text": "🟨 Armand Laurienté (Sassuolo)"
-            },
-            {
-              "minute": "66'",
-              "type": "Yellow Card",
-              "text": "🟨 Gianluca Busio (Venezia)"
-            },
-            {
-              "minute": "70'",
-              "type": "Substitution",
-              "text": "🔁 Venezia. Toni Fernández for Gianluca Busio"
-            },
-            {
-              "minute": "71'",
-              "type": "Substitution",
-              "text": "🔁 Sassuolo. Ibrahim Sulemana for Armand Laurienté"
-            },
-            {
-              "minute": "79'",
-              "type": "Yellow Card",
-              "text": "🟨 Duje Caleta-Car (Sassuolo)"
-            },
-            {
-              "minute": "81'",
-              "type": "Substitution",
-              "text": "🔁 Sassuolo. Sebastiano Esposito for Sebastian Walukiewicz"
-            },
-            {
-              "minute": "82'",
-              "type": "Substitution",
-              "text": "🔁 Sassuolo. Benja Domínguez for Kristian Thorstvedt"
-            },
-            {
-              "minute": "82'",
-              "type": "Substitution",
-              "text": "🔁 Sassuolo. Rafa Obrador for Josh Doig"
-            },
-            {
-              "minute": "83'",
-              "type": "Substitution",
-              "text": "🔁 Venezia. Pasquale Mazzocchi for Akor Adams"
-            },
-            {
-              "minute": "90'+6'",
-              "type": "Yellow Card",
-              "text": "🟨 Antoine Hainaut (Venezia)"
-            }
-          ],
-          "team_stats": {
-            "home": [
-              {
-                "name": "foulsCommitted",
-                "label": "Fouls",
-                "value": "15",
-                "raw": "15"
-              },
-              {
-                "name": "yellowCards",
-                "label": "Yellow Cards",
-                "value": "5",
-                "raw": "5"
-              },
-              {
-                "name": "redCards",
-                "label": "Red Cards",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "offsides",
-                "label": "Offsides",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "wonCorners",
-                "label": "Corner Kicks",
-                "value": "8",
-                "raw": "8"
-              },
-              {
-                "name": "saves",
-                "label": "Saves",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "possessionPct",
-                "label": "Possession",
-                "value": "65.5",
-                "raw": "65.5"
-              },
-              {
-                "name": "totalShots",
-                "label": "SHOTS",
-                "value": "30",
-                "raw": "30"
-              },
-              {
-                "name": "shotsOnTarget",
-                "label": "ON GOAL",
-                "value": "8",
-                "raw": "8"
-              },
-              {
-                "name": "shotPct",
-                "label": "On Target %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "penaltyKickGoals",
-                "label": "Penalty Goals",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "penaltyKickShots",
-                "label": "Penalty Kicks Taken",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "accuratePasses",
-                "label": "Accurate Passes",
-                "value": "506",
-                "raw": "506"
-              },
-              {
-                "name": "totalPasses",
-                "label": "Passes",
-                "value": "569",
-                "raw": "569"
-              },
-              {
-                "name": "passPct",
-                "label": "Pass Completion %",
-                "value": "0.9",
-                "raw": "0.9"
-              },
-              {
-                "name": "accurateCrosses",
-                "label": "Accurate Crosses",
-                "value": "12",
-                "raw": "12"
-              },
-              {
-                "name": "totalCrosses",
-                "label": "Crosses",
-                "value": "35",
-                "raw": "35"
-              },
-              {
-                "name": "crossPct",
-                "label": "Cross %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "totalLongBalls",
-                "label": "Long Balls",
-                "value": "34",
-                "raw": "34"
-              },
-              {
-                "name": "accurateLongBalls",
-                "label": "Accurate Long Balls",
-                "value": "15",
-                "raw": "15"
-              },
-              {
-                "name": "longballPct",
-                "label": "Long Balls %",
-                "value": "0.4",
-                "raw": "0.4"
-              },
-              {
-                "name": "blockedShots",
-                "label": "Blocked Shots",
-                "value": "12",
-                "raw": "12"
-              },
-              {
-                "name": "effectiveTackles",
-                "label": "Effective Tackles",
-                "value": "6",
-                "raw": "6"
-              },
-              {
-                "name": "totalTackles",
-                "label": "Tackles",
-                "value": "9",
-                "raw": "9"
-              },
-              {
-                "name": "tacklePct",
-                "label": "Tackle %",
-                "value": "0.7",
-                "raw": "0.7"
-              },
-              {
-                "name": "interceptions",
-                "label": "Interceptions",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "effectiveClearance",
-                "label": "Effective Clearances",
-                "value": "22",
-                "raw": "22"
-              },
-              {
-                "name": "totalClearance",
-                "label": "Clearances",
-                "value": "22",
-                "raw": "22"
-              }
-            ],
-            "away": [
-              {
-                "name": "foulsCommitted",
-                "label": "Fouls",
-                "value": "10",
-                "raw": "10"
-              },
-              {
-                "name": "yellowCards",
-                "label": "Yellow Cards",
-                "value": "2",
-                "raw": "2"
-              },
-              {
-                "name": "redCards",
-                "label": "Red Cards",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "offsides",
-                "label": "Offsides",
-                "value": "4",
-                "raw": "4"
-              },
-              {
-                "name": "wonCorners",
-                "label": "Corner Kicks",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "saves",
-                "label": "Saves",
-                "value": "5",
-                "raw": "5"
-              },
-              {
-                "name": "possessionPct",
-                "label": "Possession",
-                "value": "34.5",
-                "raw": "34.5"
-              },
-              {
-                "name": "totalShots",
-                "label": "SHOTS",
-                "value": "10",
-                "raw": "10"
-              },
-              {
-                "name": "shotsOnTarget",
-                "label": "ON GOAL",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "shotPct",
-                "label": "On Target %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "penaltyKickGoals",
-                "label": "Penalty Goals",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "penaltyKickShots",
-                "label": "Penalty Kicks Taken",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "accuratePasses",
-                "label": "Accurate Passes",
-                "value": "231",
-                "raw": "231"
-              },
-              {
-                "name": "totalPasses",
-                "label": "Passes",
-                "value": "302",
-                "raw": "302"
-              },
-              {
-                "name": "passPct",
-                "label": "Pass Completion %",
-                "value": "0.8",
-                "raw": "0.8"
-              },
-              {
-                "name": "accurateCrosses",
-                "label": "Accurate Crosses",
-                "value": "4",
-                "raw": "4"
-              },
-              {
-                "name": "totalCrosses",
-                "label": "Crosses",
-                "value": "14",
-                "raw": "14"
-              },
-              {
-                "name": "crossPct",
-                "label": "Cross %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "totalLongBalls",
-                "label": "Long Balls",
-                "value": "58",
-                "raw": "58"
-              },
-              {
-                "name": "accurateLongBalls",
-                "label": "Accurate Long Balls",
-                "value": "20",
-                "raw": "20"
-              },
-              {
-                "name": "longballPct",
-                "label": "Long Balls %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "blockedShots",
-                "label": "Blocked Shots",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "effectiveTackles",
-                "label": "Effective Tackles",
-                "value": "5",
-                "raw": "5"
-              },
-              {
-                "name": "totalTackles",
-                "label": "Tackles",
-                "value": "10",
-                "raw": "10"
-              },
-              {
-                "name": "tacklePct",
-                "label": "Tackle %",
-                "value": "0.5",
-                "raw": "0.5"
-              },
-              {
-                "name": "interceptions",
-                "label": "Interceptions",
-                "value": "8",
-                "raw": "8"
-              },
-              {
-                "name": "effectiveClearance",
-                "label": "Effective Clearances",
-                "value": "35",
-                "raw": "35"
-              },
-              {
-                "name": "totalClearance",
-                "label": "Clearances",
-                "value": "35",
-                "raw": "35"
-              }
-            ]
-          },
-          "lineups": {
-            "home": {
-              "team": "Venezia",
-              "formation": "3-5-2",
-              "starters": [
-                "Filip Stankovic",
-                "Matías Moreno",
-                "Juan Jesus",
-                "Redouane Halhal",
-                "Gianluca Busio",
-                "Enrique Perez",
-                "Simon Sohm",
-                "Ridgeciano Haps",
-                "Antoine Hainaut",
-                "Akor Adams",
-                "John Yeboah"
-              ]
-            },
-            "away": {
-              "team": "Sassuolo",
-              "formation": "4-3-3",
-              "starters": [
-                "Arijanet Muric",
-                "Duje Caleta-Car",
-                "Jay Idzes",
-                "Josh Doig",
-                "Sebastian Walukiewicz",
-                "Nemanja Matic",
-                "Kristian Thorstvedt",
-                "Darryl Bakola",
-                "Kieron Bowie",
-                "Armand Laurienté",
-                "Domenico Berardi"
-              ]
-            }
-          },
-          "player_leaders": [
-            {
-              "team": "Venezia",
-              "leaders": [
-                {
-                  "category": "Total Shots",
-                  "player": "Ridgeciano Haps",
-                  "value": "4"
-                },
-                {
-                  "category": "Accurate Passes",
-                  "player": "Redouane Halhal",
-                  "value": "68"
-                },
-                {
-                  "category": "Defensive Interventions",
-                  "player": "Redouane Halhal",
-                  "value": "11"
-                }
-              ]
-            },
-            {
-              "team": "Sassuolo",
-              "leaders": [
-                {
-                  "category": "Total Shots",
-                  "player": "Domenico Berardi",
-                  "value": "4"
-                },
-                {
-                  "category": "Accurate Passes",
-                  "player": "Nemanja Matic",
-                  "value": "46"
-                },
-                {
-                  "category": "Defensive Interventions",
-                  "player": "Jay Idzes",
-                  "value": "20"
-                },
-                {
-                  "category": "Saves",
-                  "player": "Arijanet Muric",
-                  "value": "5"
-                }
-              ]
-            }
-          ],
-          "broadcasts": [
-            "Paramount+"
-          ]
-        }
+        ]
       },
-      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 2, \"shootout\": null}, \"scorers\": [\"\\u26bd Kieron Bowie 11'\", \"\\u26bd Andrea Adorante 48' (assist: Antoine Hainaut)\", \"\\u26bd Andrea Adorante 73'\"], \"status\": \"FT\"}",
+      "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 2, \"shootout\": null}, \"scorers\": [\"\\u26bd Kieron Bowie 11'\", \"\\u26bd Andrea Adorante 48' (assist: Antoine Hainaut)\", \"\\u26bd Andrea Adorante 73'\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T20:45:14.941166+00:00",
       "correction_check_due_at": "2026-12-08T20:45:14.941166+00:00",
-      "updated_at": "2026-12-08T18:36:12.644115+00:00"
+      "updated_at": "2026-12-08T20:45:15.511010+00:00",
+      "corrected_at": "2026-12-08T20:45:15.511010+00:00",
+      "correction": {
+        "id": "401875011",
+        "league": "ita.1",
+        "competition": "Serie A",
+        "kickoff": "2026-12-07T17:30:00+00:00",
+        "home": {
+          "name": "Venezia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+          "score": 2,
+          "halftime": null,
+          "shootout": null
+        },
+        "away": {
+          "name": "Sassuolo",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+          "score": 1,
+          "halftime": null,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          "⚽ Kieron Bowie 11'",
+          "⚽ Andrea Adorante 48' (assist: Antoine Hainaut)",
+          "⚽ Andrea Adorante 73'"
+        ]
+      },
+      "correction_note": "Provider changed final data. Facebook caption update is attempted; the image and Instagram media remain to avoid a duplicate.",
+      "correction_checked_at": "2026-12-08T20:45:15.511010+00:00"
     },
     "401875107": {
       "fixture": {
@@ -1177,7 +672,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:00:13.319896+00:00",
       "correction_check_due_at": "2026-12-08T23:00:13.319896+00:00",
-      "updated_at": "2026-12-08T18:36:12.644115+00:00"
+      "updated_at": "2026-12-08T20:45:15.511010+00:00"
     },
     "401882778": {
       "fixture": {
@@ -1783,7 +1278,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 6, \"shootout\": null}, \"scorers\": [\"\\u26bd Rub\\u00e9n Vargas 8' (assist: Lucas Stassin)\", \"\\u26bd Enrique Salas 13'\", \"\\u26bd Gabriel Suazo 30' (assist: Juan Iglesias)\", \"\\u26bd Youssouf Fofana 50' (assist: Felix Correia)\", \"\\u26bd Rub\\u00e9n Vargas 68' (assist: Chidera Ejuke)\", \"\\u26bd Peque 81' (assist: Chidera Ejuke)\", \"\\u26bd Isaac Romero 85' (assist: Enrique Salas)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:16:03.518863+00:00",
       "correction_check_due_at": "2026-12-08T23:16:03.518863+00:00",
-      "updated_at": "2026-12-08T18:36:12.644115+00:00"
+      "updated_at": "2026-12-08T20:45:15.511010+00:00"
     },
     "401915290": {
       "fixture": {
