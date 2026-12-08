@@ -617,9 +617,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 5,
+          "attempts": 6,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-08T03:21:46.750054+00:00"
+          "next_attempt_at": "2026-12-08T06:22:16.061484+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -1177,7 +1177,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:00:13.319896+00:00",
       "correction_check_due_at": "2026-12-08T23:00:13.319896+00:00",
-      "updated_at": "2026-12-08T01:45:26.648044+00:00"
+      "updated_at": "2026-12-08T03:22:16.061484+00:00"
     },
     "401882778": {
       "fixture": {
@@ -1783,7 +1783,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 6, \"shootout\": null}, \"scorers\": [\"\\u26bd Rub\\u00e9n Vargas 8' (assist: Lucas Stassin)\", \"\\u26bd Enrique Salas 13'\", \"\\u26bd Gabriel Suazo 30' (assist: Juan Iglesias)\", \"\\u26bd Youssouf Fofana 50' (assist: Felix Correia)\", \"\\u26bd Rub\\u00e9n Vargas 68' (assist: Chidera Ejuke)\", \"\\u26bd Peque 81' (assist: Chidera Ejuke)\", \"\\u26bd Isaac Romero 85' (assist: Enrique Salas)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:16:03.518863+00:00",
       "correction_check_due_at": "2026-12-08T23:16:03.518863+00:00",
-      "updated_at": "2026-12-08T01:45:26.648044+00:00"
+      "updated_at": "2026-12-08T03:22:16.061484+00:00"
     },
     "401915290": {
       "fixture": {
