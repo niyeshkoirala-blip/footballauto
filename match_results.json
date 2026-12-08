@@ -108,7 +108,8 @@
           "post_id": "1205292719333556_122135059329378089",
           "photo_id": "122135059305378089",
           "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932800095_122135059311378089_6993424962924199258_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=tgIdEqJDNYgQ7kNvwGqaC2V&_nc_oc=Adr-apusw6XgSfuJzjXmVr6pS9N3-uKdkD7n6IRNIxSAXBN65JPAWirtzTgu0l4n8ik&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&edm=AMAeTUEEAAAA&_nc_gid=BNqOUoe6E-smOj7JUMKEHw&_nc_tpa=Q5bMBQI1KHj-6orJ_7aJA0_q8SPfZWb3oD6xk7pg4AwWg-hJWVofym4FXV_UGMy57RPdFq6zrRqSHf1ZYw&oh=00_AQVSzxn2l2whR_jdd0ZvFgdL1nxq28MCyf6V90SWdvPCNw&oe=6B1D1F93",
-          "published_at": "2026-12-07T23:00:13.319896+00:00"
+          "published_at": "2026-12-07T23:00:13.319896+00:00",
+          "correction_updated_at": "2026-12-08T23:00:21.717406+00:00"
         },
         "instagram": {
           "status": "retry",
@@ -129,14 +130,14 @@
           "name": "Fiorentina",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
           "score": 3,
-          "halftime": 2,
+          "halftime": null,
           "shootout": null
         },
         "away": {
           "name": "Cagliari",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
           "score": 1,
-          "halftime": 1,
+          "halftime": null,
           "shootout": null
         },
         "status": "FT",
@@ -146,533 +147,43 @@
           "⚽ Mateo Pellegrino 39' (assist: Álex Jiménez)",
           "⚽ Mateo Pellegrino 44'",
           "⚽ Christ Inao Oulaï 90'+2' (assist: Beto)"
-        ],
-        "match_details": {
-          "venue": "Stadio Artemio Franchi",
-          "city": "Firenze",
-          "country": "Italy",
-          "attendance": 0,
-          "events": [
-            {
-              "minute": "14'",
-              "type": "Goal",
-              "text": "⚽ Michel Adopo (assist Daniel Maldini)"
-            },
-            {
-              "minute": "30'",
-              "type": "Substitution",
-              "text": "🔁 Fiorentina. João Mário for Valde because of an injury"
-            },
-            {
-              "minute": "44'",
-              "type": "Goal",
-              "text": "⚽ Mateo Pellegrino"
-            },
-            {
-              "minute": "45'",
-              "type": "Substitution",
-              "text": "🔁 Cagliari. Nicola Grandu for Juan Rodríguez"
-            },
-            {
-              "minute": "52'",
-              "type": "Yellow Card",
-              "text": "🟨 Alessandro Deiola (Cagliari)"
-            },
-            {
-              "minute": "63'",
-              "type": "Substitution",
-              "text": "🔁 Cagliari. Riyad Idrissi for Jacopo Fazzini"
-            },
-            {
-              "minute": "65'",
-              "type": "Yellow Card",
-              "text": "🟨 Pote (Fiorentina)"
-            },
-            {
-              "minute": "70'",
-              "type": "Yellow Card",
-              "text": "🟨 Alessandro Romano (Cagliari)"
-            },
-            {
-              "minute": "76'",
-              "type": "Substitution",
-              "text": "🔁 Fiorentina. Arthur Atta for Franco Mastantuono"
-            },
-            {
-              "minute": "76'",
-              "type": "Substitution",
-              "text": "🔁 Fiorentina. Alieu Njie for Pote"
-            },
-            {
-              "minute": "81'",
-              "type": "Substitution",
-              "text": "🔁 Cagliari. Alieu Fadera for Alessandro Romano"
-            },
-            {
-              "minute": "81'",
-              "type": "Substitution",
-              "text": "🔁 Cagliari. Roberto Gagliardini for Harry Winks"
-            },
-            {
-              "minute": "87'",
-              "type": "Red Card",
-              "text": "🟥 Paul Mendy (Cagliari)"
-            },
-            {
-              "minute": "88'",
-              "type": "Substitution",
-              "text": "🔁 Fiorentina. Beto for Mateo Pellegrino"
-            },
-            {
-              "minute": "89'",
-              "type": "Substitution",
-              "text": "🔁 Cagliari. Kevin Carlos for Alessandro Deiola"
-            },
-            {
-              "minute": "90'+2'",
-              "type": "Goal",
-              "text": "⚽ Christ Inao Oulaï (assist Beto)"
-            }
-          ],
-          "team_stats": {
-            "home": [
-              {
-                "name": "foulsCommitted",
-                "label": "Fouls",
-                "value": "13",
-                "raw": "13"
-              },
-              {
-                "name": "yellowCards",
-                "label": "Yellow Cards",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "redCards",
-                "label": "Red Cards",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "offsides",
-                "label": "Offsides",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "wonCorners",
-                "label": "Corner Kicks",
-                "value": "8",
-                "raw": "8"
-              },
-              {
-                "name": "saves",
-                "label": "Saves",
-                "value": "2",
-                "raw": "2"
-              },
-              {
-                "name": "possessionPct",
-                "label": "Possession",
-                "value": "56.4",
-                "raw": "56.4"
-              },
-              {
-                "name": "totalShots",
-                "label": "SHOTS",
-                "value": "27",
-                "raw": "27"
-              },
-              {
-                "name": "shotsOnTarget",
-                "label": "ON GOAL",
-                "value": "11",
-                "raw": "11"
-              },
-              {
-                "name": "shotPct",
-                "label": "On Target %",
-                "value": "0.4",
-                "raw": "0.4"
-              },
-              {
-                "name": "penaltyKickGoals",
-                "label": "Penalty Goals",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "penaltyKickShots",
-                "label": "Penalty Kicks Taken",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "accuratePasses",
-                "label": "Accurate Passes",
-                "value": "507",
-                "raw": "507"
-              },
-              {
-                "name": "totalPasses",
-                "label": "Passes",
-                "value": "571",
-                "raw": "571"
-              },
-              {
-                "name": "passPct",
-                "label": "Pass Completion %",
-                "value": "0.9",
-                "raw": "0.9"
-              },
-              {
-                "name": "accurateCrosses",
-                "label": "Accurate Crosses",
-                "value": "6",
-                "raw": "6"
-              },
-              {
-                "name": "totalCrosses",
-                "label": "Crosses",
-                "value": "23",
-                "raw": "23"
-              },
-              {
-                "name": "crossPct",
-                "label": "Cross %",
-                "value": "0.3",
-                "raw": "0.3"
-              },
-              {
-                "name": "totalLongBalls",
-                "label": "Long Balls",
-                "value": "45",
-                "raw": "45"
-              },
-              {
-                "name": "accurateLongBalls",
-                "label": "Accurate Long Balls",
-                "value": "24",
-                "raw": "24"
-              },
-              {
-                "name": "longballPct",
-                "label": "Long Balls %",
-                "value": "0.5",
-                "raw": "0.5"
-              },
-              {
-                "name": "blockedShots",
-                "label": "Blocked Shots",
-                "value": "5",
-                "raw": "5"
-              },
-              {
-                "name": "effectiveTackles",
-                "label": "Effective Tackles",
-                "value": "12",
-                "raw": "12"
-              },
-              {
-                "name": "totalTackles",
-                "label": "Tackles",
-                "value": "18",
-                "raw": "18"
-              },
-              {
-                "name": "tacklePct",
-                "label": "Tackle %",
-                "value": "0.7",
-                "raw": "0.7"
-              },
-              {
-                "name": "interceptions",
-                "label": "Interceptions",
-                "value": "9",
-                "raw": "9"
-              },
-              {
-                "name": "effectiveClearance",
-                "label": "Effective Clearances",
-                "value": "24",
-                "raw": "24"
-              },
-              {
-                "name": "totalClearance",
-                "label": "Clearances",
-                "value": "24",
-                "raw": "24"
-              }
-            ],
-            "away": [
-              {
-                "name": "foulsCommitted",
-                "label": "Fouls",
-                "value": "11",
-                "raw": "11"
-              },
-              {
-                "name": "yellowCards",
-                "label": "Yellow Cards",
-                "value": "2",
-                "raw": "2"
-              },
-              {
-                "name": "redCards",
-                "label": "Red Cards",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "offsides",
-                "label": "Offsides",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "wonCorners",
-                "label": "Corner Kicks",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "saves",
-                "label": "Saves",
-                "value": "8",
-                "raw": "8"
-              },
-              {
-                "name": "possessionPct",
-                "label": "Possession",
-                "value": "43.6",
-                "raw": "43.6"
-              },
-              {
-                "name": "totalShots",
-                "label": "SHOTS",
-                "value": "5",
-                "raw": "5"
-              },
-              {
-                "name": "shotsOnTarget",
-                "label": "ON GOAL",
-                "value": "3",
-                "raw": "3"
-              },
-              {
-                "name": "shotPct",
-                "label": "On Target %",
-                "value": "0.6",
-                "raw": "0.6"
-              },
-              {
-                "name": "penaltyKickGoals",
-                "label": "Penalty Goals",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "penaltyKickShots",
-                "label": "Penalty Kicks Taken",
-                "value": "0",
-                "raw": "0"
-              },
-              {
-                "name": "accuratePasses",
-                "label": "Accurate Passes",
-                "value": "373",
-                "raw": "373"
-              },
-              {
-                "name": "totalPasses",
-                "label": "Passes",
-                "value": "444",
-                "raw": "444"
-              },
-              {
-                "name": "passPct",
-                "label": "Pass Completion %",
-                "value": "0.8",
-                "raw": "0.8"
-              },
-              {
-                "name": "accurateCrosses",
-                "label": "Accurate Crosses",
-                "value": "2",
-                "raw": "2"
-              },
-              {
-                "name": "totalCrosses",
-                "label": "Crosses",
-                "value": "9",
-                "raw": "9"
-              },
-              {
-                "name": "crossPct",
-                "label": "Cross %",
-                "value": "0.2",
-                "raw": "0.2"
-              },
-              {
-                "name": "totalLongBalls",
-                "label": "Long Balls",
-                "value": "44",
-                "raw": "44"
-              },
-              {
-                "name": "accurateLongBalls",
-                "label": "Accurate Long Balls",
-                "value": "20",
-                "raw": "20"
-              },
-              {
-                "name": "longballPct",
-                "label": "Long Balls %",
-                "value": "0.5",
-                "raw": "0.5"
-              },
-              {
-                "name": "blockedShots",
-                "label": "Blocked Shots",
-                "value": "1",
-                "raw": "1"
-              },
-              {
-                "name": "effectiveTackles",
-                "label": "Effective Tackles",
-                "value": "15",
-                "raw": "15"
-              },
-              {
-                "name": "totalTackles",
-                "label": "Tackles",
-                "value": "17",
-                "raw": "17"
-              },
-              {
-                "name": "tacklePct",
-                "label": "Tackle %",
-                "value": "0.9",
-                "raw": "0.9"
-              },
-              {
-                "name": "interceptions",
-                "label": "Interceptions",
-                "value": "6",
-                "raw": "6"
-              },
-              {
-                "name": "effectiveClearance",
-                "label": "Effective Clearances",
-                "value": "32",
-                "raw": "32"
-              },
-              {
-                "name": "totalClearance",
-                "label": "Clearances",
-                "value": "32",
-                "raw": "32"
-              }
-            ]
-          },
-          "lineups": {
-            "home": {
-              "team": "Fiorentina",
-              "formation": "4-3-3",
-              "starters": [
-                "David de Gea",
-                "Luca Ranieri",
-                "Radu Dragusin",
-                "Víctor Valdepeñas",
-                "Álex Jiménez",
-                "Christ Inao Oulaï",
-                "Marco Brescianini",
-                "Cher Ndour",
-                "Mateo Pellegrino",
-                "Pedro Gonçalves",
-                "Franco Mastantuono"
-              ]
-            },
-            "away": {
-              "team": "Cagliari",
-              "formation": "4-3-2-1",
-              "starters": [
-                "Elia Caprile",
-                "Juan Rodríguez",
-                "Alessandro Deiola",
-                "Adam Obert",
-                "Zé Pedro",
-                "Harry Winks",
-                "Alessandro Romano",
-                "Michel Adopo",
-                "Paul Mendy",
-                "Daniel Maldini",
-                "Jacopo Fazzini"
-              ]
-            }
-          },
-          "player_leaders": [
-            {
-              "team": "Fiorentina",
-              "leaders": [
-                {
-                  "category": "Total Shots",
-                  "player": "Mateo Pellegrino",
-                  "value": "8"
-                },
-                {
-                  "category": "Accurate Passes",
-                  "player": "Álex Jiménez",
-                  "value": "62"
-                },
-                {
-                  "category": "Defensive Interventions",
-                  "player": "Christ Inao Oulaï",
-                  "value": "11"
-                },
-                {
-                  "category": "Saves",
-                  "player": "David de Gea",
-                  "value": "2"
-                }
-              ]
-            },
-            {
-              "team": "Cagliari",
-              "leaders": [
-                {
-                  "category": "Total Shots",
-                  "player": "Michel Adopo",
-                  "value": "3"
-                },
-                {
-                  "category": "Accurate Passes",
-                  "player": "Adam Obert",
-                  "value": "50"
-                },
-                {
-                  "category": "Defensive Interventions",
-                  "player": "Zé Pedro",
-                  "value": "14"
-                },
-                {
-                  "category": "Saves",
-                  "player": "Elia Caprile",
-                  "value": "8"
-                }
-              ]
-            }
-          ],
-          "broadcasts": [
-            "Paramount+"
-          ]
-        }
+        ]
       },
-      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
+      "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:00:13.319896+00:00",
       "correction_check_due_at": "2026-12-08T23:00:13.319896+00:00",
-      "updated_at": "2026-12-08T21:36:36.815471+00:00"
+      "updated_at": "2026-12-08T23:00:21.717406+00:00",
+      "corrected_at": "2026-12-08T23:00:21.717406+00:00",
+      "correction": {
+        "id": "401875107",
+        "league": "ita.1",
+        "competition": "Serie A",
+        "kickoff": "2026-12-07T19:45:00+00:00",
+        "home": {
+          "name": "Fiorentina",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+          "score": 3,
+          "halftime": null,
+          "shootout": null
+        },
+        "away": {
+          "name": "Cagliari",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+          "score": 1,
+          "halftime": null,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          "⚽ Michel Adopo 14' (assist: Daniel Maldini)",
+          "⚽ Mateo Pellegrino 39' (assist: Álex Jiménez)",
+          "⚽ Mateo Pellegrino 44'",
+          "⚽ Christ Inao Oulaï 90'+2' (assist: Beto)"
+        ]
+      },
+      "correction_note": "Provider changed final data. Facebook caption update is attempted; the image and Instagram media remain to avoid a duplicate.",
+      "correction_checked_at": "2026-12-08T23:00:21.717406+00:00"
     },
     "401882778": {
       "fixture": {
@@ -1278,7 +789,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 6, \"shootout\": null}, \"scorers\": [\"\\u26bd Rub\\u00e9n Vargas 8' (assist: Lucas Stassin)\", \"\\u26bd Enrique Salas 13'\", \"\\u26bd Gabriel Suazo 30' (assist: Juan Iglesias)\", \"\\u26bd Youssouf Fofana 50' (assist: Felix Correia)\", \"\\u26bd Rub\\u00e9n Vargas 68' (assist: Chidera Ejuke)\", \"\\u26bd Peque 81' (assist: Chidera Ejuke)\", \"\\u26bd Isaac Romero 85' (assist: Enrique Salas)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:16:03.518863+00:00",
       "correction_check_due_at": "2026-12-08T23:16:03.518863+00:00",
-      "updated_at": "2026-12-08T21:36:36.815471+00:00"
+      "updated_at": "2026-12-08T23:00:21.717406+00:00"
     },
     "401915290": {
       "fixture": {
@@ -1881,7 +1392,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/142.png\", \"name\": \"Feyenoord Rotterdam\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/510.png\", \"name\": \"Viking FK\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kristoffer Askildsen 13'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Peter Christiansen 19' (assist: Henrik Bj\\u00f8rdal)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Givairo Read 25' (assist: Jerayno Schaken)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Gianni Stensness 77' (assist: Zlatko Tripic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luciano Valente 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-08T22:21:47.280269+00:00"
+      "updated_at": "2026-12-08T23:00:21.717406+00:00"
     },
     "401915372": {
       "fixture": {
@@ -2498,7 +2009,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/21922.png\", \"name\": \"Sabah FK\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/102.png\", \"name\": \"Villarreal\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 10' (assist: Nicolas P\\u00e9p\\u00e9)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 12' (assist: Gerard Moreno)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Veljko Simic 27' (assist: Ivan Lepinjica)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Steve Solvet 65'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Pape Gueye 71' (assist: Georges Mikautadze)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Georges Mikautadze 90'+5'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-08T22:21:47.280269+00:00"
+      "updated_at": "2026-12-08T23:00:21.717406+00:00"
     },
     "401915289": {
       "fixture": {
