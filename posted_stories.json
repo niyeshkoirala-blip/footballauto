@@ -1,6 +1,5 @@
 {
   "posted": [
-    "fixture-401884806",
     "fixture-401884804",
     "fixture-401884800",
     "fixture-401884807",
@@ -999,12 +998,13 @@
     "4d237dd77d24bc29e5feff28cb917c19",
     "edbeec57e4fe4d84fb93d5e0e90fad91",
     "da2b34b2006d1ff8482f1d9a0a5a5007",
-    "7b58d8158eb26137a72f5ad45c964ecd"
+    "7b58d8158eb26137a72f5ad45c964ecd",
+    "691f2ce8ea7cff89d7a600cb7c8228bf"
   ],
   "daily": {
     "2026-12-06": 12,
     "2026-12-07": 31,
-    "2026-12-08": 10
+    "2026-12-08": 11
   },
   "reels": {},
   "telegram_notified": [
