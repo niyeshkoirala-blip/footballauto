@@ -1300,9 +1300,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 3,
+          "attempts": 4,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-08T21:21:31.416550+00:00"
+          "next_attempt_at": "2026-12-08T22:21:33.612545+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -1881,7 +1881,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/142.png\", \"name\": \"Feyenoord Rotterdam\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/510.png\", \"name\": \"Viking FK\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kristoffer Askildsen 13'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Peter Christiansen 19' (assist: Henrik Bj\\u00f8rdal)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Givairo Read 25' (assist: Jerayno Schaken)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Gianni Stensness 77' (assist: Zlatko Tripic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luciano Valente 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-08T21:06:31.416550+00:00"
+      "updated_at": "2026-12-08T21:21:33.612545+00:00"
     },
     "401915372": {
       "fixture": {
@@ -1903,9 +1903,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 3,
+          "attempts": 4,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-08T21:21:31.416550+00:00"
+          "next_attempt_at": "2026-12-08T22:21:33.612545+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2498,7 +2498,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/21922.png\", \"name\": \"Sabah FK\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/102.png\", \"name\": \"Villarreal\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 10' (assist: Nicolas P\\u00e9p\\u00e9)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 12' (assist: Gerard Moreno)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Veljko Simic 27' (assist: Ivan Lepinjica)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Steve Solvet 65'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Pape Gueye 71' (assist: Georges Mikautadze)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Georges Mikautadze 90'+5'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-08T21:06:31.416550+00:00"
+      "updated_at": "2026-12-08T21:21:33.612545+00:00"
     },
     "401915289": {
       "fixture": {
