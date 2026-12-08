@@ -33,6 +33,86 @@
       "status": "published",
       "post_id": "1205292719333556_122134992153378089",
       "published_at": "2026-12-07T16:19:20.355946+05:45"
+    },
+    "2026-12-08": {
+      "window_start": "2026-12-08T07:30:00+05:45",
+      "window_end": "2026-12-09T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401915290",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T17:45:00+00:00",
+          "home": "Viking FK",
+          "away": "Feyenoord Rotterdam"
+        },
+        {
+          "id": "401915372",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T17:45:00+00:00",
+          "home": "Villarreal",
+          "away": "Sabah FK"
+        },
+        {
+          "id": "401915289",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "AEK Athens",
+          "away": "Galatasaray"
+        },
+        {
+          "id": "401915288",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "AS Roma",
+          "away": "Sporting CP"
+        },
+        {
+          "id": "401915286",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "Aston Villa",
+          "away": "Paris Saint-Germain"
+        },
+        {
+          "id": "401915285",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "Barcelona",
+          "away": "Manchester City"
+        },
+        {
+          "id": "401915284",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "Bayern Munich",
+          "away": "Slavia Prague"
+        },
+        {
+          "id": "401915371",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "Manchester United",
+          "away": "RB Leipzig"
+        },
+        {
+          "id": "401915287",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-08T20:00:00+00:00",
+          "home": "Napoli",
+          "away": "Club Brugge"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
