@@ -114,6 +114,94 @@
       "status": "published",
       "post_id": "1205292719333556_122135072109378089",
       "published_at": "2026-12-08T08:00:28.345084+05:45"
+    },
+    "2026-12-09": {
+      "window_start": "2026-12-09T07:30:00+05:45",
+      "window_end": "2026-12-10T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401915283",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T17:45:00+00:00",
+          "home": "Real Betis",
+          "away": "Como"
+        },
+        {
+          "id": "401915282",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T17:45:00+00:00",
+          "home": "Slovan Bratislava",
+          "away": "Shakhtar Donetsk"
+        },
+        {
+          "id": "401882849",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-09T19:00:00+00:00",
+          "home": "Rayo Vallecano",
+          "away": "Athletic Club"
+        },
+        {
+          "id": "401915367",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "Arsenal",
+          "away": "Real Madrid"
+        },
+        {
+          "id": "401915368",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "Borussia Dortmund",
+          "away": "Internazionale"
+        },
+        {
+          "id": "401915281",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "LASK Linz",
+          "away": "Fenerbahce"
+        },
+        {
+          "id": "401915370",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "Lens",
+          "away": "Bodo/Glimt"
+        },
+        {
+          "id": "401915369",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "Liverpool",
+          "away": "FC Porto"
+        },
+        {
+          "id": "401915366",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "PSV Eindhoven",
+          "away": "Atlético Madrid"
+        },
+        {
+          "id": "401915365",
+          "league": "uefa.champions",
+          "category": "Champions League",
+          "kickoff": "2026-12-09T20:00:00+00:00",
+          "home": "VfB Stuttgart",
+          "away": "Lille"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
