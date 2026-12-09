@@ -142,16 +142,18 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 3,
+  "next_index": 4,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
-    "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43"
+    "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43",
+    "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
     "Real_Madrid_first_Euro_Cup",
-    "Pelé_Brazil_top_scorer"
+    "Pelé_Brazil_top_scorer",
+    "UEFA_CL_group_stage_start"
   ],
   "days": {
     "2026-12-07": {
@@ -197,6 +199,21 @@
       "photo_id": "1205292719333556_122135182191378089",
       "photo_comment_done": true,
       "reel_id": "1157665977146976",
+      "reel_comment_done": true
+    },
+    "2026-12-10": {
+      "question": {
+        "question": "In which season did the UEFA Champions League first use a group stage?",
+        "answer": "1991‑92",
+        "fact_key": "UEFA_CL_group_stage_start",
+        "source_url": "https://www.uefa.com/uefachampionsleague/history/seasons/1991-92/",
+        "fingerprint": "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21"
+      },
+      "caption_copy": "Brace yourself for the ultimate showdown of swagger—where fans flaunt their football lore like a trophy and every confident shout is a battle cry for the ultimate trivia king!",
+      "image_brief": "Brace yourself for the ultimate showdown of swagger—where fans flaunt their football...",
+      "photo_id": "1205292719333556_122135316591378089",
+      "photo_comment_done": true,
+      "reel_id": "1022945424204656",
       "reel_comment_done": true
     }
   }
