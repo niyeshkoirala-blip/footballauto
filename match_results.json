@@ -1524,9 +1524,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2129,7 +2129,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/432.png\", \"name\": \"Galatasaray\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/887.png\", \"name\": \"AEK Athens\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Luka Jovic 25'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Lucas Torreira 41' (assist: Alexey Batrakov)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 49' (assist: Davinson S\\u00e1nchez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 66' (assist: Lazaros Rota)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 69' (assist: Alexey Batrakov)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 90'+2'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915288": {
       "fixture": {
@@ -2151,9 +2151,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2717,7 +2717,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2250.png\", \"name\": \"Sporting CP\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/104.png\", \"name\": \"AS Roma\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915286": {
       "fixture": {
@@ -2739,9 +2739,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3283,7 +3283,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/160.png\", \"name\": \"Paris Saint-Germain\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/362.png\", \"name\": \"Aston Villa\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Leon Goretzka 35' (assist: Johan Manzambi)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Willian Pacho 88' (assist: Vitinha)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915285": {
       "fixture": {
@@ -3305,9 +3305,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3848,7 +3848,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/382.png\", \"name\": \"Manchester City\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/83.png\", \"name\": \"Barcelona\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ferm\\u00edn L\\u00f3pez 34'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Erling Haaland 73'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Raphinha 78' (assist: Dani Olmo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915284": {
       "fixture": {
@@ -3870,9 +3870,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -4448,7 +4448,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/494.png\", \"name\": \"Slavia Prague\", \"score\": 5, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/132.png\", \"name\": \"Bayern Munich\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Hiroki Ito 5' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 19' (assist: Wiktor Nowak)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 40' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 45'+1' (assist: Michal Sad\\u00edlek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Lennart Karl 49' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 64' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Michael Olise 76' (assist: Joshua Kimmich)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Mubarak Suleiman 78' (assist: Emmanuel Dennis Ayaosi)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915371": {
       "fixture": {
@@ -4470,9 +4470,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5034,7 +5034,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/11420.png\", \"name\": \"RB Leipzig\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Mason Mount 33' (assist: Joshua Zirkzee)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ridle Baku 63' (assist: Brajan Gruda)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     },
     "401915287": {
       "fixture": {
@@ -5056,9 +5056,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 4,
+          "attempts": 5,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T00:37:18.619009+00:00"
+          "next_attempt_at": "2026-12-09T03:37:25.693416+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5634,7 +5634,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/570.png\", \"name\": \"Club Brugge\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/114.png\", \"name\": \"Napoli\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Rasmus H\\u00f8jlund 10' (assist: Noa Lang)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nicolo Tresoldi 36' (assist: Carlos Forbs)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Kevin De Bruyne 81'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T00:36:52.815956+00:00"
+      "updated_at": "2026-12-09T00:37:25.693416+00:00"
     }
   }
 }
