@@ -22,9 +22,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 21,
+          "attempts": 22,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T03:38:55.883955+00:00"
+          "next_attempt_at": "2026-12-10T06:39:12.968155+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -60,7 +60,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 2, \"shootout\": null}, \"scorers\": [\"\\u26bd Kieron Bowie 11'\", \"\\u26bd Andrea Adorante 48' (assist: Antoine Hainaut)\", \"\\u26bd Andrea Adorante 73'\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T20:45:14.941166+00:00",
       "correction_check_due_at": "2026-12-08T20:45:14.941166+00:00",
-      "updated_at": "2026-12-10T00:38:55.883955+00:00",
+      "updated_at": "2026-12-10T03:39:12.968155+00:00",
       "corrected_at": "2026-12-08T20:45:15.511010+00:00",
       "correction": {
         "id": "401875011",
@@ -113,9 +113,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 20,
+          "attempts": 21,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T03:38:55.883955+00:00"
+          "next_attempt_at": "2026-12-10T06:39:12.968155+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -152,7 +152,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:00:13.319896+00:00",
       "correction_check_due_at": "2026-12-08T23:00:13.319896+00:00",
-      "updated_at": "2026-12-10T00:38:55.883955+00:00",
+      "updated_at": "2026-12-10T03:39:12.968155+00:00",
       "corrected_at": "2026-12-08T23:00:21.717406+00:00",
       "correction": {
         "id": "401875107",
@@ -206,9 +206,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 20,
+          "attempts": 21,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T03:38:55.883955+00:00"
+          "next_attempt_at": "2026-12-10T06:39:12.968155+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -248,7 +248,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 6, \"shootout\": null}, \"scorers\": [\"\\u26bd Rub\\u00e9n Vargas 8' (assist: Lucas Stassin)\", \"\\u26bd Enrique Salas 13'\", \"\\u26bd Gabriel Suazo 30' (assist: Juan Iglesias)\", \"\\u26bd Youssouf Fofana 50' (assist: Felix Correia)\", \"\\u26bd Rub\\u00e9n Vargas 68' (assist: Chidera Ejuke)\", \"\\u26bd Peque 81' (assist: Chidera Ejuke)\", \"\\u26bd Isaac Romero 85' (assist: Enrique Salas)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:16:03.518863+00:00",
       "correction_check_due_at": "2026-12-08T23:16:03.518863+00:00",
-      "updated_at": "2026-12-10T00:38:55.883955+00:00",
+      "updated_at": "2026-12-10T03:39:12.968155+00:00",
       "corrected_at": "2026-12-08T23:16:04.295763+00:00",
       "correction": {
         "id": "401882778",
@@ -304,9 +304,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 12,
+          "attempts": 13,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T22:23:04.513304+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -885,7 +885,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/142.png\", \"name\": \"Feyenoord Rotterdam\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/510.png\", \"name\": \"Viking FK\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kristoffer Askildsen 13'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Peter Christiansen 19' (assist: Henrik Bj\\u00f8rdal)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Givairo Read 25' (assist: Jerayno Schaken)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Gianni Stensness 77' (assist: Zlatko Tripic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luciano Valente 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915372": {
       "fixture": {
@@ -907,9 +908,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 12,
+          "attempts": 13,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T22:23:04.513304+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -1502,7 +1503,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/21922.png\", \"name\": \"Sabah FK\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/102.png\", \"name\": \"Villarreal\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 10' (assist: Nicolas P\\u00e9p\\u00e9)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 12' (assist: Gerard Moreno)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Veljko Simic 27' (assist: Ivan Lepinjica)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Steve Solvet 65'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Pape Gueye 71' (assist: Georges Mikautadze)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Georges Mikautadze 90'+5'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915289": {
       "fixture": {
@@ -1524,9 +1526,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2129,7 +2131,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/432.png\", \"name\": \"Galatasaray\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/887.png\", \"name\": \"AEK Athens\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Luka Jovic 25'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Lucas Torreira 41' (assist: Alexey Batrakov)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 49' (assist: Davinson S\\u00e1nchez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 66' (assist: Lazaros Rota)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 69' (assist: Alexey Batrakov)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 90'+2'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915288": {
       "fixture": {
@@ -2151,14 +2154,14 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
       "next_result_check_at": "2026-12-08T23:15:00+00:00",
-      "scorers_checked_at": "2026-12-08T23:16:04.295763+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
       "result": {
         "id": "401915288",
         "league": "uefa.champions",
@@ -2717,7 +2720,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2250.png\", \"name\": \"Sporting CP\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/104.png\", \"name\": \"AS Roma\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915286": {
       "fixture": {
@@ -2739,9 +2743,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3283,7 +3287,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/160.png\", \"name\": \"Paris Saint-Germain\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/362.png\", \"name\": \"Aston Villa\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Leon Goretzka 35' (assist: Johan Manzambi)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Willian Pacho 88' (assist: Vitinha)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915285": {
       "fixture": {
@@ -3305,9 +3310,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3848,7 +3853,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/382.png\", \"name\": \"Manchester City\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/83.png\", \"name\": \"Barcelona\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ferm\\u00edn L\\u00f3pez 34'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Erling Haaland 73'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Raphinha 78' (assist: Dani Olmo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915284": {
       "fixture": {
@@ -3870,9 +3876,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -4448,7 +4454,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/494.png\", \"name\": \"Slavia Prague\", \"score\": 5, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/132.png\", \"name\": \"Bayern Munich\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Hiroki Ito 5' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 19' (assist: Wiktor Nowak)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 40' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 45'+1' (assist: Michal Sad\\u00edlek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Lennart Karl 49' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 64' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Michael Olise 76' (assist: Joshua Kimmich)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Mubarak Suleiman 78' (assist: Emmanuel Dennis Ayaosi)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915371": {
       "fixture": {
@@ -4470,9 +4477,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5034,7 +5041,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/11420.png\", \"name\": \"RB Leipzig\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Mason Mount 33' (assist: Joshua Zirkzee)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ridle Baku 63' (assist: Brajan Gruda)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915287": {
       "fixture": {
@@ -5056,9 +5064,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 11,
+          "attempts": 12,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:38:31.200600+00:00"
+          "next_attempt_at": "2026-12-10T07:37:54.797351+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5634,7 +5642,8 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/570.png\", \"name\": \"Club Brugge\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/114.png\", \"name\": \"Napoli\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Rasmus H\\u00f8jlund 10' (assist: Noa Lang)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nicolo Tresoldi 36' (assist: Carlos Forbs)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Kevin De Bruyne 81'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-09T19:23:04.513304+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915283": {
       "fixture": {
@@ -5656,9 +5665,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:01:08.774432+00:00"
+          "next_attempt_at": "2026-12-10T04:42:54.797351+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -6211,7 +6220,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2572.png\", \"name\": \"Como\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/244.png\", \"name\": \"Real Betis\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-09T21:00:08.774432+00:00",
       "correction_check_due_at": "2026-12-10T21:00:08.774432+00:00",
-      "updated_at": "2026-12-09T21:00:08.774432+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915282": {
       "fixture": {
@@ -6233,9 +6242,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-09T21:01:08.774432+00:00"
+          "next_attempt_at": "2026-12-10T04:42:54.797351+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -6786,7 +6795,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/493.png\", \"name\": \"Shakhtar Donetsk\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/521.png\", \"name\": \"Slovan Bratislava\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Alisson Santana 4'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Marlon Gomes 55' (assist: Yehor Nazaryna)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luca Meirelles 59' (assist: Marlon Gomes)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-09T21:00:08.774432+00:00",
       "correction_check_due_at": "2026-12-10T21:00:08.774432+00:00",
-      "updated_at": "2026-12-09T21:00:08.774432+00:00"
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401882849": {
       "fixture": {
@@ -6797,13 +6806,625 @@
         "home": "Rayo Vallecano",
         "away": "Athletic Club"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342259378089",
+          "photo_id": "122135342235378089",
+          "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937498102_122135342241378089_7696854641900994792_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=0pPrjHLYmxIQ7kNvwH0eI2W&_nc_oc=Adp8tiY9mbesSwXEZ5LNbC4CuRKJUJPXeG1OwCW5JxnJi2R2Q_zmGia5bV_JVojPJlM&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=JrOoiP8JhpgcA7IiNAbBTQ&_nc_tpa=Q5bMBQJ6iWQjbLshktV0fMKOetyTTZYN1Bnbju1WhG702n0MGcfNwDo0IgSRX5oXcLrt7wg5rW0zs20mxA&oh=00_AQVeOu8a7qWJDwoVR9mEjXVEGkNgxV3pynXEEKpFSPGGVw&oe=6B201343",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T22:15:00+00:00"
+      "next_result_check_at": "2026-12-09T22:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401882849",
+        "league": "esp.1",
+        "competition": "La Liga",
+        "kickoff": "2026-12-09T19:00:00+00:00",
+        "home": {
+          "name": "Rayo Vallecano",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Athletic Club",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "score": 5,
+          "halftime": 2,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Beñat Gerenabarrena 37' (assist: Oihan Sancet)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Oihan Sancet 45'+2' (assist: Iñaki Williams)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Iñigo Ruiz de Galarreta 64' (assist: Alejandro Rego)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Aymeric Laporte 73' (assist: Álex Berenguer)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Álex Berenguer 90'+2' (assist: Nico Serrano)",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "Estadio de Vallecas",
+          "city": "Madrid",
+          "country": "Spain",
+          "attendance": 0,
+          "events": [
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Andrei Ratiu for Iván Balliu"
+            },
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Isi Palazón for Pedro Díaz"
+            },
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Gnangoro for Mujaid Sadick"
+            },
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Aymeric Laporte for Yeray Álvarez"
+            },
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Johaneko Louis-Jean for Yuri Berchiche"
+            },
+            {
+              "minute": "25'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Oihan Sancet for Peio Canales"
+            },
+            {
+              "minute": "37'",
+              "type": "Goal",
+              "text": "⚽ Beñat Gerenabarrena (assist Oihan Sancet)"
+            },
+            {
+              "minute": "44'",
+              "type": "Yellow Card",
+              "text": "🟨 Unai López (Rayo Vallecano)"
+            },
+            {
+              "minute": "44'",
+              "type": "Yellow Card",
+              "text": "🟨 Beñat Gerenabarrena (Athletic Club)"
+            },
+            {
+              "minute": "45'+2'",
+              "type": "Goal",
+              "text": "⚽ Oihan Sancet (assist Iñaki Williams)"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Beñat Prados for Beñat Gerenabarrena"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Nico Williams for Robert Navarro"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Alejandro Rego for Oihan Sancet"
+            },
+            {
+              "minute": "74'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Pedro Díaz for Álvaro García"
+            },
+            {
+              "minute": "74'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Fran Pérez for Unai López"
+            },
+            {
+              "minute": "75'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Giorgi Tsitaishvili for Jorge de Frutos"
+            },
+            {
+              "minute": "75'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Mikel Jauregizar for Iñigo Ruiz de Galarreta"
+            },
+            {
+              "minute": "81'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Iván Balliu for Andrei Ratiu"
+            },
+            {
+              "minute": "81'",
+              "type": "Substitution",
+              "text": "🔁 Rayo Vallecano. Randy Nteka for Sergio Camello"
+            },
+            {
+              "minute": "81'",
+              "type": "Substitution",
+              "text": "🔁 Athletic Club. Nico Serrano for Iñaki Williams"
+            },
+            {
+              "minute": "84'",
+              "type": "Yellow Card",
+              "text": "🟨 Jesús Areso (Athletic Club)"
+            },
+            {
+              "minute": "90'+2'",
+              "type": "Goal",
+              "text": "⚽ Álex Berenguer (assist Nico Serrano)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "49.9",
+                "raw": "49.9"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "346",
+                "raw": "346"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "421",
+                "raw": "421"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "49",
+                "raw": "49"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "27",
+                "raw": "27"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "27",
+                "raw": "27"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "50.1",
+                "raw": "50.1"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "333",
+                "raw": "333"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "415",
+                "raw": "415"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "26",
+                "raw": "26"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "53",
+                "raw": "53"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "29",
+                "raw": "29"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "12",
+                "raw": "12"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Rayo Vallecano",
+              "formation": "4-3-3",
+              "starters": [
+                "Emil Audero",
+                "Mujaid Sadick",
+                "Florian Lejeune",
+                "Adrià Pedrosa",
+                "Iván Balliu",
+                "Pathé Ciss",
+                "Unai López",
+                "Pedro Díaz",
+                "Sergio Camello",
+                "Álvaro García",
+                "Jorge de Frutos"
+              ]
+            },
+            "away": {
+              "team": "Athletic Club",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Unai Simón",
+                "Aitor Paredes",
+                "Yeray",
+                "Yuri Berchiche",
+                "Jesús Areso",
+                "Peio Canales",
+                "Iñigo Ruiz de Galarreta",
+                "Beñat Gerenabarrena",
+                "Iñaki Williams",
+                "Álex Berenguer",
+                "Robert Navarro"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Rayo Vallecano",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Isi Palazón",
+                  "value": "4"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Pathé Ciss",
+                  "value": "47"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Pathé Ciss",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Emil Audero",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "team": "Athletic Club",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Álex Berenguer",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Unai Simón",
+                  "value": "43"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Aitor Paredes",
+                  "value": "8"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Unai Simón",
+                  "value": "6"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "ESPN Deportes",
+            "ESPN+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/93.png\", \"name\": \"Athletic Club\", \"score\": 5, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/101.png\", \"name\": \"Rayo Vallecano\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Be\\u00f1at Gerenabarrena 37' (assist: Oihan Sancet)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oihan Sancet 45'+2' (assist: I\\u00f1aki Williams)\"}, {\"team\": \"away\", \"text\": \"\\u26bd I\\u00f1igo Ruiz de Galarreta 64' (assist: Alejandro Rego)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Aymeric Laporte 73' (assist: \\u00c1lex Berenguer)\"}, {\"team\": \"away\", \"text\": \"\\u26bd \\u00c1lex Berenguer 90'+2' (assist: Nico Serrano)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915367": {
       "fixture": {
@@ -6814,13 +7435,598 @@
         "home": "Arsenal",
         "away": "Real Madrid"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342385378089",
+          "photo_id": "122135342361378089",
+          "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937672799_122135342367378089_6917551108956546070_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=GGv0mLF6phcQ7kNvwG07eM6&_nc_oc=AdqzQgKbL1Vmch8gNlwvRaQxdDFnLhgp6R3pJGpr5g-uN6_g4IwodMcwi4PLZ57hB3E&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=RKKK2TU817STCOb7VzN_uw&_nc_tpa=Q5bMBQLgD8iAJEyxrXamW1EXZp2WaurGIBLEYsr8UOWVlhmqLqSd74vC4BDdhzIKe9XG7cHW2MqoF8OYzw&oh=00_AQXZ5Rsjnh6rQYLW-UdWJ886DHw70IyQjkCPoevxq4NvtA&oe=6B1FF775",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915367",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "Arsenal",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "score": 2,
+          "halftime": 2,
+          "shootout": null
+        },
+        "away": {
+          "name": "Real Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": 4,
+          "halftime": 4,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Kylian Mbappé 2' (assist: Yan Diomande)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Yan Diomande 4' (assist: Eduardo Camavinga)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Martin Ødegaard 13' (assist: Myles Lewis-Skelly)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Kylian Mbappé 19' (assist: Federico Valverde)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Viktor Gyökeres 38' (assist: Declan Rice)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Jude Bellingham 45'+3' (assist: Dean Huijsen)",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "Emirates Stadium",
+          "city": "London",
+          "country": "England",
+          "attendance": 58226,
+          "events": [
+            {
+              "minute": "2'",
+              "type": "Goal",
+              "text": "⚽ Kylian Mbappé (assist Yan Diomande)"
+            },
+            {
+              "minute": "4'",
+              "type": "Goal",
+              "text": "⚽ Yan Diomande (assist Eduardo Camavinga)"
+            },
+            {
+              "minute": "13'",
+              "type": "Goal",
+              "text": "⚽ Martin Ødegaard (assist Myles Lewis-Skelly)"
+            },
+            {
+              "minute": "19'",
+              "type": "Goal",
+              "text": "⚽ Kylian Mbappé (assist Federico Valverde)"
+            },
+            {
+              "minute": "25'",
+              "type": "Yellow Card",
+              "text": "🟨 Myles Lewis-Skelly (Arsenal)"
+            },
+            {
+              "minute": "41'",
+              "type": "Yellow Card",
+              "text": "🟨 Aurélien Tchouaméni (Real Madrid)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Arsenal. Bruno Guimarães for Myles Lewis-Skelly"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Arsenal. William Saliba for Ezri Konsa"
+            },
+            {
+              "minute": "60'",
+              "type": "Yellow Card",
+              "text": "🟨 Bruno Guimarães (Arsenal)"
+            },
+            {
+              "minute": "64'",
+              "type": "Yellow Card",
+              "text": "🟨 Martin Ødegaard (Arsenal)"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Arsenal. Riccardo Calafiori for Piero Hincapié"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Arsenal. Mikel Merino for Martin Ødegaard"
+            },
+            {
+              "minute": "75'",
+              "type": "Substitution",
+              "text": "🔁 Arsenal. Max Dowman for Noni Madueke"
+            },
+            {
+              "minute": "86'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Denzel Dumfries for Federico Valverde"
+            },
+            {
+              "minute": "90'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Trent Alexander-Arnold for Arda Güler"
+            },
+            {
+              "minute": "90'+1'",
+              "type": "Yellow Card",
+              "text": "🟨 Denzel Dumfries (Real Madrid)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "50.1",
+                "raw": "50.1"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "435",
+                "raw": "435"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "479",
+                "raw": "479"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "30",
+                "raw": "30"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "7",
+                "raw": "7"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "49.9",
+                "raw": "49.9"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "441",
+                "raw": "441"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "502",
+                "raw": "502"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "44",
+                "raw": "44"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "22",
+                "raw": "22"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "22",
+                "raw": "22"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Arsenal",
+              "formation": "4-2-3-1",
+              "starters": [
+                "David Raya",
+                "Gabriel Magalhães",
+                "Ezri Konsa",
+                "Piero Hincapié",
+                "Jurriën Timber",
+                "Martin Ødegaard",
+                "Myles Lewis-Skelly",
+                "Declan Rice",
+                "Viktor Gyökeres",
+                "Christos Tzolis",
+                "Noni Madueke"
+              ]
+            },
+            "away": {
+              "team": "Real Madrid",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Thibaut Courtois",
+                "Dean Huijsen",
+                "Ibrahima Konaté",
+                "Marc Cucurella",
+                "Federico Valverde",
+                "Jude Bellingham",
+                "Eduardo Camavinga",
+                "Aurélien Tchouaméni",
+                "Kylian Mbappé",
+                "Yan Diomande",
+                "Arda Güler"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Arsenal",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Christos Tzolis",
+                  "value": "3"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Declan Rice",
+                  "value": "75"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Jurriën Timber",
+                  "value": "8"
+                },
+                {
+                  "category": "Saves",
+                  "player": "David Raya",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "team": "Real Madrid",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Kylian Mbappé",
+                  "value": "5"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Dean Huijsen",
+                  "value": "55"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Aurélien Tchouaméni",
+                  "value": "14"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Thibaut Courtois",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 4, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/86.png\", \"name\": \"Real Madrid\", \"score\": 4, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/359.png\", \"name\": \"Arsenal\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 2' (assist: Yan Diomande)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Yan Diomande 4' (assist: Eduardo Camavinga)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Martin \\u00d8degaard 13' (assist: Myles Lewis-Skelly)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 19' (assist: Federico Valverde)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Viktor Gy\\u00f6keres 38' (assist: Declan Rice)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Jude Bellingham 45'+3' (assist: Dean Huijsen)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915368": {
       "fixture": {
@@ -6831,13 +8037,586 @@
         "home": "Borussia Dortmund",
         "away": "Internazionale"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342475378089",
+          "photo_id": "122135342445378089",
+          "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/935543744_122135342451378089_7577932265317307620_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=e7-kCgVycVYQ7kNvwELJY3f&_nc_oc=Adrd1iurySmK2HgZY6GwPnvc3Nm02MinzxYM4kdK1qgceIzFp-VIp5r_knf4jw5CE_I&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=WzL5hq_A3dhEUhMkuo6KSQ&_nc_tpa=Q5bMBQKsCYagmxbqbfG4zho2pYmad0cxT5bRq0hw7NSyObrJAFLz9hrQe2nffPeZiLPM6sS5whqFR_VWPw&oh=00_AQXPTBvGj5gnNpajWcbxhDfX5zz2mLZTS9Dy2hQJ1tST9A&oe=6B200AE4",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915368",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "Borussia Dortmund",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+          "score": 2,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Internazionale",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "score": 1,
+          "halftime": 1,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Federico Dimarco 44' (assist: Lautaro Martínez)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Serhou Guirassy 63'",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Maximilian Beier 90'+5' (assist: Fábio Silva)",
+            "team": "home"
+          }
+        ],
+        "match_details": {
+          "venue": "Signal Iduna Park",
+          "city": "Aue",
+          "country": "Germany",
+          "attendance": 81365,
+          "events": [
+            {
+              "minute": "24'",
+              "type": "Substitution",
+              "text": "🔁 Inter Milan. Aleksandar Stankovic for Piotr Zielinski because of an injury"
+            },
+            {
+              "minute": "42'",
+              "type": "Yellow Card",
+              "text": "🟨 Manuel Akanji (Inter Milan)"
+            },
+            {
+              "minute": "44'",
+              "type": "Goal",
+              "text": "⚽ Federico Dimarco (assist Lautaro Martínez)"
+            },
+            {
+              "minute": "45'+2'",
+              "type": "Yellow Card",
+              "text": "🟨 Joey Veerman (Borussia Dortmund)"
+            },
+            {
+              "minute": "59'",
+              "type": "Substitution",
+              "text": "🔁 Borussia Dortmund. Maximilian Beier for Ramy Bensebaini"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Borussia Dortmund. Jobe Bellingham for Carney Chukwuemeka"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Borussia Dortmund. Fábio Silva for Ethan Nwaneri"
+            },
+            {
+              "minute": "60'",
+              "type": "Yellow Card",
+              "text": "🟨 Josep Martínez (Inter Milan)"
+            },
+            {
+              "minute": "63'",
+              "type": "Yellow Card",
+              "text": "🟨 Nicolò Barella (Inter Milan)"
+            },
+            {
+              "minute": "63'",
+              "type": "Penalty - Scored",
+              "text": "⚽ Serhou Guirassy (penalty)"
+            },
+            {
+              "minute": "64'",
+              "type": "Substitution",
+              "text": "🔁 Inter Milan. Djed Spence for Andy Diouf"
+            },
+            {
+              "minute": "64'",
+              "type": "Substitution",
+              "text": "🔁 Inter Milan. Francesco Pio Esposito for Marcus Thuram"
+            },
+            {
+              "minute": "90'",
+              "type": "Substitution",
+              "text": "🔁 Inter Milan. Luis Henrique for Federico Dimarco"
+            },
+            {
+              "minute": "90'",
+              "type": "Substitution",
+              "text": "🔁 Inter Milan. Henrikh Mkhitaryan for Nicolò Barella"
+            },
+            {
+              "minute": "90'+3'",
+              "type": "Substitution",
+              "text": "🔁 Borussia Dortmund. Jan-Luca Riedl for Julian Ryerson"
+            },
+            {
+              "minute": "90'+5'",
+              "type": "Goal",
+              "text": "⚽ Maximilian Beier (assist Fábio Silva)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "57.4",
+                "raw": "57.4"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "536",
+                "raw": "536"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "600",
+                "raw": "600"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.1",
+                "raw": "0.1"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "45",
+                "raw": "45"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "30",
+                "raw": "30"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "1.0",
+                "raw": "1.0"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "24",
+                "raw": "24"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "42.6",
+                "raw": "42.6"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "371",
+                "raw": "371"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "439",
+                "raw": "439"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "40",
+                "raw": "40"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "19",
+                "raw": "19"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Borussia Dortmund",
+              "formation": "3-5-2",
+              "starters": [
+                "Gregor Kobel",
+                "Filippo Mané",
+                "Nico Schlotterbeck",
+                "Kouakou Gadou",
+                "Felix Nmecha",
+                "Carney Chukwuemeka",
+                "Joey Veerman",
+                "Ramy Bensebaini",
+                "Julian Ryerson",
+                "Serhou Guirassy",
+                "Ethan Nwaneri"
+              ]
+            },
+            "away": {
+              "team": "Internazionale",
+              "formation": "3-5-2",
+              "starters": [
+                "Josep Martínez",
+                "Manuel Akanji",
+                "Yann Bisseck",
+                "Benjamin Pavard",
+                "Petar Sucic",
+                "Nicolò Barella",
+                "Piotr Zielinski",
+                "Federico Dimarco",
+                "Andy Diouf",
+                "Marcus Thuram",
+                "Lautaro Martínez"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Borussia Dortmund",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Nico Schlotterbeck",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Nico Schlotterbeck",
+                  "value": "94"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Nico Schlotterbeck",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Gregor Kobel",
+                  "value": "2"
+                }
+              ]
+            },
+            {
+              "team": "Internazionale",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Federico Dimarco",
+                  "value": "6"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Benjamin Pavard",
+                  "value": "43"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Federico Dimarco",
+                  "value": "15"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Josep Martínez",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/110.png\", \"name\": \"Internazionale\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/124.png\", \"name\": \"Borussia Dortmund\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Federico Dimarco 44' (assist: Lautaro Mart\\u00ednez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Serhou Guirassy 63'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Maximilian Beier 90'+5' (assist: F\\u00e1bio Silva)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915281": {
       "fixture": {
@@ -6848,13 +8627,595 @@
         "home": "LASK Linz",
         "away": "Fenerbahce"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342565378089",
+          "photo_id": "122135342535378089",
+          "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936420989_122135342541378089_8335596479574902181_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=TzIRHIYB2qoQ7kNvwFZhlUg&_nc_oc=AdrLusDBE9HnIqBx8aQNGiz7RQBY7sYQG2nPTU96D1bz13Gbi2YnghLhWry9yoWLtw4&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=URyUTL_Bp4PJH-7Q22MqCg&_nc_tpa=Q5bMBQIJ7-czUDY8kvu8GNQYwbBLx22nvLj4pD-v_ox-E4cBUBmI6QzAsKFVVuWsOdqrTO84UxOQfJB8Mg&oh=00_AQVIPqxszOE-S127rmwwRKF5ymgMbM67HoZ-BWwHcDJ5-Q&oe=6B200A43",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915281",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "LASK Linz",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+          "score": 2,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Fenerbahce",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "score": 2,
+          "halftime": 1,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Matteo Guendouzi 26'",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Samuel Adeniran 58' (assist: Robert Ljubicic)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Mason Greenwood 76' (assist: Archie Brown)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Christoph Lang 83'",
+            "team": "home"
+          }
+        ],
+        "match_details": {
+          "venue": "Raiffeisen Arena (Linz)",
+          "city": "Linz",
+          "country": "Austria",
+          "attendance": 19080,
+          "events": [
+            {
+              "minute": "26'",
+              "type": "Goal",
+              "text": "⚽ Matteo Guendouzi"
+            },
+            {
+              "minute": "32'",
+              "type": "Yellow Card",
+              "text": "🟨 Melayro Bogarde (LASK)"
+            },
+            {
+              "minute": "37'",
+              "type": "Yellow Card",
+              "text": "🟨 Alemão (LASK)"
+            },
+            {
+              "minute": "45'",
+              "type": "Yellow Card",
+              "text": "🟨 Yvan Dibango (LASK)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 LASK. George Bello for Yvan Dibango"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 LASK. Sasa Kalajdzic for Moses Usor"
+            },
+            {
+              "minute": "58'",
+              "type": "Goal",
+              "text": "⚽ Samuel Adeniran (assist Robert Ljubicic)"
+            },
+            {
+              "minute": "68'",
+              "type": "Substitution",
+              "text": "🔁 Fenerbahce. Oğuz Aydın for Vedat Muriqi"
+            },
+            {
+              "minute": "68'",
+              "type": "Substitution",
+              "text": "🔁 Fenerbahce. Romelu Lukaku for Dorgeles Nene"
+            },
+            {
+              "minute": "72'",
+              "type": "Substitution",
+              "text": "🔁 LASK. Krystof Danek for Robert Ljubicic"
+            },
+            {
+              "minute": "75'",
+              "type": "Substitution",
+              "text": "🔁 Fenerbahce. Kojo Peprah Oppong for Mert Müldür"
+            },
+            {
+              "minute": "76'",
+              "type": "Goal",
+              "text": "⚽ Mason Greenwood (assist Archie Brown)"
+            },
+            {
+              "minute": "79'",
+              "type": "Yellow Card",
+              "text": "🟨 Mattéo Guendouzi (Fenerbahce)"
+            },
+            {
+              "minute": "81'",
+              "type": "Substitution",
+              "text": "🔁 LASK. Christoph Lang for Samuel Adeniran"
+            },
+            {
+              "minute": "83'",
+              "type": "Goal",
+              "text": "⚽ Christoph Lang"
+            },
+            {
+              "minute": "87'",
+              "type": "Substitution",
+              "text": "🔁 Fenerbahce. Irfan Can Kahveci for Mason Greenwood"
+            },
+            {
+              "minute": "90'",
+              "type": "Yellow Card",
+              "text": "🟨 Archie Brown (Fenerbahce)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "45.1",
+                "raw": "45.1"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "324",
+                "raw": "324"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "402",
+                "raw": "402"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "50",
+                "raw": "50"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "21",
+                "raw": "21"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "36",
+                "raw": "36"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "36",
+                "raw": "36"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "54.9",
+                "raw": "54.9"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "388",
+                "raw": "388"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "479",
+                "raw": "479"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "53",
+                "raw": "53"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "22",
+                "raw": "22"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "22",
+                "raw": "22"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "LASK Linz",
+              "formation": "5-3-2",
+              "starters": [
+                "Tobias Schützenauer",
+                "Alemão",
+                "Miguel Freckleton",
+                "Xavier Mbuyamba",
+                "Yvan Dibango",
+                "Kasper Jørgensen",
+                "Melayro Bogarde",
+                "Sascha Horvath",
+                "Robert Ljubicic",
+                "Samuel Adeniran",
+                "Moses Usor"
+              ]
+            },
+            "away": {
+              "team": "Fenerbahce",
+              "formation": "4-3-3",
+              "starters": [
+                "Ederson",
+                "Nathan Aké",
+                "Milan Skriniar",
+                "Archie Brown",
+                "Mert Müldür",
+                "Ismail Yüksek",
+                "N'Golo Kanté",
+                "Matteo Guendouzi",
+                "Vedat Muriqi",
+                "Nene Dorgeles",
+                "Mason Greenwood"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "LASK Linz",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Samuel Adeniran",
+                  "value": "5"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Miguel Freckleton",
+                  "value": "51"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Alemão",
+                  "value": "17"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Tobias Schützenauer",
+                  "value": "3"
+                }
+              ]
+            },
+            {
+              "team": "Fenerbahce",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Mason Greenwood",
+                  "value": "6"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Milan Skriniar",
+                  "value": "47"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Ismail Yüksek",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Ederson",
+                  "value": "4"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/436.png\", \"name\": \"Fenerbahce\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/4411.png\", \"name\": \"LASK Linz\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Matteo Guendouzi 26'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Samuel Adeniran 58' (assist: Robert Ljubicic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Mason Greenwood 76' (assist: Archie Brown)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Christoph Lang 83'\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915370": {
       "fixture": {
@@ -6865,13 +9226,581 @@
         "home": "Lens",
         "away": "Bodo/Glimt"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342655378089",
+          "photo_id": "122135342625378089",
+          "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/935887475_122135342631378089_3238139249110172532_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=NgpZCLdZH1IQ7kNvwHwbnGY&_nc_oc=AdqgamxL71gq9ICHOc-xVCtON8Z4fubBX7u_LFu7qIbTOvRE7mTGCp210lrNGYKcqBk&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=w1M82a4Evkgv9DL-WVApMg&_nc_tpa=Q5bMBQJHbVW_cORAsAjNCZLiyNe1spl7my0a1EkF6JylCPCfaVSGmAsBg_61bnobsmDC5DrgTiC1U0OLyw&oh=00_AQVcXXTvRJBN6sZghMiQ-cIixCHQPlp6FmX-LD9KOL049w&oe=6B200B32",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915370",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "Lens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+          "score": 4,
+          "halftime": 2,
+          "shootout": null
+        },
+        "away": {
+          "name": "Bodo/Glimt",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Florian Thauvin 20' (assist: Florian Sotoca)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Franjo Ivanovic 34' (assist: Florian Thauvin)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Andrija Bulatovic 61' (assist: Florian Thauvin)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Florian Thauvin 68' (assist: Matthieu Udol)",
+            "team": "home"
+          }
+        ],
+        "match_details": {
+          "venue": "Stade Bollaert-Delelis",
+          "city": "Lens",
+          "country": "France",
+          "attendance": 37878,
+          "events": [
+            {
+              "minute": "20'",
+              "type": "Goal",
+              "text": "⚽ Florian Thauvin (assist Florian Sotoca)"
+            },
+            {
+              "minute": "39'",
+              "type": "Yellow Card",
+              "text": "🟨 Odin Bjørtuft (Bodø/Glimt)"
+            },
+            {
+              "minute": "61'",
+              "type": "Goal",
+              "text": "⚽ Andrija Bulatovic (assist Florian Thauvin)"
+            },
+            {
+              "minute": "64'",
+              "type": "Substitution",
+              "text": "🔁 Bodø/Glimt. Joshua Kitolano for Sondre Auklend"
+            },
+            {
+              "minute": "64'",
+              "type": "Substitution",
+              "text": "🔁 Bodø/Glimt. Andreas Helmersen for Ola Brynhildsen"
+            },
+            {
+              "minute": "64'",
+              "type": "Substitution",
+              "text": "🔁 Bodø/Glimt. Isak Määttä for Jens Petter Hauge"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Lens. Amadou Haidara for Andrija Bulatovic"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Lens. Abdallah Sima for Franjo Ivanovic"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Lens. Kyllian Antonio for Jean-Clair Todibo"
+            },
+            {
+              "minute": "68'",
+              "type": "Goal",
+              "text": "⚽ Florian Thauvin (assist Matthieu Udol)"
+            },
+            {
+              "minute": "77'",
+              "type": "Substitution",
+              "text": "🔁 Lens. Ruben Aguilar for Saud Abdulhamid"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Bodø/Glimt. Joel Mvuka for Fredrik Bjørkan"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Bodø/Glimt. Ulrik Saltnes for Sondre Fet"
+            },
+            {
+              "minute": "88'",
+              "type": "Substitution",
+              "text": "🔁 Lens. Jonathan Gradit for Florian Thauvin"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "50",
+                "raw": "50"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "393",
+                "raw": "393"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "475",
+                "raw": "475"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "60",
+                "raw": "60"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "29",
+                "raw": "29"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "24",
+                "raw": "24"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "50",
+                "raw": "50"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "390",
+                "raw": "390"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "475",
+                "raw": "475"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "47",
+                "raw": "47"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "20",
+                "raw": "20"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "23",
+                "raw": "23"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Lens",
+              "formation": "3-4-3",
+              "starters": [
+                "Robin Risser",
+                "Samson Baidoo",
+                "Jean-Clair Todibo",
+                "Pierre Ganiou",
+                "Yassine Titraoui",
+                "Andrija Bulatovic",
+                "Matthieu Udol",
+                "Saud Abdulhamid",
+                "Florian Sotoca",
+                "Franjo Ivanovic",
+                "Florian Thauvin"
+              ]
+            },
+            "away": {
+              "team": "Bodo/Glimt",
+              "formation": "4-3-3",
+              "starters": [
+                "Nikita Haykin",
+                "Haitam Aleesami",
+                "Odin Bjørtuft",
+                "Fredrik André Bjørkan",
+                "Fredrik Sjøvold",
+                "Patrick Berg",
+                "Sondre Brunstad Fet",
+                "Sondre Auklend",
+                "Ola Brynhildsen",
+                "Jens Petter Hauge",
+                "Ole Didrik Blomberg"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Lens",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Florian Sotoca",
+                  "value": "4"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Samson Baidoo",
+                  "value": "66"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Pierre Ganiou",
+                  "value": "16"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Robin Risser",
+                  "value": "2"
+                }
+              ]
+            },
+            {
+              "team": "Bodo/Glimt",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Patrick Berg",
+                  "value": "3"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Haitam Aleesami",
+                  "value": "65"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Odin Bjørtuft",
+                  "value": "16"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Nikita Haykin",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "CBSSN",
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2980.png\", \"name\": \"Bodo/Glimt\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/175.png\", \"name\": \"Lens\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Florian Thauvin 20' (assist: Florian Sotoca)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Franjo Ivanovic 34' (assist: Florian Thauvin)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Andrija Bulatovic 61' (assist: Florian Thauvin)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Florian Thauvin 68' (assist: Matthieu Udol)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915369": {
       "fixture": {
@@ -6882,13 +9811,601 @@
         "home": "Liverpool",
         "away": "FC Porto"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135342763378089",
+          "photo_id": "122135342721378089",
+          "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/937498112_122135342733378089_544585093855991868_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=Y3CoTD_f1kYQ7kNvwHMvhVX&_nc_oc=Adqt4CojkovuZQTMLaPn5y94LmUyJ69iNnQaG3ugbLJM0l60ymA8i_-TudFPWooPqxw&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=z8hv_QTJ7pxQGkh9c19SLA&_nc_tpa=Q5bMBQLgu0-pcWmnzvTvAbIxXQjkgpG9WNxExMUAu9WImL5NJTCisFYylZMxG2GVcpidjQ48S6BvH39TJQ&oh=00_AQVQwXH-GWwUjV4cBsb4mE60D1eNmG1jSjATF1NZG0zVLA&oe=6B201363",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915369",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "Liverpool",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "score": 1,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "FC Porto",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+          "score": 2,
+          "halftime": 0,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Florian Wirtz 60' (assist: Bradley Barcola)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Pepê 80'",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Borja Sainz 89'",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "Anfield",
+          "city": "Liverpool",
+          "country": "England",
+          "attendance": 59997,
+          "events": [
+            {
+              "minute": "16'",
+              "type": "Yellow Card",
+              "text": "🟨 Jérémy Jacquet (Liverpool)"
+            },
+            {
+              "minute": "39'",
+              "type": "Yellow Card",
+              "text": "🟨 Pablo Rosario (FC Porto)"
+            },
+            {
+              "minute": "60'",
+              "type": "Goal",
+              "text": "⚽ Florian Wirtz (assist Bradley Barcola)"
+            },
+            {
+              "minute": "63'",
+              "type": "Substitution",
+              "text": "🔁 FC Porto. Oskar Pietuszewski for William Gomes"
+            },
+            {
+              "minute": "64'",
+              "type": "Yellow Card",
+              "text": "🟨 Rio Ngumoha (Liverpool)"
+            },
+            {
+              "minute": "65'",
+              "type": "Substitution",
+              "text": "🔁 Liverpool. Alexander Isak for Lewis Koumas"
+            },
+            {
+              "minute": "65'",
+              "type": "Substitution",
+              "text": "🔁 Liverpool. Víctor Muñoz for Rio Ngumoha"
+            },
+            {
+              "minute": "73'",
+              "type": "Substitution",
+              "text": "🔁 Liverpool. Cody Gakpo for Bradley Barcola"
+            },
+            {
+              "minute": "73'",
+              "type": "Yellow Card",
+              "text": "🟨 Jakub Kiwior (FC Porto)"
+            },
+            {
+              "minute": "76'",
+              "type": "Substitution",
+              "text": "🔁 FC Porto. André Silva for Samu Aghehowa"
+            },
+            {
+              "minute": "76'",
+              "type": "Substitution",
+              "text": "🔁 FC Porto. Seko Fofana for Gabri Veiga"
+            },
+            {
+              "minute": "77'",
+              "type": "Substitution",
+              "text": "🔁 FC Porto. Martim Fernandes for Zaidu Sanusi"
+            },
+            {
+              "minute": "78'",
+              "type": "Yellow Card",
+              "text": "🟨 Alberto Costa (FC Porto)"
+            },
+            {
+              "minute": "80'",
+              "type": "Goal",
+              "text": "⚽ Pepê"
+            },
+            {
+              "minute": "84'",
+              "type": "Substitution",
+              "text": "🔁 Liverpool. Dominik Szoboszlai for Alexis Mac Allister"
+            },
+            {
+              "minute": "85'",
+              "type": "Substitution",
+              "text": "🔁 Liverpool. Milos Kerkez for Kostas Tsimikas"
+            },
+            {
+              "minute": "85'",
+              "type": "Substitution",
+              "text": "🔁 FC Porto. Borja Sainz for Pepê"
+            },
+            {
+              "minute": "90'",
+              "type": "Yellow Card",
+              "text": "🟨 Borja Sainz (FC Porto)"
+            },
+            {
+              "minute": "90'",
+              "type": "Yellow Card",
+              "text": "🟨 Alisson Becker (Liverpool)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "58.8",
+                "raw": "58.8"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "21",
+                "raw": "21"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "358",
+                "raw": "358"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "421",
+                "raw": "421"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "25",
+                "raw": "25"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "47",
+                "raw": "47"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "22",
+                "raw": "22"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "18",
+                "raw": "18"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "41.2",
+                "raw": "41.2"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "230",
+                "raw": "230"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "297",
+                "raw": "297"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.1",
+                "raw": "0.1"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "32",
+                "raw": "32"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "23",
+                "raw": "23"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Liverpool",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Alisson Becker",
+                "Jérémy Jacquet",
+                "Ronald Araujo",
+                "Kostas Tsimikas",
+                "Joe Gomez",
+                "Florian Wirtz",
+                "Trey Nyoni",
+                "Alexis Mac Allister",
+                "Lewis Koumas",
+                "Bradley Barcola",
+                "Rio Ngumoha"
+              ]
+            },
+            "away": {
+              "team": "FC Porto",
+              "formation": "4-3-3",
+              "starters": [
+                "Diogo Costa",
+                "Jakub Kiwior",
+                "Jan Bednarek",
+                "Zaidu Sanusi",
+                "Alberto Costa",
+                "Pablo Rosario",
+                "Gabri Veiga",
+                "Victor Froholdt",
+                "Samu Aghehowa",
+                "Pepê",
+                "William Gomes"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Liverpool",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Florian Wirtz",
+                  "value": "5"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Trey Nyoni",
+                  "value": "70"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Ronald Araujo",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Alisson Becker",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "team": "FC Porto",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Victor Froholdt",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Jan Bednarek",
+                  "value": "38"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Jan Bednarek",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Diogo Costa",
+                  "value": "6"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/437.png\", \"name\": \"FC Porto\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/364.png\", \"name\": \"Liverpool\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Florian Wirtz 60' (assist: Bradley Barcola)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Pep\\u00ea 80'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Borja Sainz 89'\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915366": {
       "fixture": {
@@ -6899,13 +10416,577 @@
         "home": "PSV Eindhoven",
         "away": "Atlético Madrid"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135343027378089",
+          "photo_id": "122135342985378089",
+          "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938666794_122135342991378089_1112987570321812646_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=3w2haK-6WdwQ7kNvwHntpj1&_nc_oc=AdrW_Ueq3yUlIquwcx5KxtnOG8-zVv3GdpynQ5R3swiF4VcsRxwWfgFj4Os_Km7wawU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=8bOQ_ZhYw-0KznQ2VPZdmQ&_nc_tpa=Q5bMBQKeTmOSa3yhfYVxGYKk4ZEZEkCG5Ur4hvoymICLzoxuQfmq8zu_Efq9cJOfy-xey-WvzO6Bpi-XIg&oh=00_AQU_UBarUGQgYCTvcUYd-zNuAvp1my6o0VdASfY0tWLJuQ&oe=6B1FE9A8",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915366",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "PSV Eindhoven",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "score": 1,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Atlético Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": 1,
+          "halftime": 1,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Alejandro Grimaldo 20'",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Ricardo Pepi 85'",
+            "team": "home"
+          }
+        ],
+        "match_details": {
+          "venue": "Philips Stadion",
+          "city": "Eindhoven",
+          "country": "Netherlands",
+          "attendance": 34300,
+          "events": [
+            {
+              "minute": "19'",
+              "type": "Yellow Card",
+              "text": "🟨 Matej Kovár (PSV Eindhoven)"
+            },
+            {
+              "minute": "20'",
+              "type": "Penalty - Scored",
+              "text": "⚽ Alejandro Grimaldo (penalty)"
+            },
+            {
+              "minute": "32'",
+              "type": "Substitution",
+              "text": "🔁 Atletico Madrid. Lee Kang-In for Álex Baena because of an injury"
+            },
+            {
+              "minute": "38'",
+              "type": "Yellow Card",
+              "text": "🟨 Ruben van Bommel (PSV Eindhoven)"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 PSV Eindhoven. Filip Kostic for Yarek Gasiorowski"
+            },
+            {
+              "minute": "67'",
+              "type": "Substitution",
+              "text": "🔁 PSV Eindhoven. Noah Fernandez for Paul Wanner"
+            },
+            {
+              "minute": "68'",
+              "type": "Yellow Card",
+              "text": "🟨 Pablo Barrios (Atletico Madrid)"
+            },
+            {
+              "minute": "71'",
+              "type": "Yellow Card",
+              "text": "🟨 Giuliano Simeone (Atletico Madrid)"
+            },
+            {
+              "minute": "77'",
+              "type": "Substitution",
+              "text": "🔁 Atletico Madrid. Jonathan David for Giuliano Simeone"
+            },
+            {
+              "minute": "78'",
+              "type": "Substitution",
+              "text": "🔁 PSV Eindhoven. Sam Lammers for Ruben van Bommel"
+            },
+            {
+              "minute": "78'",
+              "type": "Substitution",
+              "text": "🔁 PSV Eindhoven. Esmir Bajraktarevic for Ivan Perisic"
+            },
+            {
+              "minute": "85'",
+              "type": "Goal",
+              "text": "⚽ Ricardo Pepi"
+            },
+            {
+              "minute": "88'",
+              "type": "Substitution",
+              "text": "🔁 Atletico Madrid. Arnau Ortiz for Koke"
+            },
+            {
+              "minute": "88'",
+              "type": "Substitution",
+              "text": "🔁 Atletico Madrid. Morten Hjulmand for Johnny Cardoso"
+            },
+            {
+              "minute": "90'+4'",
+              "type": "Yellow Card",
+              "text": "🟨 Sergiño Dest (PSV Eindhoven)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "53.2",
+                "raw": "53.2"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "424",
+                "raw": "424"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "521",
+                "raw": "521"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "61",
+                "raw": "61"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "38",
+                "raw": "38"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "12",
+                "raw": "12"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "46.8",
+                "raw": "46.8"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "363",
+                "raw": "363"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "459",
+                "raw": "459"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "60",
+                "raw": "60"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "26",
+                "raw": "26"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "25",
+                "raw": "25"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "17",
+                "raw": "17"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "PSV Eindhoven",
+              "formation": "4-3-3",
+              "starters": [
+                "Matej Kovár",
+                "Armando Obispo",
+                "Lutsharel Geertruida",
+                "Yarek Gasiorowski",
+                "Sergiño Dest",
+                "Guus Til",
+                "Paul Wanner",
+                "Kodai Sano",
+                "Ricardo Pepi",
+                "Ruben Van Bommel",
+                "Ivan Perisic"
+              ]
+            },
+            "away": {
+              "team": "Atlético Madrid",
+              "formation": "4-4-2",
+              "starters": [
+                "Jan Oblak",
+                "Robin Le Normand",
+                "Marc Pubill",
+                "Alejandro Grimaldo",
+                "Marcos Llorente",
+                "Koke",
+                "Pablo Barrios",
+                "Álex Baena",
+                "Giuliano Simeone",
+                "Johnny Cardoso",
+                "Julián Álvarez"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "PSV Eindhoven",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Guus Til",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Lutsharel Geertruida",
+                  "value": "63"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Armando Obispo",
+                  "value": "14"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Matej Kovár",
+                  "value": "3"
+                }
+              ]
+            },
+            {
+              "team": "Atlético Madrid",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Pablo Barrios",
+                  "value": "4"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Koke",
+                  "value": "49"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Marcos Llorente",
+                  "value": "13"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Jan Oblak",
+                  "value": "2"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1068.png\", \"name\": \"Atl\\u00e9tico Madrid\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/148.png\", \"name\": \"PSV Eindhoven\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Alejandro Grimaldo 20'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ricardo Pepi 85'\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915365": {
       "fixture": {
@@ -6916,13 +10997,568 @@
         "home": "VfB Stuttgart",
         "away": "Lille"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135343099378089",
+          "photo_id": "122135343069378089",
+          "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/932863356_122135343075378089_7837116660710447455_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=BK2heqM6D-oQ7kNvwHZxWwp&_nc_oc=Adrj2cl1cEIYDJgi6PopjXPi9zigjGW7EltwWP_rXNLFWIQ5zeRHn6X6KfMgfxSzpxI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=zNwIWf9Km6zpmoUvEGzJhw&_nc_tpa=Q5bMBQKTq9irSf-9Gih5tdGEKHkZCNH5-CJQQdEe-S4OCWSVvbcP7060nPpR-Q-zVqVyXiG9rqbhAxtbzQ&oh=00_AQVe_CQBlhScd6lGWpSLBacrhdwloUENXtbQnIozRM8czw&oe=6B1FEF16",
+          "published_at": "2026-12-10T04:37:54.797351+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-10T04:38:54.797351+00:00"
+        }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
-      "next_result_check_at": "2026-12-09T23:15:00+00:00"
+      "next_result_check_at": "2026-12-09T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-10T04:37:54.797351+00:00",
+      "result": {
+        "id": "401915365",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T20:00:00+00:00",
+        "home": {
+          "name": "VfB Stuttgart",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Lille",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+          "score": 1,
+          "halftime": 1,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Ayase Ueda 3' (assist: Soriba Diaoune)",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "MHPArena",
+          "city": "Stuttgart",
+          "country": "Germany",
+          "attendance": 58500,
+          "events": [
+            {
+              "minute": "3'",
+              "type": "Goal",
+              "text": "⚽ Ayase Ueda (assist Soriba Diaoune)"
+            },
+            {
+              "minute": "41'",
+              "type": "Yellow Card",
+              "text": "🟨 Josha Vagnoman (Stuttgart)"
+            },
+            {
+              "minute": "44'",
+              "type": "Yellow Card",
+              "text": "🟨 Nikolas Nartey (Stuttgart)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Stuttgart. Dzenan Pejcinovic for Ermedin Demirovic"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Stuttgart. Jamie Leweling for Josha Vagnoman"
+            },
+            {
+              "minute": "59'",
+              "type": "Substitution",
+              "text": "🔁 Stuttgart. Finn Jeltsch for Ameen Al-Dakhil"
+            },
+            {
+              "minute": "70'",
+              "type": "Substitution",
+              "text": "🔁 Stuttgart. Tiago Tomás for Deniz Undav"
+            },
+            {
+              "minute": "70'",
+              "type": "Substitution",
+              "text": "🔁 Stuttgart. Leo Sauer for Chris Führich"
+            },
+            {
+              "minute": "72'",
+              "type": "Yellow Card",
+              "text": "🟨 Nathan Ngoy (Lille)"
+            },
+            {
+              "minute": "73'",
+              "type": "Yellow Card",
+              "text": "🟨 Alexsandro (Lille)"
+            },
+            {
+              "minute": "75'",
+              "type": "Yellow Card",
+              "text": "🟨 Romain Perraud (Lille)"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Lille. Maurits Kjærgaard for Hákon Haraldsson"
+            },
+            {
+              "minute": "85'",
+              "type": "Substitution",
+              "text": "🔁 Lille. Calvin Verdonk for Romain Perraud"
+            },
+            {
+              "minute": "85'",
+              "type": "Substitution",
+              "text": "🔁 Lille. Gaëtan Perrin for Ayase Ueda"
+            },
+            {
+              "minute": "89'",
+              "type": "Substitution",
+              "text": "🔁 Lille. Olivier Giroud for Soriba Diaoune"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "56.1",
+                "raw": "56.1"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.0",
+                "raw": "0.0"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "448",
+                "raw": "448"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "533",
+                "raw": "533"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "31",
+                "raw": "31"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "53",
+                "raw": "53"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "21",
+                "raw": "21"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "20",
+                "raw": "20"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "20",
+                "raw": "20"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "43.9",
+                "raw": "43.9"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "343",
+                "raw": "343"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "432",
+                "raw": "432"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "54",
+                "raw": "54"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "27",
+                "raw": "27"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "27",
+                "raw": "27"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "VfB Stuttgart",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Dennis Seimen",
+                "Luca Jaquez",
+                "Ameen Al Dakhil",
+                "Ramon Hendriks",
+                "Josha Vagnoman",
+                "Deniz Undav",
+                "Angelo Stiller",
+                "Nikolas Nartey",
+                "Bilal El Khannouss",
+                "Chris Führich",
+                "Ermedin Demirovic"
+              ]
+            },
+            "away": {
+              "team": "Lille",
+              "formation": "4-1-4-1",
+              "starters": [
+                "Berke Özer",
+                "Isaac Cossier",
+                "Alexsandro",
+                "Nabil Bentaleb",
+                "Romain Perraud",
+                "Nathan Ngoy",
+                "Benjamin André",
+                "Hákon Haraldsson",
+                "Soriba Diaoune",
+                "Ngal'ayel Mukau",
+                "Ayase Ueda"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "VfB Stuttgart",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Angelo Stiller",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Angelo Stiller",
+                  "value": "71"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Nikolas Nartey",
+                  "value": "12"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Dennis Seimen",
+                  "value": "4"
+                }
+              ]
+            },
+            {
+              "team": "Lille",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Ayase Ueda",
+                  "value": "4"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Benjamin André",
+                  "value": "44"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Alexsandro",
+                  "value": "17"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/166.png\", \"name\": \"Lille\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/134.png\", \"name\": \"VfB Stuttgart\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ayase Ueda 3' (assist: Soriba Diaoune)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
+      "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
+      "updated_at": "2026-12-10T04:37:54.797351+00:00"
     }
   }
 }
