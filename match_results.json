@@ -22,9 +22,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 27,
+          "attempts": 28,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T21:39:55.500501+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -60,7 +60,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 2, \"shootout\": null}, \"scorers\": [\"\\u26bd Kieron Bowie 11'\", \"\\u26bd Andrea Adorante 48' (assist: Antoine Hainaut)\", \"\\u26bd Andrea Adorante 73'\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T20:45:14.941166+00:00",
       "correction_check_due_at": "2026-12-08T20:45:14.941166+00:00",
-      "updated_at": "2026-12-10T18:39:55.500501+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "corrected_at": "2026-12-08T20:45:15.511010+00:00",
       "correction": {
         "id": "401875011",
@@ -113,9 +113,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 26,
+          "attempts": 27,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T21:39:55.500501+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -152,7 +152,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 3, \"shootout\": null}, \"scorers\": [\"\\u26bd Michel Adopo 14' (assist: Daniel Maldini)\", \"\\u26bd Mateo Pellegrino 39' (assist: \\u00c1lex Jim\\u00e9nez)\", \"\\u26bd Mateo Pellegrino 44'\", \"\\u26bd Christ Inao Oula\\u00ef 90'+2' (assist: Beto)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:00:13.319896+00:00",
       "correction_check_due_at": "2026-12-08T23:00:13.319896+00:00",
-      "updated_at": "2026-12-10T18:39:55.500501+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "corrected_at": "2026-12-08T23:00:21.717406+00:00",
       "correction": {
         "id": "401875107",
@@ -206,9 +206,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 26,
+          "attempts": 27,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T21:39:55.500501+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-07T10:34:28.751907+00:00",
@@ -248,7 +248,7 @@
       "fingerprint": "{\"away\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": null, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 6, \"shootout\": null}, \"scorers\": [\"\\u26bd Rub\\u00e9n Vargas 8' (assist: Lucas Stassin)\", \"\\u26bd Enrique Salas 13'\", \"\\u26bd Gabriel Suazo 30' (assist: Juan Iglesias)\", \"\\u26bd Youssouf Fofana 50' (assist: Felix Correia)\", \"\\u26bd Rub\\u00e9n Vargas 68' (assist: Chidera Ejuke)\", \"\\u26bd Peque 81' (assist: Chidera Ejuke)\", \"\\u26bd Isaac Romero 85' (assist: Enrique Salas)\"], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-07T23:16:03.518863+00:00",
       "correction_check_due_at": "2026-12-08T23:16:03.518863+00:00",
-      "updated_at": "2026-12-10T18:39:55.500501+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "corrected_at": "2026-12-08T23:16:04.295763+00:00",
       "correction": {
         "id": "401882778",
@@ -304,9 +304,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -885,7 +885,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/142.png\", \"name\": \"Feyenoord Rotterdam\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/510.png\", \"name\": \"Viking FK\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kristoffer Askildsen 13'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Peter Christiansen 19' (assist: Henrik Bj\\u00f8rdal)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Givairo Read 25' (assist: Jerayno Schaken)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Gianni Stensness 77' (assist: Zlatko Tripic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luciano Valente 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915372": {
@@ -908,9 +908,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -1503,7 +1503,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/21922.png\", \"name\": \"Sabah FK\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/102.png\", \"name\": \"Villarreal\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 10' (assist: Nicolas P\\u00e9p\\u00e9)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ayoze P\\u00e9rez 12' (assist: Gerard Moreno)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Veljko Simic 27' (assist: Ivan Lepinjica)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Steve Solvet 65'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Pape Gueye 71' (assist: Georges Mikautadze)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Georges Mikautadze 90'+5'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T21:00:19.187787+00:00",
       "correction_check_due_at": "2026-12-09T21:00:19.187787+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915289": {
@@ -1526,9 +1526,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2131,7 +2131,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/432.png\", \"name\": \"Galatasaray\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/887.png\", \"name\": \"AEK Athens\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Luka Jovic 25'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Lucas Torreira 41' (assist: Alexey Batrakov)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 49' (assist: Davinson S\\u00e1nchez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 66' (assist: Lazaros Rota)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Baris Alper Yilmaz 69' (assist: Alexey Batrakov)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zini 90'+2'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915288": {
@@ -2154,9 +2154,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -2720,7 +2720,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2250.png\", \"name\": \"Sporting CP\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/104.png\", \"name\": \"AS Roma\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915286": {
@@ -2743,9 +2743,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3287,7 +3287,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/160.png\", \"name\": \"Paris Saint-Germain\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/362.png\", \"name\": \"Aston Villa\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Leon Goretzka 35' (assist: Johan Manzambi)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Willian Pacho 88' (assist: Vitinha)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915285": {
@@ -3310,9 +3310,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -3853,7 +3853,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/382.png\", \"name\": \"Manchester City\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/83.png\", \"name\": \"Barcelona\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ferm\\u00edn L\\u00f3pez 34'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Erling Haaland 73'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Raphinha 78' (assist: Dani Olmo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915284": {
@@ -3876,9 +3876,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -4454,7 +4454,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/494.png\", \"name\": \"Slavia Prague\", \"score\": 5, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/132.png\", \"name\": \"Bayern Munich\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Hiroki Ito 5' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 19' (assist: Wiktor Nowak)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 40' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"away\", \"text\": \"\\u26bd David Jur\\u00e1sek 45'+1' (assist: Michal Sad\\u00edlek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Lennart Karl 49' (assist: Aleksandar Pavlovic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oskar Kubiak 64' (assist: David Jur\\u00e1sek)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Michael Olise 76' (assist: Joshua Kimmich)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Mubarak Suleiman 78' (assist: Emmanuel Dennis Ayaosi)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915371": {
@@ -4477,9 +4477,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5041,7 +5041,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/11420.png\", \"name\": \"RB Leipzig\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Mason Mount 33' (assist: Joshua Zirkzee)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ridle Baku 63' (assist: Brajan Gruda)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915287": {
@@ -5064,9 +5064,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 17,
+          "attempts": 18,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T22:38:48.142554+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-08T01:45:26.648044+00:00",
@@ -5642,7 +5642,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/570.png\", \"name\": \"Club Brugge\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/114.png\", \"name\": \"Napoli\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Rasmus H\\u00f8jlund 10' (assist: Noa Lang)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nicolo Tresoldi 36' (assist: Carlos Forbs)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Kevin De Bruyne 81'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-08T23:16:04.295763+00:00",
       "correction_check_due_at": "2026-12-09T23:16:04.295763+00:00",
-      "updated_at": "2026-12-10T19:38:48.142554+00:00",
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
       "correction_checked_at": "2026-12-10T04:37:54.797351+00:00"
     },
     "401915283": {
@@ -5661,18 +5661,19 @@
           "post_id": "1205292719333556_122135303871378089",
           "photo_id": "122135303847378089",
           "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/931880181_122135303853378089_888094289194158279_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=PQTmmVHHWGsQ7kNvwELn45p&_nc_oc=AdqFVsRQH_eng6y4NV94Ncmtqgu6wzI3sqUHmLNVI-QxcKCBkNYtTcLUIawqaI8yhbM&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&edm=AMAeTUEEAAAA&_nc_gid=SEVKm6K5grxrr8Hw7ETXJg&_nc_tpa=Q5bMBQLk3oynl10gTHf3MuOHlEQAGH6aFgJb_6SLYAb9x4TYCdKFJp0zyaCT9NrDpyc4vlWNy2UmPtw1TA&oh=00_AQUHN2--mIcwN6ngBV68PMg9w4SIO9PHbBYGvZDbB97kTw&oe=6B1F788F",
-          "published_at": "2026-12-09T21:00:08.774432+00:00"
+          "published_at": "2026-12-09T21:00:08.774432+00:00",
+          "correction_updated_at": "2026-12-11T01:51:14.335213+00:00"
         },
         "instagram": {
           "status": "retry",
-          "attempts": 10,
+          "attempts": 11,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-10T23:58:53.255971+00:00"
+          "next_attempt_at": "2026-12-11T04:51:14.335213+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
       "next_result_check_at": "2026-12-09T21:00:00+00:00",
-      "scorers_checked_at": "2026-12-09T21:00:08.774432+00:00",
+      "scorers_checked_at": "2026-12-11T01:51:14.335213+00:00",
       "result": {
         "id": "401915283",
         "league": "uefa.champions",
@@ -6220,7 +6221,554 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2572.png\", \"name\": \"Como\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/244.png\", \"name\": \"Real Betis\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-09T21:00:08.774432+00:00",
       "correction_check_due_at": "2026-12-10T21:00:08.774432+00:00",
-      "updated_at": "2026-12-10T20:58:53.255971+00:00"
+      "updated_at": "2026-12-11T01:51:14.335213+00:00",
+      "corrected_at": "2026-12-11T01:51:14.335213+00:00",
+      "correction": {
+        "id": "401915283",
+        "league": "uefa.champions",
+        "competition": "Champions League",
+        "kickoff": "2026-12-09T17:45:00+00:00",
+        "home": {
+          "name": "Real Betis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Como",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [],
+        "match_details": {
+          "venue": "Estadio La Cartuja",
+          "city": "Sevilla",
+          "country": "Spain",
+          "attendance": 66937,
+          "events": [
+            {
+              "minute": "24'",
+              "type": "Yellow Card",
+              "text": "🟨 Aitor Ruibal (Real Betis)"
+            },
+            {
+              "minute": "43'",
+              "type": "Yellow Card",
+              "text": "🟨 Nico Paz (Como)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Real Betis. Ángel Ortiz for Aitor Ruibal"
+            },
+            {
+              "minute": "49'",
+              "type": "Substitution",
+              "text": "🔁 Real Betis. Rodrigo Riquelme for Antony because of an injury"
+            },
+            {
+              "minute": "55'",
+              "type": "Yellow Card",
+              "text": "🟨 Assane Diao (Como)"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Como. Tasos Douvikas for Yan Couto"
+            },
+            {
+              "minute": "61'",
+              "type": "Substitution",
+              "text": "🔁 Real Betis. Cucho Hernández for Troy Parrott"
+            },
+            {
+              "minute": "61'",
+              "type": "Substitution",
+              "text": "🔁 Real Betis. Pablo Fornals for Dani Ceballos"
+            },
+            {
+              "minute": "70'",
+              "type": "Substitution",
+              "text": "🔁 Como. Ivan Smolcic for Assane Diao"
+            },
+            {
+              "minute": "70'",
+              "type": "Substitution",
+              "text": "🔁 Como. Martin Baturina for Maxence Caqueret"
+            },
+            {
+              "minute": "74'",
+              "type": "Yellow Card",
+              "text": "🟨 Ivan Smolcic (Como)"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Real Betis. Valentín Gómez for Natan"
+            },
+            {
+              "minute": "79'",
+              "type": "Yellow Card",
+              "text": "🟨 Abde Ezzalzouli (Real Betis)"
+            },
+            {
+              "minute": "86'",
+              "type": "Substitution",
+              "text": "🔁 Como. Samuele Ricci for Máximo Perrone"
+            },
+            {
+              "minute": "90'+3'",
+              "type": "Yellow Card",
+              "text": "🟨 Cucho Hernández (Real Betis)"
+            },
+            {
+              "minute": "90'+7'",
+              "type": "Yellow Card",
+              "text": "🟨 Facundo Bernal (Real Betis)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "43.5",
+                "raw": "43.5"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.0",
+                "raw": "0.0"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "361",
+                "raw": "361"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "425",
+                "raw": "425"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "20",
+                "raw": "20"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "40",
+                "raw": "40"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "13",
+                "raw": "13"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "56.5",
+                "raw": "56.5"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "508",
+                "raw": "508"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "565",
+                "raw": "565"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "28",
+                "raw": "28"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.7",
+                "raw": "0.7"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "24",
+                "raw": "24"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Real Betis",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Álvaro Valles",
+                "Natan",
+                "Diego Llorente",
+                "Fran García",
+                "Aitor Ruibal",
+                "Isco",
+                "Dani Ceballos",
+                "Facundo Bernal",
+                "Troy Parrott",
+                "Abde Ezzalzouli",
+                "Antony"
+              ]
+            },
+            "away": {
+              "team": "Como",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Jean Butez",
+                "Marc-Oliver Kempf",
+                "Jacobo Ramón",
+                "Álex Valle",
+                "Trevoh Chalobah",
+                "Nico Paz",
+                "Lucas Da Cunha",
+                "Máximo Perrone",
+                "Assane Diao",
+                "Maxence Caqueret",
+                "Yan Couto"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Real Betis",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Facundo Bernal",
+                  "value": "3"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Isco",
+                  "value": "45"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Diego Llorente",
+                  "value": "8"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Álvaro Valles",
+                  "value": "2"
+                }
+              ]
+            },
+            {
+              "team": "Como",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Trevoh Chalobah",
+                  "value": "3"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Lucas Da Cunha",
+                  "value": "80"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Jacobo Ramón",
+                  "value": "10"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Jean Butez",
+                  "value": "1"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Paramount+"
+          ]
+        }
+      },
+      "correction_note": "Provider changed final data after publication. Facebook caption update is attempted; the published image and Instagram media are retained to avoid duplicate posts.",
+      "correction_checked_at": "2026-12-11T01:51:14.335213+00:00"
     },
     "401915282": {
       "fixture": {
@@ -11559,6 +12107,74 @@
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
       "updated_at": "2026-12-10T20:58:53.255971+00:00"
+    },
+    "401884704": {
+      "fixture": {
+        "id": "401884704",
+        "league": "ger.1",
+        "category": "Bundesliga",
+        "kickoff": "2026-12-11T19:30:00+00:00",
+        "home": "Hamburg SV",
+        "away": "Schalke 04"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-11T01:51:14.335213+00:00",
+      "next_result_check_at": "2026-12-11T22:45:00+00:00"
+    },
+    "401876375": {
+      "fixture": {
+        "id": "401876375",
+        "league": "fra.1",
+        "category": "Ligue 1",
+        "kickoff": "2026-12-11T19:45:00+00:00",
+        "home": "AJ Auxerre",
+        "away": "Toulouse"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-11T01:51:14.335213+00:00",
+      "next_result_check_at": "2026-12-11T23:00:00+00:00"
+    },
+    "401874775": {
+      "fixture": {
+        "id": "401874775",
+        "league": "ita.1",
+        "category": "Serie A",
+        "kickoff": "2026-12-11T19:45:00+00:00",
+        "home": "Udinese",
+        "away": "Frosinone"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-11T01:51:14.335213+00:00",
+      "next_result_check_at": "2026-12-11T23:00:00+00:00"
+    },
+    "401882773": {
+      "fixture": {
+        "id": "401882773",
+        "league": "esp.1",
+        "category": "La Liga",
+        "kickoff": "2026-12-11T20:00:00+00:00",
+        "home": "Elche",
+        "away": "Sevilla"
+      },
+      "status": "monitoring",
+      "platforms": {
+        "facebook": {},
+        "instagram": {}
+      },
+      "created_at": "2026-12-11T01:51:14.335213+00:00",
+      "next_result_check_at": "2026-12-11T23:15:00+00:00"
     }
   }
 }
