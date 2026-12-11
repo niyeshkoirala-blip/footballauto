@@ -142,18 +142,20 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 4,
+  "next_index": 5,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
     "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43",
-    "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21"
+    "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21",
+    "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
     "Real_Madrid_first_Euro_Cup",
     "Pelé_Brazil_top_scorer",
-    "UEFA_CL_group_stage_start"
+    "UEFA_CL_group_stage_start",
+    "1974_World_Cup_host"
   ],
   "days": {
     "2026-12-07": {
@@ -214,6 +216,21 @@
       "photo_id": "1205292719333556_122135316591378089",
       "photo_comment_done": true,
       "reel_id": "1022945424204656",
+      "reel_comment_done": true
+    },
+    "2026-12-11": {
+      "question": {
+        "question": "Which country hosted the 1974 FIFA World Cup?",
+        "answer": "West Germany",
+        "fact_key": "1974_World_Cup_host",
+        "source_url": "https://www.fifa.com/worldcup/archive/1974",
+        "fingerprint": "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5"
+      },
+      "caption_copy": "Watch as the crowd’s bravado turns into a battle of wits—who will prove their knowledge or simply let the silence roar?",
+      "image_brief": "Watch as the crowd’s bravado turns into a battle of wits—who will prove their...",
+      "photo_id": "1205292719333556_122135463645378089",
+      "photo_comment_done": true,
+      "reel_id": "1513310754027355",
       "reel_comment_done": true
     }
   }
