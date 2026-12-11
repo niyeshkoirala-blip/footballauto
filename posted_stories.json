@@ -1,6 +1,5 @@
 {
   "posted": [
-    "1f2f0f74151a7d1c351d7d38191ae90b",
     "fcb6819eec712f774283752051a46727",
     "e90f1007a198cd22e01b34adefe7199f",
     "42fd182cedcb41c8a8e72944694579b2",
@@ -999,12 +998,13 @@
     "0d77bacf0ad276fe3b2a411dd6e81399",
     "51f7456df643a74d526d3a227a537a49",
     "0f873a8d4414632f74e1b2cf18137a54",
-    "9f9a1d4df2faeda5c71be6b43a4cea8d"
+    "9f9a1d4df2faeda5c71be6b43a4cea8d",
+    "fb0b6cd26bd5bd5f0e68b7b4a3a3be39"
   ],
   "daily": {
     "2026-12-09": 37,
     "2026-12-10": 17,
-    "2026-12-11": 10
+    "2026-12-11": 11
   },
   "reels": {},
   "telegram_notified": [
