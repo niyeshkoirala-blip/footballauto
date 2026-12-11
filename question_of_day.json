@@ -142,20 +142,22 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 5,
+  "next_index": 6,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
     "0dfd0459dfd1b0e41312e766dea0cfb71f24a80d195deda3af9ca9bc9d478d43",
     "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21",
-    "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5"
+    "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5",
+    "54443bc22863562033f99939bac8a7b06b1152f2e7acd5e052eab9f409a987af"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
     "Real_Madrid_first_Euro_Cup",
     "Pelé_Brazil_top_scorer",
     "UEFA_CL_group_stage_start",
-    "1974_World_Cup_host"
+    "1974_World_Cup_host",
+    "BallonDor_1988_winner"
   ],
   "days": {
     "2026-12-07": {
@@ -231,6 +233,21 @@
       "photo_id": "1205292719333556_122135463645378089",
       "photo_comment_done": true,
       "reel_id": "1513310754027355",
+      "reel_comment_done": true
+    },
+    "2026-12-12": {
+      "question": {
+        "question": "Who won the Ballon d’Or in 1988?",
+        "answer": "Marco van Basten",
+        "fact_key": "BallonDor_1988_winner",
+        "source_url": "https://en.wikipedia.org/wiki/Mario_Van_Basten",
+        "fingerprint": "54443bc22863562033f99939bac8a7b06b1152f2e7acd5e052eab9f409a987af"
+      },
+      "caption_copy": "Watch the arena swell with swagger as fans parade their knowledge, each ready to outdo the other in a grand duel of wit. Will the bravest claim the ultimate bragging rights, or will humility reign supreme?",
+      "image_brief": "Watch the arena swell with swagger as fans parade their knowledge, each ready to outdo...",
+      "photo_id": "1205292719333556_122135586603378089",
+      "photo_comment_done": true,
+      "reel_id": "1221663077016402",
       "reel_comment_done": true
     }
   }
