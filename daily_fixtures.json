@@ -210,6 +210,46 @@
       "fixtures": [],
       "status": "empty",
       "post_id": null
+    },
+    "2026-12-11": {
+      "window_start": "2026-12-11T07:30:00+05:45",
+      "window_end": "2026-12-12T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401884704",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-11T19:30:00+00:00",
+          "home": "Hamburg SV",
+          "away": "Schalke 04"
+        },
+        {
+          "id": "401876375",
+          "league": "fra.1",
+          "category": "Ligue 1",
+          "kickoff": "2026-12-11T19:45:00+00:00",
+          "home": "AJ Auxerre",
+          "away": "Toulouse"
+        },
+        {
+          "id": "401874775",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-11T19:45:00+00:00",
+          "home": "Udinese",
+          "away": "Frosinone"
+        },
+        {
+          "id": "401882773",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-11T20:00:00+00:00",
+          "home": "Elche",
+          "away": "Sevilla"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
