@@ -425,8 +425,9 @@
           "away": "Racing Santander"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122135608329378089",
+      "published_at": "2026-12-12T08:00:07.544287+05:45"
     }
   }
 }
