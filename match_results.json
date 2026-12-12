@@ -6790,9 +6790,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 18,
+          "attempts": 19,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-12T07:12:28.467705+00:00"
+          "next_attempt_at": "2026-12-12T10:12:38.465461+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -7343,7 +7343,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/493.png\", \"name\": \"Shakhtar Donetsk\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/521.png\", \"name\": \"Slovan Bratislava\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Alisson Santana 4'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Marlon Gomes 55' (assist: Yehor Nazaryna)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Luca Meirelles 59' (assist: Marlon Gomes)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-09T21:00:08.774432+00:00",
       "correction_check_due_at": "2026-12-10T21:00:08.774432+00:00",
-      "updated_at": "2026-12-12T04:53:52.115159+00:00",
+      "updated_at": "2026-12-12T07:12:38.465461+00:00",
       "correction_checked_at": "2026-12-11T07:10:02.716451+00:00"
     },
     "401882849": {
@@ -7366,9 +7366,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 12,
+          "attempts": 13,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-12T06:40:15.460287+00:00"
+          "next_attempt_at": "2026-12-12T09:40:19.329622+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -7973,7 +7973,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/93.png\", \"name\": \"Athletic Club\", \"score\": 5, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/101.png\", \"name\": \"Rayo Vallecano\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Be\\u00f1at Gerenabarrena 37' (assist: Oihan Sancet)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Oihan Sancet 45'+2' (assist: I\\u00f1aki Williams)\"}, {\"team\": \"away\", \"text\": \"\\u26bd I\\u00f1igo Ruiz de Galarreta 64' (assist: Alejandro Rego)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Aymeric Laporte 73' (assist: \\u00c1lex Berenguer)\"}, {\"team\": \"away\", \"text\": \"\\u26bd \\u00c1lex Berenguer 90'+2' (assist: Nico Serrano)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-12T04:53:52.115159+00:00",
+      "updated_at": "2026-12-12T07:12:38.465461+00:00",
       "correction_checked_at": "2026-12-11T21:39:41.394652+00:00"
     },
     "401915367": {
