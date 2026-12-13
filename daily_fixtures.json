@@ -586,8 +586,9 @@
           "away": "Osasuna"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122135749755378089",
+      "published_at": "2026-12-13T08:00:14.804699+05:45"
     }
   }
 }
