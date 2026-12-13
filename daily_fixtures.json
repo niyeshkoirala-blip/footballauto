@@ -428,6 +428,166 @@
       "status": "published",
       "post_id": "1205292719333556_122135608329378089",
       "published_at": "2026-12-12T08:00:07.544287+05:45"
+    },
+    "2026-12-13": {
+      "window_start": "2026-12-13T07:30:00+05:45",
+      "window_end": "2026-12-14T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401875007",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-13T11:30:00+00:00",
+          "home": "Lazio",
+          "away": "AS Roma"
+        },
+        {
+          "id": "401882776",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-13T13:00:00+00:00",
+          "home": "Atlético Madrid",
+          "away": "Valencia"
+        },
+        {
+          "id": "401876372",
+          "league": "fra.1",
+          "category": "Ligue 1",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "home": "Lorient",
+          "away": "Lille"
+        },
+        {
+          "id": "401878746",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "home": "Arsenal",
+          "away": "AFC Bournemouth"
+        },
+        {
+          "id": "401878745",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "home": "Brighton & Hove Albion",
+          "away": "Everton"
+        },
+        {
+          "id": "401878741",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "home": "Sunderland",
+          "away": "Nottingham Forest"
+        },
+        {
+          "id": "401874766",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-13T14:00:00+00:00",
+          "home": "Internazionale",
+          "away": "Torino"
+        },
+        {
+          "id": "401884706",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-13T14:30:00+00:00",
+          "home": "Mainz",
+          "away": "SC Freiburg"
+        },
+        {
+          "id": "401882774",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-13T15:15:00+00:00",
+          "home": "Deportivo",
+          "away": "Athletic Club"
+        },
+        {
+          "id": "401876369",
+          "league": "fra.1",
+          "category": "Ligue 1",
+          "kickoff": "2026-12-13T16:15:00+00:00",
+          "home": "Stade Rennais",
+          "away": "AS Monaco"
+        },
+        {
+          "id": "401884707",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "home": "TSG Hoffenheim",
+          "away": "Bayern Munich"
+        },
+        {
+          "id": "401879208",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-13T16:30:00+00:00",
+          "home": "Coventry City",
+          "away": "Aston Villa"
+        },
+        {
+          "id": "401874761",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-13T17:00:00+00:00",
+          "home": "Parma",
+          "away": "Fiorentina"
+        },
+        {
+          "id": "401882768",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-13T17:30:00+00:00",
+          "home": "Real Sociedad",
+          "away": "Getafe"
+        },
+        {
+          "id": "401884702",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-13T18:30:00+00:00",
+          "home": "Werder Bremen",
+          "away": "Bayer Leverkusen"
+        },
+        {
+          "id": "401879207",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-13T19:00:00+00:00",
+          "home": "Crystal Palace",
+          "away": "Manchester United"
+        },
+        {
+          "id": "401876368",
+          "league": "fra.1",
+          "category": "Ligue 1",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "home": "Lyon",
+          "away": "Marseille"
+        },
+        {
+          "id": "401875028",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-13T19:45:00+00:00",
+          "home": "Napoli",
+          "away": "AC Milan"
+        },
+        {
+          "id": "401882769",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-13T20:00:00+00:00",
+          "home": "Real Madrid",
+          "away": "Osasuna"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
