@@ -37483,13 +37483,600 @@
         "home": "Real Madrid",
         "away": "Osasuna"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135891829378089",
+          "photo_id": "122135891793378089",
+          "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938412478_122135891799378089_4410510431221549878_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=qwRP4iHilDYQ7kNvwEfIxm0&_nc_oc=Adq8daWAFdLbYsKMzsvkHjm_sVNldBc88RCcCGGn7FtcU_HLE4hepeSi6VyibQ72SmM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&edm=AMAeTUEEAAAA&_nc_gid=XTAr31Js2Kgn8zrQ3Fg7HQ&_nc_tpa=Q5bMBQLDnoy4ksT5rEEb_DMcDI2LhQ16tXZazb2iAKmdSylupTS8YexAOZTwcfjAx-HZqi-1P2uHEhb2Ow&oh=00_AQVQIIWmCmKXxyIbDzoLRyzBpZQmLNmvsmdkNZEShPaG7Q&oe=6B2503FE",
+          "published_at": "2026-12-13T23:15:57.921967+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-13T23:16:57.921967+00:00"
+        }
       },
       "created_at": "2026-12-13T01:45:28.818021+00:00",
-      "next_result_check_at": "2026-12-13T23:15:00+00:00"
+      "next_result_check_at": "2026-12-13T23:15:00+00:00",
+      "scorers_checked_at": "2026-12-13T23:15:57.921967+00:00",
+      "result": {
+        "id": "401882769",
+        "league": "esp.1",
+        "competition": "La Liga",
+        "kickoff": "2026-12-13T20:00:00+00:00",
+        "home": {
+          "name": "Real Madrid",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": 5,
+          "halftime": 1,
+          "shootout": null
+        },
+        "away": {
+          "name": "Osasuna",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Kylian Mbappé 23'",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Bernardo Silva 51' (assist: Arda Güler)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Arda Güler 69' (assist: Jude Bellingham)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Vinícius Júnior 77' (assist: Jude Bellingham)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Carlos Espí 87'",
+            "team": "home"
+          }
+        ],
+        "match_details": {
+          "venue": "Santiago Bernabéu",
+          "city": "Madrid",
+          "country": "Spain",
+          "attendance": 68106,
+          "events": [
+            {
+              "minute": "20'",
+              "type": "Yellow Card",
+              "text": "🟨 Raúl Moro (Osasuna)"
+            },
+            {
+              "minute": "23'",
+              "type": "Penalty - Scored",
+              "text": "⚽ Kylian Mbappé (penalty)"
+            },
+            {
+              "minute": "27'",
+              "type": "Yellow Card",
+              "text": "🟨 Valentin Rosier (Osasuna)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Osasuna. Iñigo Arguibide for Valentin Rosier"
+            },
+            {
+              "minute": "51'",
+              "type": "Goal",
+              "text": "⚽ Bernardo Silva (assist Arda Güler)"
+            },
+            {
+              "minute": "58'",
+              "type": "Substitution",
+              "text": "🔁 Osasuna. Romain Del Castillo for Jon Moncayola"
+            },
+            {
+              "minute": "69'",
+              "type": "Goal",
+              "text": "⚽ Arda Güler (assist Jude Bellingham)"
+            },
+            {
+              "minute": "73'",
+              "type": "Yellow Card",
+              "text": "🟨 Álvaro Carreras (Real Madrid)"
+            },
+            {
+              "minute": "73'",
+              "type": "Substitution",
+              "text": "🔁 Osasuna. Raúl García for Ante Budimir"
+            },
+            {
+              "minute": "73'",
+              "type": "Substitution",
+              "text": "🔁 Osasuna. Rockson Yeboah for Enzo Boyomo"
+            },
+            {
+              "minute": "77'",
+              "type": "Goal",
+              "text": "⚽ Vinícius Júnior (assist Jude Bellingham)"
+            },
+            {
+              "minute": "78'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Brahim Díaz for Kylian Mbappé"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Carlos Espí for Jude Bellingham"
+            },
+            {
+              "minute": "79'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Endrick for Arda Güler"
+            },
+            {
+              "minute": "80'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Thiago Pitarch for Bernardo Silva"
+            },
+            {
+              "minute": "82'",
+              "type": "Substitution",
+              "text": "🔁 Osasuna. Jonathan Dubasin for Raúl Moro"
+            },
+            {
+              "minute": "82'",
+              "type": "Substitution",
+              "text": "🔁 Real Madrid. Ferland Mendy for Álvaro Carreras"
+            },
+            {
+              "minute": "87'",
+              "type": "Goal",
+              "text": "⚽ Carlos Espí"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "63.7",
+                "raw": "63.7"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "29",
+                "raw": "29"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "516",
+                "raw": "516"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "567",
+                "raw": "567"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "35",
+                "raw": "35"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "28",
+                "raw": "28"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "12",
+                "raw": "12"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "17",
+                "raw": "17"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "36.3",
+                "raw": "36.3"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.0",
+                "raw": "0.0"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "259",
+                "raw": "259"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "321",
+                "raw": "321"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "12",
+                "raw": "12"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "37",
+                "raw": "37"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "15",
+                "raw": "15"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "23",
+                "raw": "23"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "23",
+                "raw": "23"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Real Madrid",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Thibaut Courtois",
+                "Dean Huijsen",
+                "Antonio Rüdiger",
+                "Álvaro Carreras",
+                "Federico Valverde",
+                "Jude Bellingham",
+                "Eduardo Camavinga",
+                "Bernardo Silva",
+                "Kylian Mbappé",
+                "Vinícius Júnior",
+                "Arda Güler"
+              ]
+            },
+            "away": {
+              "team": "Osasuna",
+              "formation": "5-3-2",
+              "starters": [
+                "Sergio Herrera",
+                "Alejandro Catena",
+                "Jorge Herrando",
+                "Enzo Boyomo",
+                "Diego Rico",
+                "Valentin Rosier",
+                "Lucas Torró",
+                "Aimar Oroz",
+                "Jon Moncayola",
+                "Raúl Moro",
+                "Ante Budimir"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Real Madrid",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Arda Güler",
+                  "value": "8"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Álvaro Carreras",
+                  "value": "65"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Dean Huijsen",
+                  "value": "13"
+                }
+              ]
+            },
+            {
+              "team": "Osasuna",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Ante Budimir",
+                  "value": "2"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Aimar Oroz",
+                  "value": "36"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Alejandro Catena",
+                  "value": "10"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Sergio Herrera",
+                  "value": "5"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "ESPN Deportes",
+            "ESPN+"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/97.png\", \"name\": \"Osasuna\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/86.png\", \"name\": \"Real Madrid\", \"score\": 5, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 23'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bernardo Silva 51' (assist: Arda G\\u00fcler)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Arda G\\u00fcler 69' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Vin\\u00edcius J\\u00fanior 77' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Carlos Esp\\u00ed 87'\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-13T23:15:57.921967+00:00",
+      "correction_check_due_at": "2026-12-14T23:15:57.921967+00:00",
+      "updated_at": "2026-12-13T23:15:57.921967+00:00"
     }
   }
 }
