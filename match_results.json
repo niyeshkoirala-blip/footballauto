@@ -35778,9 +35778,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 2,
+          "attempts": 3,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-13T22:21:20.853489+00:00"
+          "next_attempt_at": "2026-12-13T22:36:22.666298+00:00"
         }
       },
       "created_at": "2026-12-13T01:45:28.818021+00:00",
@@ -36336,7 +36336,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/384.png\", \"name\": \"Crystal Palace\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 35' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 59' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Bryan Mbeumo 81' (assist: Marcus Rashford)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T22:15:10.742937+00:00",
       "correction_check_due_at": "2026-12-14T22:15:10.742937+00:00",
-      "updated_at": "2026-12-13T22:16:20.853489+00:00"
+      "updated_at": "2026-12-13T22:21:22.666298+00:00"
     },
     "401876368": {
       "fixture": {
