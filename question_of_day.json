@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 7,
+  "next_index": 8,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -150,7 +150,8 @@
     "e9b8b551e29b4d8cb4c771da25b30ff887a4b72d3a29894fd0bc34b984e31a21",
     "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5",
     "54443bc22863562033f99939bac8a7b06b1152f2e7acd5e052eab9f409a987af",
-    "2001b4120d4fe8f1b4d2ba1a2d0f56598116d1617b5b493c93500479e89175b8"
+    "2001b4120d4fe8f1b4d2ba1a2d0f56598116d1617b5b493c93500479e89175b8",
+    "a0a6f3a31362122e1b68a4b40003b4ee89a5a24902055cef18ed00bbfbca2e29"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -159,7 +160,8 @@
     "UEFA_CL_group_stage_start",
     "1974_World_Cup_host",
     "BallonDor_1988_winner",
-    "Real_Madrid_consecutive_CL_titles"
+    "Real_Madrid_consecutive_CL_titles",
+    "1999_CL_final_winner_goal"
   ],
   "days": {
     "2026-12-07": {
@@ -265,6 +267,21 @@
       "photo_id": "1205292719333556_122135738625378089",
       "photo_comment_done": true,
       "reel_id": "1479826140974590",
+      "reel_comment_done": true
+    },
+    "2026-12-14": {
+      "question": {
+        "question": "Who scored the winning goal in the 1999 UEFA Champions League final?",
+        "answer": "Dennis Bergkamp",
+        "fact_key": "1999_CL_final_winner_goal",
+        "source_url": "https://www.uefa.com/uefachampionsleague/history/season=1999/matches/round=1345/match=59981/",
+        "fingerprint": "a0a6f3a31362122e1b68a4b40003b4ee89a5a24902055cef18ed00bbfbca2e29"
+      },
+      "caption_copy": "Watch as the crowd struts onto the field, their trivia swagger louder than a stadium roar. Who will claim the title of the ultimate know‑it‑all?",
+      "image_brief": "Watch as the crowd struts onto the field, their trivia swagger louder than a stadium...",
+      "photo_id": "1205292719333556_122135891517378089",
+      "photo_comment_done": true,
+      "reel_id": "1475431531406636",
       "reel_comment_done": true
     }
   }
