@@ -37494,9 +37494,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 1,
+          "attempts": 2,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-13T23:16:57.921967+00:00"
+          "next_attempt_at": "2026-12-13T23:22:03.588823+00:00"
         }
       },
       "created_at": "2026-12-13T01:45:28.818021+00:00",
@@ -38076,7 +38076,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/97.png\", \"name\": \"Osasuna\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/86.png\", \"name\": \"Real Madrid\", \"score\": 5, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 23'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bernardo Silva 51' (assist: Arda G\\u00fcler)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Arda G\\u00fcler 69' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Vin\\u00edcius J\\u00fanior 77' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Carlos Esp\\u00ed 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T23:15:57.921967+00:00",
       "correction_check_due_at": "2026-12-14T23:15:57.921967+00:00",
-      "updated_at": "2026-12-13T23:15:57.921967+00:00"
+      "updated_at": "2026-12-13T23:17:03.588823+00:00"
     }
   }
 }
