@@ -35767,13 +35767,576 @@
         "home": "Crystal Palace",
         "away": "Manchester United"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135886621378089",
+          "photo_id": "122135886591378089",
+          "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/938170728_122135886597378089_4126590399315650498_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=lnu8wsv1WEAQ7kNvwEeV9ZD&_nc_oc=AdpjkA59MBH5KRtVp7o0jJEZF1uvncopvUGhiEWKTP36I6fXom5nrxEa5UoGknY_Hk8&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AMAeTUEEAAAA&_nc_gid=5BegwmsfKUkCk9hFtSM5IQ&_nc_tpa=Q5bMBQLJZKH6ET-briQKHTwgbpgaBExxW2GaPfpWuAHDTurHrtl0d1NGgPF7U1xcZ6KFu1h2D9XCQWMXeA&oh=00_AQWn3sUWHYVE9_r91a_vAfISDMOPBMa5b8WQqcvfoTj1Gg&oe=6B24F7A0",
+          "published_at": "2026-12-13T22:15:10.742937+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-13T22:16:10.742937+00:00"
+        }
       },
       "created_at": "2026-12-13T01:45:28.818021+00:00",
-      "next_result_check_at": "2026-12-13T22:15:00+00:00"
+      "next_result_check_at": "2026-12-13T22:15:00+00:00",
+      "scorers_checked_at": "2026-12-13T22:15:10.742937+00:00",
+      "result": {
+        "id": "401879207",
+        "league": "eng.1",
+        "competition": "Premier League",
+        "kickoff": "2026-12-13T19:00:00+00:00",
+        "home": {
+          "name": "Crystal Palace",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "score": 2,
+          "halftime": 1,
+          "shootout": null
+        },
+        "away": {
+          "name": "Manchester United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+          "score": 1,
+          "halftime": 0,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Jean-Philippe Mateta 35' (assist: Darío Osorio)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Jean-Philippe Mateta 59' (assist: Darío Osorio)",
+            "team": "home"
+          },
+          {
+            "text": "⚽ Bryan Mbeumo 81' (assist: Marcus Rashford)",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "Selhurst Park",
+          "city": "London",
+          "country": "England",
+          "attendance": 0,
+          "events": [
+            {
+              "minute": "14'",
+              "type": "Yellow Card",
+              "text": "🟨 Yéremy Pino (Crystal Palace)"
+            },
+            {
+              "minute": "35'",
+              "type": "Goal",
+              "text": "⚽ Jean-Philippe Mateta (assist Darío Osorio)"
+            },
+            {
+              "minute": "45'",
+              "type": "Substitution",
+              "text": "🔁 Manchester United. Marcus Rashford for Joshua Zirkzee"
+            },
+            {
+              "minute": "59'",
+              "type": "Goal",
+              "text": "⚽ Jean-Philippe Mateta (assist Darío Osorio)"
+            },
+            {
+              "minute": "61'",
+              "type": "Yellow Card",
+              "text": "🟨 Bryan Mbeumo (Manchester United)"
+            },
+            {
+              "minute": "63'",
+              "type": "Substitution",
+              "text": "🔁 Manchester United. Kobbie Mainoo for Youri Tielemans"
+            },
+            {
+              "minute": "63'",
+              "type": "Substitution",
+              "text": "🔁 Manchester United. Patrick Dorgu for Ayden Heaven"
+            },
+            {
+              "minute": "72'",
+              "type": "Substitution",
+              "text": "🔁 Manchester United. Shea Lacey for Andrey Santos"
+            },
+            {
+              "minute": "72'",
+              "type": "Substitution",
+              "text": "🔁 Crystal Palace. Anan Khalaili for Óscar Mingueza because of an injury"
+            },
+            {
+              "minute": "77'",
+              "type": "Substitution",
+              "text": "🔁 Crystal Palace. Jefferson Lerma for Darío Osorio"
+            },
+            {
+              "minute": "81'",
+              "type": "Goal",
+              "text": "⚽ Bryan Mbeumo (assist Marcus Rashford)"
+            },
+            {
+              "minute": "86'",
+              "type": "Substitution",
+              "text": "🔁 Crystal Palace. Dwight McNeil for Yéremy Pino"
+            },
+            {
+              "minute": "87'",
+              "type": "Substitution",
+              "text": "🔁 Manchester United. Amad Diallo for Diogo Dalot"
+            },
+            {
+              "minute": "90'+6'",
+              "type": "Yellow Card",
+              "text": "🟨 Daichi Kamada (Crystal Palace)"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "36",
+                "raw": "36"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "289",
+                "raw": "289"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "366",
+                "raw": "366"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "61",
+                "raw": "61"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "24",
+                "raw": "24"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "19",
+                "raw": "19"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "39",
+                "raw": "39"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "39",
+                "raw": "39"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "64",
+                "raw": "64"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "25",
+                "raw": "25"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "556",
+                "raw": "556"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "638",
+                "raw": "638"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "27",
+                "raw": "27"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "37",
+                "raw": "37"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "7",
+                "raw": "7"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "16",
+                "raw": "16"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "16",
+                "raw": "16"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Crystal Palace",
+              "formation": "3-4-2-1",
+              "starters": [
+                "Dean Henderson",
+                "Axel Disasi",
+                "Jaydee Canvot",
+                "Chris Richards",
+                "Daichi Kamada",
+                "Adam Wharton",
+                "Ben Chilwell",
+                "Óscar Mingueza",
+                "Jean-Philippe Mateta",
+                "Yéremy Pino",
+                "Darío Osorio"
+              ]
+            },
+            "away": {
+              "team": "Manchester United",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Senne Lammens",
+                "Ayden Heaven",
+                "Harry Maguire",
+                "Luke Shaw",
+                "Diogo Dalot",
+                "Bruno Fernandes",
+                "Andrey Santos",
+                "Youri Tielemans",
+                "Joshua Zirkzee",
+                "Mason Mount",
+                "Bryan Mbeumo"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Crystal Palace",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Jean-Philippe Mateta",
+                  "value": "6"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Jaydee Canvot",
+                  "value": "38"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Axel Disasi",
+                  "value": "16"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Dean Henderson",
+                  "value": "7"
+                }
+              ]
+            },
+            {
+              "team": "Manchester United",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Harry Maguire",
+                  "value": "7"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Harry Maguire",
+                  "value": "70"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Diogo Dalot",
+                  "value": "8"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Senne Lammens",
+                  "value": "2"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "USA Net"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/384.png\", \"name\": \"Crystal Palace\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 35' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 59' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Bryan Mbeumo 81' (assist: Marcus Rashford)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-13T22:15:10.742937+00:00",
+      "correction_check_due_at": "2026-12-14T22:15:10.742937+00:00",
+      "updated_at": "2026-12-13T22:15:10.742937+00:00"
     },
     "401876368": {
       "fixture": {
