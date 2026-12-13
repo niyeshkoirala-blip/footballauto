@@ -35177,13 +35177,586 @@
         "home": "Werder Bremen",
         "away": "Bayer Leverkusen"
       },
-      "status": "monitoring",
+      "status": "confirmed_final",
       "platforms": {
-        "facebook": {},
-        "instagram": {}
+        "facebook": {
+          "status": "published",
+          "post_id": "1205292719333556_122135883921378089",
+          "photo_id": "122135883897378089",
+          "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/938251669_122135883903378089_8375668184034540834_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e5c1b6&_nc_ohc=tu07KCKg55YQ7kNvwGPoKBv&_nc_oc=AdrcsWmJsm7yRFyrNkEQQDXn2yrcZz79hVkJoJ-oX54gWPot0HEjCr7BwuodQjwohNc&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&edm=AMAeTUEEAAAA&_nc_gid=liCo5BqdIFSOQ7xQSkklvg&_nc_tpa=Q5bMBQKFhwFsU4oomYGZA4Cvta33ikbrpi19VGMkpZ3gbRT-sCwEtuN6lkLd10nK1HAD8tBSfPuXOQ8JHg&oh=00_AQWIpPiHTArc8j3iV7qibQIc3f1OmVO-6yIhKGbC6GZ6Hg&oe=6B24EBFD",
+          "published_at": "2026-12-13T21:45:22.442145+00:00"
+        },
+        "instagram": {
+          "status": "retry",
+          "attempts": 1,
+          "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
+          "next_attempt_at": "2026-12-13T21:46:22.442145+00:00"
+        }
       },
       "created_at": "2026-12-13T01:45:28.818021+00:00",
-      "next_result_check_at": "2026-12-13T21:45:00+00:00"
+      "next_result_check_at": "2026-12-13T21:45:00+00:00",
+      "scorers_checked_at": "2026-12-13T21:45:22.442145+00:00",
+      "result": {
+        "id": "401884702",
+        "league": "ger.1",
+        "competition": "Bundesliga",
+        "kickoff": "2026-12-13T18:30:00+00:00",
+        "home": {
+          "name": "Werder Bremen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+          "score": 0,
+          "halftime": 0,
+          "shootout": null
+        },
+        "away": {
+          "name": "Bayer Leverkusen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "score": 3,
+          "halftime": 1,
+          "shootout": null
+        },
+        "status": "FT",
+        "status_detail": "FT",
+        "scorers": [
+          {
+            "text": "⚽ Christian Kofane 26' (assist: Moussa Diaby)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Afonso Moreira 51' (assist: Ibrahim Maza)",
+            "team": "away"
+          },
+          {
+            "text": "⚽ Malik Tillman 88' (assist: Aleix García)",
+            "team": "away"
+          }
+        ],
+        "match_details": {
+          "venue": "Weserstadion",
+          "city": "Bremen",
+          "country": "Germany",
+          "attendance": 40157,
+          "events": [
+            {
+              "minute": "24'",
+              "type": "Yellow Card",
+              "text": "🟨 Aleix García (Bayer 04 Leverkusen)"
+            },
+            {
+              "minute": "26'",
+              "type": "Goal",
+              "text": "⚽ Christian Kofane (assist Moussa Diaby)"
+            },
+            {
+              "minute": "31'",
+              "type": "Substitution",
+              "text": "🔁 Werder Bremen. Senne Lynen for Youri Regeer because of an injury"
+            },
+            {
+              "minute": "44'",
+              "type": "Yellow Card",
+              "text": "🟨 Marco Friedl (Werder Bremen)"
+            },
+            {
+              "minute": "51'",
+              "type": "Goal",
+              "text": "⚽ Afonso Moreira (assist Ibrahim Maza)"
+            },
+            {
+              "minute": "60'",
+              "type": "Substitution",
+              "text": "🔁 Werder Bremen. Cedric Itten for Arthur"
+            },
+            {
+              "minute": "66'",
+              "type": "Substitution",
+              "text": "🔁 Bayer 04 Leverkusen. Nathan Tella for Moussa Diaby"
+            },
+            {
+              "minute": "74'",
+              "type": "Red Card",
+              "text": "🟥 Second yellow card to Marco Friedl (Werder Bremen) for a bad foul."
+            },
+            {
+              "minute": "78'",
+              "type": "Yellow Card",
+              "text": "🟨 Senne Lynen (Werder Bremen)"
+            },
+            {
+              "minute": "78'",
+              "type": "Yellow Card",
+              "text": "🟨 Jarell Quansah (Bayer 04 Leverkusen)"
+            },
+            {
+              "minute": "82'",
+              "type": "Substitution",
+              "text": "🔁 Werder Bremen. Oskar Wójcik for Chuki"
+            },
+            {
+              "minute": "82'",
+              "type": "Substitution",
+              "text": "🔁 Werder Bremen. Justin Njinmah for Marco Grüll"
+            },
+            {
+              "minute": "84'",
+              "type": "Substitution",
+              "text": "🔁 Bayer 04 Leverkusen. Malik Tillman for Ibrahim Maza"
+            },
+            {
+              "minute": "84'",
+              "type": "Substitution",
+              "text": "🔁 Bayer 04 Leverkusen. Guéla Doué for Jarell Quansah"
+            },
+            {
+              "minute": "88'",
+              "type": "Goal",
+              "text": "⚽ Malik Tillman (assist Aleix García)"
+            },
+            {
+              "minute": "89'",
+              "type": "Substitution",
+              "text": "🔁 Bayer 04 Leverkusen. Montrell Culbreath for Afonso Moreira"
+            }
+          ],
+          "team_stats": {
+            "home": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "39.4",
+                "raw": "39.4"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "10",
+                "raw": "10"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "342",
+                "raw": "342"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "411",
+                "raw": "411"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "14",
+                "raw": "14"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.4",
+                "raw": "0.4"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "52",
+                "raw": "52"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "27",
+                "raw": "27"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.5",
+                "raw": "0.5"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "13",
+                "raw": "13"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "21",
+                "raw": "21"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "21",
+                "raw": "21"
+              }
+            ],
+            "away": [
+              {
+                "name": "foulsCommitted",
+                "label": "Fouls",
+                "value": "8",
+                "raw": "8"
+              },
+              {
+                "name": "yellowCards",
+                "label": "Yellow Cards",
+                "value": "2",
+                "raw": "2"
+              },
+              {
+                "name": "redCards",
+                "label": "Red Cards",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "offsides",
+                "label": "Offsides",
+                "value": "1",
+                "raw": "1"
+              },
+              {
+                "name": "wonCorners",
+                "label": "Corner Kicks",
+                "value": "6",
+                "raw": "6"
+              },
+              {
+                "name": "saves",
+                "label": "Saves",
+                "value": "3",
+                "raw": "3"
+              },
+              {
+                "name": "possessionPct",
+                "label": "Possession",
+                "value": "60.6",
+                "raw": "60.6"
+              },
+              {
+                "name": "totalShots",
+                "label": "SHOTS",
+                "value": "18",
+                "raw": "18"
+              },
+              {
+                "name": "shotsOnTarget",
+                "label": "ON GOAL",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "shotPct",
+                "label": "On Target %",
+                "value": "0.3",
+                "raw": "0.3"
+              },
+              {
+                "name": "penaltyKickGoals",
+                "label": "Penalty Goals",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "penaltyKickShots",
+                "label": "Penalty Kicks Taken",
+                "value": "0",
+                "raw": "0"
+              },
+              {
+                "name": "accuratePasses",
+                "label": "Accurate Passes",
+                "value": "578",
+                "raw": "578"
+              },
+              {
+                "name": "totalPasses",
+                "label": "Passes",
+                "value": "632",
+                "raw": "632"
+              },
+              {
+                "name": "passPct",
+                "label": "Pass Completion %",
+                "value": "0.9",
+                "raw": "0.9"
+              },
+              {
+                "name": "accurateCrosses",
+                "label": "Accurate Crosses",
+                "value": "4",
+                "raw": "4"
+              },
+              {
+                "name": "totalCrosses",
+                "label": "Crosses",
+                "value": "20",
+                "raw": "20"
+              },
+              {
+                "name": "crossPct",
+                "label": "Cross %",
+                "value": "0.2",
+                "raw": "0.2"
+              },
+              {
+                "name": "totalLongBalls",
+                "label": "Long Balls",
+                "value": "53",
+                "raw": "53"
+              },
+              {
+                "name": "accurateLongBalls",
+                "label": "Accurate Long Balls",
+                "value": "33",
+                "raw": "33"
+              },
+              {
+                "name": "longballPct",
+                "label": "Long Balls %",
+                "value": "0.6",
+                "raw": "0.6"
+              },
+              {
+                "name": "blockedShots",
+                "label": "Blocked Shots",
+                "value": "5",
+                "raw": "5"
+              },
+              {
+                "name": "effectiveTackles",
+                "label": "Effective Tackles",
+                "value": "9",
+                "raw": "9"
+              },
+              {
+                "name": "totalTackles",
+                "label": "Tackles",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "tacklePct",
+                "label": "Tackle %",
+                "value": "0.8",
+                "raw": "0.8"
+              },
+              {
+                "name": "interceptions",
+                "label": "Interceptions",
+                "value": "11",
+                "raw": "11"
+              },
+              {
+                "name": "effectiveClearance",
+                "label": "Effective Clearances",
+                "value": "20",
+                "raw": "20"
+              },
+              {
+                "name": "totalClearance",
+                "label": "Clearances",
+                "value": "20",
+                "raw": "20"
+              }
+            ]
+          },
+          "lineups": {
+            "home": {
+              "team": "Werder Bremen",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Karl Hein",
+                "Marco Friedl",
+                "Amos Pieper",
+                "Mick Schmetgens",
+                "Arthur",
+                "Chuki",
+                "Youri Regeer",
+                "Ludovit Reis",
+                "Niclas Füllkrug",
+                "Marco Grüll",
+                "Eren Dinkci"
+              ]
+            },
+            "away": {
+              "team": "Bayer Leverkusen",
+              "formation": "4-2-3-1",
+              "starters": [
+                "Mark Flekken",
+                "Edmond Tapsoba",
+                "Loïc Badé",
+                "Miguel Gutiérrez",
+                "Jarell Quansah",
+                "Ibrahim Maza",
+                "Aleix García",
+                "Ezequiel Fernández",
+                "Christian Kofane",
+                "Afonso Moreira",
+                "Moussa Diaby"
+              ]
+            }
+          },
+          "player_leaders": [
+            {
+              "team": "Werder Bremen",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Niclas Füllkrug",
+                  "value": "4"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Marco Friedl",
+                  "value": "58"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Marco Friedl",
+                  "value": "11"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Karl Hein",
+                  "value": "2"
+                }
+              ]
+            },
+            {
+              "team": "Bayer Leverkusen",
+              "leaders": [
+                {
+                  "category": "Total Shots",
+                  "player": "Ibrahim Maza",
+                  "value": "5"
+                },
+                {
+                  "category": "Accurate Passes",
+                  "player": "Aleix García",
+                  "value": "117"
+                },
+                {
+                  "category": "Defensive Interventions",
+                  "player": "Loïc Badé",
+                  "value": "18"
+                },
+                {
+                  "category": "Saves",
+                  "player": "Mark Flekken",
+                  "value": "3"
+                }
+              ]
+            }
+          ],
+          "broadcasts": [
+            "Fandango"
+          ]
+        }
+      },
+      "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/131.png\", \"name\": \"Bayer Leverkusen\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/137.png\", \"name\": \"Werder Bremen\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Christian Kofane 26' (assist: Moussa Diaby)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Afonso Moreira 51' (assist: Ibrahim Maza)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Malik Tillman 88' (assist: Aleix Garc\\u00eda)\"}], \"status\": \"FT\"}",
+      "final_seen_at": "2026-12-13T21:45:22.442145+00:00",
+      "correction_check_due_at": "2026-12-14T21:45:22.442145+00:00",
+      "updated_at": "2026-12-13T21:45:22.442145+00:00"
     },
     "401879207": {
       "fixture": {
