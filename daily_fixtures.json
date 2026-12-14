@@ -589,6 +589,46 @@
       "status": "published",
       "post_id": "1205292719333556_122135749755378089",
       "published_at": "2026-12-13T08:00:14.804699+05:45"
+    },
+    "2026-12-14": {
+      "window_start": "2026-12-14T07:30:00+05:45",
+      "window_end": "2026-12-15T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401875032",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-14T17:30:00+00:00",
+          "home": "Atalanta",
+          "away": "Genoa"
+        },
+        {
+          "id": "401874783",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-14T19:45:00+00:00",
+          "home": "Juventus",
+          "away": "Monza"
+        },
+        {
+          "id": "401882772",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-14T20:00:00+00:00",
+          "home": "Espanyol",
+          "away": "Celta Vigo"
+        },
+        {
+          "id": "401879205",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-14T20:00:00+00:00",
+          "home": "Hull City",
+          "away": "Tottenham Hotspur"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
