@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 8,
+  "next_index": 9,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -151,7 +151,8 @@
     "6c7aae5a11ebf434892038e1ebcbd612e3af8220994e4c87b7a59de3d13854d5",
     "54443bc22863562033f99939bac8a7b06b1152f2e7acd5e052eab9f409a987af",
     "2001b4120d4fe8f1b4d2ba1a2d0f56598116d1617b5b493c93500479e89175b8",
-    "a0a6f3a31362122e1b68a4b40003b4ee89a5a24902055cef18ed00bbfbca2e29"
+    "a0a6f3a31362122e1b68a4b40003b4ee89a5a24902055cef18ed00bbfbca2e29",
+    "7791a9f90722b9b08b884b1a0db0b9dcedfa1b6d24e2173c29814c781a43c4d4"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -161,7 +162,8 @@
     "1974_World_Cup_host",
     "BallonDor_1988_winner",
     "Real_Madrid_consecutive_CL_titles",
-    "1999_CL_final_winner_goal"
+    "1999_CL_final_winner_goal",
+    "Ahmed_Hassan_most_caps"
   ],
   "days": {
     "2026-12-07": {
@@ -282,6 +284,21 @@
       "photo_id": "1205292719333556_122135891517378089",
       "photo_comment_done": true,
       "reel_id": "1475431531406636",
+      "reel_comment_done": true
+    },
+    "2026-12-15": {
+      "question": {
+        "question": "Who holds the record for most international caps?",
+        "answer": "Ahmed Hassan (184 caps)",
+        "fact_key": "Ahmed_Hassan_most_caps",
+        "source_url": "https://en.wikipedia.org/wiki/Ahmed_Hassan",
+        "fingerprint": "7791a9f90722b9b08b884b1a0db0b9dcedfa1b6d24e2173c29814c781a43c4d4"
+      },
+      "caption_copy": "Get ready for the ultimate showdown of swagger—fans will parade their trivia confidence so loudly the stadium’s lights will have to dim to avoid an overload of bravado!",
+      "image_brief": "Get ready for the ultimate showdown of swagger—fans will parade their trivia...",
+      "photo_id": "1205292719333556_122136021243378089",
+      "photo_comment_done": true,
+      "reel_id": "2241657610568567",
       "reel_comment_done": true
     }
   }
