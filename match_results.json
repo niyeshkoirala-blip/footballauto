@@ -7996,9 +7996,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -8576,7 +8576,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 4, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/86.png\", \"name\": \"Real Madrid\", \"score\": 4, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/359.png\", \"name\": \"Arsenal\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 2' (assist: Yan Diomande)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Yan Diomande 4' (assist: Eduardo Camavinga)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Martin \\u00d8degaard 13' (assist: Myles Lewis-Skelly)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 19' (assist: Federico Valverde)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Viktor Gy\\u00f6keres 38' (assist: Declan Rice)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Jude Bellingham 45'+3' (assist: Dean Huijsen)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915368": {
@@ -8599,9 +8599,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -9167,7 +9167,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/110.png\", \"name\": \"Internazionale\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/124.png\", \"name\": \"Borussia Dortmund\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Federico Dimarco 44' (assist: Lautaro Mart\\u00ednez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Serhou Guirassy 63'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Maximilian Beier 90'+5' (assist: F\\u00e1bio Silva)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915281": {
@@ -9190,9 +9190,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -9767,7 +9767,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/436.png\", \"name\": \"Fenerbahce\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/4411.png\", \"name\": \"LASK Linz\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Matteo Guendouzi 26'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Samuel Adeniran 58' (assist: Robert Ljubicic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Mason Greenwood 76' (assist: Archie Brown)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Christoph Lang 83'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915370": {
@@ -9790,9 +9790,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -10353,7 +10353,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2980.png\", \"name\": \"Bodo/Glimt\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/175.png\", \"name\": \"Lens\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Florian Thauvin 20' (assist: Florian Sotoca)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Franjo Ivanovic 34' (assist: Florian Thauvin)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Andrija Bulatovic 61' (assist: Florian Thauvin)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Florian Thauvin 68' (assist: Matthieu Udol)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915369": {
@@ -10376,9 +10376,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -10959,7 +10959,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/437.png\", \"name\": \"FC Porto\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/364.png\", \"name\": \"Liverpool\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Florian Wirtz 60' (assist: Bradley Barcola)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Pep\\u00ea 80'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Borja Sainz 89'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915366": {
@@ -10982,9 +10982,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -11541,7 +11541,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1068.png\", \"name\": \"Atl\\u00e9tico Madrid\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/148.png\", \"name\": \"PSV Eindhoven\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Alejandro Grimaldo 20'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ricardo Pepi 85'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401915365": {
@@ -11564,9 +11564,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 15,
+          "attempts": 16,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-14T14:51:18.090777+00:00"
+          "next_attempt_at": "2026-12-14T17:51:37.906578+00:00"
         }
       },
       "created_at": "2026-12-09T01:45:06.082143+00:00",
@@ -12114,7 +12114,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/166.png\", \"name\": \"Lille\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/134.png\", \"name\": \"VfB Stuttgart\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ayase Ueda 3' (assist: Soriba Diaoune)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-10T04:37:54.797351+00:00",
       "correction_check_due_at": "2026-12-11T04:37:54.797351+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00",
+      "updated_at": "2026-12-14T14:51:37.906578+00:00",
       "correction_checked_at": "2026-12-13T20:50:03.027310+00:00"
     },
     "401884704": {
@@ -12709,7 +12709,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/133.png\", \"name\": \"Schalke 04\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/127.png\", \"name\": \"Hamburg SV\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kenan Karaman 10' (assist: Nikola Katic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Moussa Sylla 11' (assist: Robin Gosens)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Hwang Hee-Chan 45'+4' (assist: Soufian El-Faouzi)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Sebastiaan Bornauw 83' (assist: Fabio Vieira)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876375": {
       "fixture": {
@@ -13280,7 +13280,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/179.png\", \"name\": \"Toulouse\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/172.png\", \"name\": \"AJ Auxerre\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ismail Diallo 49'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Christ Tap\\u00e9 79'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874775": {
       "fixture": {
@@ -13898,7 +13898,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/4057.png\", \"name\": \"Frosinone\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/118.png\", \"name\": \"Udinese\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Far\\u00e8s Ghedjemis 3' (assist: Alessio Zerbin)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Romano Schmid 10' (assist: Far\\u00e8s Ghedjemis)\"}, {\"team\": \"home\", \"text\": \"\\u26bd James Abankwah 32'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Nicol\\u00f2 Zaniolo 75' (assist: M\\u00ebrgim Vojvoda)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ilario Monterisi 90'+3' (assist: Giacomo Calo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882773": {
       "fixture": {
@@ -14456,7 +14456,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3751.png\", \"name\": \"Elche\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882771": {
       "fixture": {
@@ -15099,7 +15099,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/96.png\", \"name\": \"Alav\\u00e9s\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1538.png\", \"name\": \"Levante\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 5' (assist: Adri\\u00e1n de la Fuente)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 18'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 51' (assist: Nacho P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 56' (assist: \\u00c1ngel P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 64'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 90'+12'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874820": {
       "fixture": {
@@ -15661,7 +15661,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884709": {
       "fixture": {
@@ -16268,7 +16268,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3841.png\", \"name\": \"FC Augsburg\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 4, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/124.png\", \"name\": \"Borussia Dortmund\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Juma Bah 17'\"}, {\"team\": \"home\", \"text\": \"\\u26bd F\\u00e1bio Silva 27'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Felix Nmecha 36' (assist: Joey Veerman)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Serhou Guirassy 41' (assist: Joey Veerman)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Anton Kade 46'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Fabian Rieder 69' (assist: Robin Fellhauer)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884703": {
       "fixture": {
@@ -16861,7 +16861,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/11420.png\", \"name\": \"RB Leipzig\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/122.png\", \"name\": \"FC Cologne\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Mikey Moore 5' (assist: Borna Sosa)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Mikey Moore 32' (assist: Said El Mala)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Said El Mala 36'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Christoph Baumgartner 45'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ragnar Ache 72' (assist: Said El Mala)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884701": {
       "fixture": {
@@ -17474,7 +17474,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/10388.png\", \"name\": \"SV Elversberg\", \"score\": 4, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3307.png\", \"name\": \"SC Paderborn 07\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Lukas Petkov 43' (assist: Noel Futkeu)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Francis-Ikechukwu Onyeka 45'+1' (assist: Noel Futkeu)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Noel Futkeu 49' (assist: Lukas Petkov)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Francis-Ikechukwu Onyeka 51'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Deniz Zeitler 81' (assist: Jano Horst)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884708": {
       "fixture": {
@@ -18074,7 +18074,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/598.png\", \"name\": \"1. FC Union Berlin\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/134.png\", \"name\": \"VfB Stuttgart\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Chris F\\u00fchrich 37'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bilal El Khannouss 65'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Tom Rothe 75'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401879206": {
       "fixture": {
@@ -18655,7 +18655,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/337.png\", \"name\": \"Brentford\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/370.png\", \"name\": \"Fulham\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Jaidon Anthony 5'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Keane Lewis-Potter 12'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878744": {
       "fixture": {
@@ -19255,7 +19255,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/361.png\", \"name\": \"Newcastle United\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/373.png\", \"name\": \"Ipswich Town\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Matias Fernandez-Pardo 1' (assist: Jacob Murphy)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Matias Fernandez-Pardo 7' (assist: Jacob Murphy)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Dara O'Shea 9'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878743": {
       "fixture": {
@@ -19793,7 +19793,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/357.png\", \"name\": \"Leeds United\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/364.png\", \"name\": \"Liverpool\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882767": {
       "fixture": {
@@ -20390,7 +20390,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/101.png\", \"name\": \"Rayo Vallecano\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/102.png\", \"name\": \"Villarreal\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Nicolas P\\u00e9p\\u00e9 18' (assist: Alberto Moleiro)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Pape Gueye 90'+1' (assist: Alex Freeman)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876370": {
       "fixture": {
@@ -20961,7 +20961,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/6851.png\", \"name\": \"Paris FC\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/160.png\", \"name\": \"Paris Saint-Germain\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Vitinha 10'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Quentin Ndjantou 42' (assist: Ferran Torres)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874982": {
       "fixture": {
@@ -21538,7 +21538,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3997.png\", \"name\": \"Sassuolo\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/113.png\", \"name\": \"Lecce\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kristian Thorstvedt 34' (assist: Sulemana)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884705": {
       "fixture": {
@@ -22137,7 +22137,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/125.png\", \"name\": \"Eintracht Frankfurt\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/268.png\", \"name\": \"Borussia M\\u00f6nchengladbach\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Florian Neuhaus 6'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Younes Ebnoutalib 36'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Wael Mohya 67'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Jeremiaha Maluze 79' (assist: Can Uzun)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882770": {
       "fixture": {
@@ -22755,7 +22755,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/83.png\", \"name\": \"Barcelona\", \"score\": 6, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/99.png\", \"name\": \"M\\u00e1laga\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ferm\\u00edn L\\u00f3pez 15' (assist: Raphinha)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ferm\\u00edn L\\u00f3pez 33' (assist: Gerard Mart\\u00edn)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Raphinha 45'+4'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Gabriel Jesus 76' (assist: Jo\\u00e3o Cancelo)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Gabriel Jesus 80' (assist: Karim Adeyemi)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Karim Adeyemi 85' (assist: Alejandro Balde)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878742": {
       "fixture": {
@@ -23353,7 +23353,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/363.png\", \"name\": \"Chelsea\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/382.png\", \"name\": \"Manchester City\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Levi Colwill 20' (assist: Pedro Neto)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Erling Haaland 52' (assist: J\\u00e9r\\u00e9my Doku)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Iliman Ndiaye 62' (assist: Elliot Anderson)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Morgan Rogers 74' (assist: Pedro Neto)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Cole Palmer 78'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Levi Colwill 84'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876376": {
       "fixture": {
@@ -23933,7 +23933,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/180.png\", \"name\": \"Strasbourg\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/7868.png\", \"name\": \"Angers\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Amine El Ouazzani 45'+1' (assist: Amine Sba\\u00ef)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876374": {
       "fixture": {
@@ -24508,7 +24508,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/170.png\", \"name\": \"Troyes\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/6997.png\", \"name\": \"Brest\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kandet Diawara 90'+10'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876373": {
       "fixture": {
@@ -25097,7 +25097,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2697.png\", \"name\": \"Le Mans\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3236.png\", \"name\": \"Le Havre AC\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Josh Maja 18' (assist: Kaito Mizuta)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ismail Bouneb 70'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876371": {
       "fixture": {
@@ -25657,7 +25657,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/175.png\", \"name\": \"Lens\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2502.png\", \"name\": \"Nice\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Florian Sotoca 13' (assist: Florian Thauvin)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Samson Baidoo 53'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Jonathan Clauss 64'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874821": {
       "fixture": {
@@ -26247,7 +26247,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/107.png\", \"name\": \"Bologna\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2572.png\", \"name\": \"Como\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Lewis Ferguson 31' (assist: Juan Miranda)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Jacobo Ram\\u00f3n 70' (assist: Nico Paz)\"}, {\"team\": \"home\", \"text\": \"\\u26bd \\u00c1lex Valle 76' (assist: Tasos Douvikas)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882775": {
       "fixture": {
@@ -26814,7 +26814,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/87.png\", \"name\": \"Racing Santander\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/244.png\", \"name\": \"Real Betis\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Yassir Zabiri 30' (assist: I\\u00f1igo Vicente)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Isco 66' (assist: Aitor Ruibal)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401875007": {
       "fixture": {
@@ -27429,7 +27429,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/104.png\", \"name\": \"AS Roma\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/112.png\", \"name\": \"Lazio\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Tijjani Noslin 4' (assist: Gustav Isaksen)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Donyell Malen 31' (assist: Bryan Cristante)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Mattia Zaccagni 73'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882776": {
       "fixture": {
@@ -28029,7 +28029,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/94.png\", \"name\": \"Valencia\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1068.png\", \"name\": \"Atl\\u00e9tico Madrid\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Copete 18'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Umar Sadiq 29' (assist: Luis Rioja)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Alejandro Grimaldo 34'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Arnaut Danjuma 44'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876372": {
       "fixture": {
@@ -28615,7 +28615,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/166.png\", \"name\": \"Lille\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/273.png\", \"name\": \"Lorient\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Noah Mbamba 84' (assist: Tosin Aiyegun)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Gabin Bernardeau 90'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878746": {
       "fixture": {
@@ -29208,7 +29208,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/349.png\", \"name\": \"AFC Bournemouth\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/359.png\", \"name\": \"Arsenal\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kai Havertz 9'\"}, {\"team\": \"away\", \"text\": \"\\u26bd James Hill 32' (assist: Justin Kluivert)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Martin \\u00d8degaard 52'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bruno Guimar\\u00e3es 56'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Martin \\u00d8degaard 75' (assist: Christos Tzolis)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878745": {
       "fixture": {
@@ -29798,7 +29798,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/368.png\", \"name\": \"Everton\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/331.png\", \"name\": \"Brighton & Hove Albion\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Pascal Gross 21' (assist: Diego G\\u00f3mez)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Charalambos Kostoulas 61' (assist: Diego G\\u00f3mez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Tyler Dibling 72' (assist: Merlin R\\u00f6hl)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401878741": {
       "fixture": {
@@ -30387,7 +30387,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/393.png\", \"name\": \"Nottingham Forest\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/366.png\", \"name\": \"Sunderland\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Wilson Isidor 4' (assist: Trai Hume)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Dan Ndoye 45'+2'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Liam Delap 52' (assist: Dan Ndoye)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Luke O'Nien 61' (assist: Nordi Mukiele)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874766": {
       "fixture": {
@@ -30985,7 +30985,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/239.png\", \"name\": \"Torino\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/110.png\", \"name\": \"Internazionale\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ch\\u00e9 Adams 8' (assist: Rolando Mandragora)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Nicol\\u00f2 Barella 14' (assist: Lautaro Mart\\u00ednez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Rolando Mandragora 29' (assist: Gvidas Gineitis)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Lautaro Mart\\u00ednez 50'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Giovanni Simeone 60' (assist: Gvidas Gineitis)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Lautaro Mart\\u00ednez 89' (assist: Nicol\\u00f2 Barella)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884706": {
       "fixture": {
@@ -31593,7 +31593,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/126.png\", \"name\": \"SC Freiburg\", \"score\": 4, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2950.png\", \"name\": \"Mainz\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Ransford-Yeboah K\\u00f6nigsd\\u00f6rffer 1' (assist: Stefan Posch)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Igor Matanovic 8' (assist: Niklas Beste)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Igor Matanovic 35' (assist: Lukas K\\u00fcbler)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Niklas Beste 79'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Yuito Suzuki 86' (assist: Vincenzo Grifo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882774": {
       "fixture": {
@@ -32160,7 +32160,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/93.png\", \"name\": \"Athletic Club\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/90.png\", \"name\": \"Deportivo\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Bil Nsongo 19' (assist: Miguel Loureiro)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Diego Villares 85'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876369": {
       "fixture": {
@@ -32770,7 +32770,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/174.png\", \"name\": \"AS Monaco\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/169.png\", \"name\": \"Stade Rennais\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Eliezer Mayenda 25' (assist: Mahamadou Nagida)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Folarin Balogun 29' (assist: Matthis Abline)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Esteban Lepaul 45'+3' (assist: Mahamadou Nagida)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Folarin Balogun 67'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Arnaud Nordin 73' (assist: Mahamadou Nagida)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Boulaye Dia 78' (assist: Esteban Lepaul)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884707": {
       "fixture": {
@@ -33364,7 +33364,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/132.png\", \"name\": \"Bayern Munich\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/7911.png\", \"name\": \"TSG Hoffenheim\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Adam Hlozek 19'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nathaniel Brown 29' (assist: Lennart Karl)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Adam Hlozek 65' (assist: Wouter Burger)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Fisnik Asllani 85' (assist: Tim Lemperle)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401879208": {
       "fixture": {
@@ -33977,7 +33977,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/362.png\", \"name\": \"Aston Villa\", \"score\": 6, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/388.png\", \"name\": \"Coventry City\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Nicolas Jackson 13' (assist: John McGinn)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Johan Manzambi 18'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nicolas Jackson 49' (assist: Johan Manzambi)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Alysson 78'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Alysson 80'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Nicolas Jackson 89' (assist: Emiliano Buend\\u00eda)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401874761": {
       "fixture": {
@@ -34559,7 +34559,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/109.png\", \"name\": \"Fiorentina\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/115.png\", \"name\": \"Parma\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Nesta Elphege 38' (assist: Emanuele Valeri)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882768": {
       "fixture": {
@@ -35166,7 +35166,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2922.png\", \"name\": \"Getafe\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/89.png\", \"name\": \"Real Sociedad\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Carlos Soler 36' (assist: Orri \\u00d3skarsson)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Mikel Oyarzabal 63'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-14T13:58:53.931867+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401884702": {
       "fixture": {
@@ -35756,7 +35756,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/131.png\", \"name\": \"Bayer Leverkusen\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/137.png\", \"name\": \"Werder Bremen\", \"score\": 0, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Christian Kofane 26' (assist: Moussa Diaby)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Afonso Moreira 51' (assist: Ibrahim Maza)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Malik Tillman 88' (assist: Aleix Garc\\u00eda)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T21:45:22.442145+00:00",
       "correction_check_due_at": "2026-12-14T21:45:22.442145+00:00",
-      "updated_at": "2026-12-14T14:08:31.711872+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401879207": {
       "fixture": {
@@ -36336,7 +36336,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/360.png\", \"name\": \"Manchester United\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/384.png\", \"name\": \"Crystal Palace\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 35' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Jean-Philippe Mateta 59' (assist: Dar\\u00edo Osorio)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Bryan Mbeumo 81' (assist: Marcus Rashford)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T22:15:10.742937+00:00",
       "correction_check_due_at": "2026-12-14T22:15:10.742937+00:00",
-      "updated_at": "2026-12-14T14:38:05.317436+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401876368": {
       "fixture": {
@@ -36896,7 +36896,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/176.png\", \"name\": \"Marseille\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/167.png\", \"name\": \"Lyon\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Amine Gouiri 18' (assist: Pierre-Emile H\\u00f8jbjerg)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Zachary Athekame 27'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Amine Gouiri 35'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T23:00:02.375344+00:00",
       "correction_check_due_at": "2026-12-14T23:00:02.375344+00:00",
-      "updated_at": "2026-12-14T14:38:05.317436+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401875028": {
       "fixture": {
@@ -37472,7 +37472,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/103.png\", \"name\": \"AC Milan\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/114.png\", \"name\": \"Napoli\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Christian Pulisic 46'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Scott McTominay 52' (assist: Kevin De Bruyne)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T23:00:02.375344+00:00",
       "correction_check_due_at": "2026-12-14T23:00:02.375344+00:00",
-      "updated_at": "2026-12-14T14:38:05.317436+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401882769": {
       "fixture": {
@@ -38076,7 +38076,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/97.png\", \"name\": \"Osasuna\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/86.png\", \"name\": \"Real Madrid\", \"score\": 5, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Kylian Mbapp\\u00e9 23'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bernardo Silva 51' (assist: Arda G\\u00fcler)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Arda G\\u00fcler 69' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Vin\\u00edcius J\\u00fanior 77' (assist: Jude Bellingham)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Carlos Esp\\u00ed 87'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T23:15:57.921967+00:00",
       "correction_check_due_at": "2026-12-14T23:15:57.921967+00:00",
-      "updated_at": "2026-12-14T14:38:05.317436+00:00"
+      "updated_at": "2026-12-14T14:51:37.906578+00:00"
     },
     "401875032": {
       "fixture": {
