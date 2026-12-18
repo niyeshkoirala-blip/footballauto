@@ -681,8 +681,9 @@
           "away": "Internazionale"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122136523521378089",
+      "published_at": "2026-12-18T08:00:07.740626+05:45"
     }
   }
 }
