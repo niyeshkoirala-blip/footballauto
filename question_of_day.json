@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 12,
+  "next_index": 13,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -155,7 +155,8 @@
     "7791a9f90722b9b08b884b1a0db0b9dcedfa1b6d24e2173c29814c781a43c4d4",
     "c0bc75778dbc00853ae6b5154efd648d42a0fcc87ca0e8aa46163f38344e0c7e",
     "71e3ee19fdf7593775fcf8e743275b9a9e9226481c4ac25c8d9b40ea795d6ee4",
-    "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a"
+    "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a",
+    "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -169,7 +170,8 @@
     "Ahmed_Hassan_most_caps",
     "George_Weah_first_African_WPOY",
     "Premier_League_1992_winner",
-    "Premier_League_first_goal"
+    "Premier_League_first_goal",
+    "First_Womens_World_Cup_Winner"
   ],
   "days": {
     "2026-12-07": {
@@ -350,6 +352,21 @@
       "photo_id": "1205292719333556_122136512601378089",
       "photo_comment_done": true,
       "reel_id": "2402182087208690",
+      "reel_comment_done": true
+    },
+    "2026-12-19": {
+      "question": {
+        "question": "Which country won the first FIFA Women’s World Cup?",
+        "answer": "United States",
+        "fact_key": "First_Womens_World_Cup_Winner",
+        "source_url": "https://www.fifa.com/womensworldcup/archive/usa1991",
+        "fingerprint": "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c"
+      },
+      "caption_copy": "Witness the crowd as they strut their knowledge like a championship trophy—every shout of trivia confidence feels like a goal scored in the last minute!",
+      "image_brief": "Witness the crowd as they strut their knowledge like a championship trophy—every shout...",
+      "photo_id": "1205292719333556_122136648705378089",
+      "photo_comment_done": true,
+      "reel_id": "2434060367407094",
       "reel_comment_done": true
     }
   }
