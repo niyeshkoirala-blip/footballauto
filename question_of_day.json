@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 13,
+  "next_index": 14,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -156,7 +156,8 @@
     "c0bc75778dbc00853ae6b5154efd648d42a0fcc87ca0e8aa46163f38344e0c7e",
     "71e3ee19fdf7593775fcf8e743275b9a9e9226481c4ac25c8d9b40ea795d6ee4",
     "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a",
-    "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c"
+    "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c",
+    "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -171,7 +172,8 @@
     "George_Weah_first_African_WPOY",
     "Premier_League_1992_winner",
     "Premier_League_first_goal",
-    "First_Womens_World_Cup_Winner"
+    "First_Womens_World_Cup_Winner",
+    "Pelé_youngest_World_Cup_final_goal"
   ],
   "days": {
     "2026-12-07": {
@@ -367,6 +369,21 @@
       "photo_id": "1205292719333556_122136648705378089",
       "photo_comment_done": true,
       "reel_id": "2434060367407094",
+      "reel_comment_done": true
+    },
+    "2026-12-20": {
+      "question": {
+        "question": "Who was the youngest player to score in a World Cup final?",
+        "answer": "Pelé (17 years)",
+        "fact_key": "Pelé_youngest_World_Cup_final_goal",
+        "source_url": "https://en.wikipedia.org/wiki/P%C3%A9l%C3%A9",
+        "fingerprint": "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d"
+      },
+      "caption_copy": "Get ready for a stadium‑wide showdown of bravado, where every fan stands on the edge of their seat, proclaiming they’re the ultimate trivia master before the first question even drops.",
+      "image_brief": "Get ready for a stadium‑wide showdown of bravado, where every fan stands on the edge...",
+      "photo_id": "1205292719333556_122136806937378089",
+      "photo_comment_done": true,
+      "reel_id": "1208451438810942",
       "reel_comment_done": true
     }
   }
