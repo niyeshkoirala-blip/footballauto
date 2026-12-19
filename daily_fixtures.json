@@ -684,6 +684,150 @@
       "status": "published",
       "post_id": "1205292719333556_122136523521378089",
       "published_at": "2026-12-18T08:00:07.740626+05:45"
+    },
+    "2026-12-19": {
+      "window_start": "2026-12-19T07:30:00+05:45",
+      "window_end": "2026-12-20T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401879203",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-19T12:30:00+00:00",
+          "home": "Brentford",
+          "away": "Newcastle United"
+        },
+        {
+          "id": "401882758",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-19T13:00:00+00:00",
+          "home": "Sevilla",
+          "away": "Racing Santander"
+        },
+        {
+          "id": "401874973",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-19T14:00:00+00:00",
+          "home": "Sassuolo",
+          "away": "Parma"
+        },
+        {
+          "id": "401884698",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "home": "Bayer Leverkusen",
+          "away": "Eintracht Frankfurt"
+        },
+        {
+          "id": "401884696",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07"
+        },
+        {
+          "id": "401884695",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "home": "Mainz",
+          "away": "FC Cologne"
+        },
+        {
+          "id": "401884692",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-19T14:30:00+00:00",
+          "home": "SV Elversberg",
+          "away": "Hamburg SV"
+        },
+        {
+          "id": "401878740",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "home": "AFC Bournemouth",
+          "away": "Coventry City"
+        },
+        {
+          "id": "401879201",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "home": "Leeds United",
+          "away": "Fulham"
+        },
+        {
+          "id": "401879199",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-19T15:00:00+00:00",
+          "home": "Manchester City",
+          "away": "Hull City"
+        },
+        {
+          "id": "401882757",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-19T15:15:00+00:00",
+          "home": "Valencia",
+          "away": "Espanyol"
+        },
+        {
+          "id": "401875044",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-19T17:00:00+00:00",
+          "home": "AC Milan",
+          "away": "Como"
+        },
+        {
+          "id": "401884699",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund"
+        },
+        {
+          "id": "401882760",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "home": "Osasuna",
+          "away": "Villarreal"
+        },
+        {
+          "id": "401879200",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-19T17:30:00+00:00",
+          "home": "Liverpool",
+          "away": "Tottenham Hotspur"
+        },
+        {
+          "id": "401874813",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-19T19:45:00+00:00",
+          "home": "AS Roma",
+          "away": "Juventus"
+        },
+        {
+          "id": "401882762",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-19T20:00:00+00:00",
+          "home": "Barcelona",
+          "away": "Real Sociedad"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
