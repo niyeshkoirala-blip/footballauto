@@ -12137,9 +12137,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 42,
+          "attempts": 43,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-19T20:42:11.450791+00:00"
+          "next_attempt_at": "2026-12-19T23:42:17.956806+00:00"
         }
       },
       "created_at": "2026-12-11T01:51:14.335213+00:00",
@@ -12709,7 +12709,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/133.png\", \"name\": \"Schalke 04\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/127.png\", \"name\": \"Hamburg SV\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Kenan Karaman 10' (assist: Nikola Katic)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Moussa Sylla 11' (assist: Robin Gosens)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Hwang Hee-Chan 45'+4' (assist: Soufian El-Faouzi)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Sebastiaan Bornauw 83' (assist: Fabio Vieira)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-19T20:10:06.682525+00:00",
+      "updated_at": "2026-12-19T20:42:17.956806+00:00",
       "correction_checked_at": "2026-12-16T02:34:25.342941+00:00"
     },
     "401876375": {
