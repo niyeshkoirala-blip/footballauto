@@ -826,8 +826,9 @@
           "away": "Real Sociedad"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122136660867378089",
+      "published_at": "2026-12-19T08:00:11.821605+05:45"
     }
   }
 }
