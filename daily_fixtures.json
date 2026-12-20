@@ -829,6 +829,150 @@
       "status": "published",
       "post_id": "1205292719333556_122136660867378089",
       "published_at": "2026-12-19T08:00:11.821605+05:45"
+    },
+    "2026-12-20": {
+      "window_start": "2026-12-20T07:30:00+05:45",
+      "window_end": "2026-12-21T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401874836",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-20T11:30:00+00:00",
+          "home": "Fiorentina",
+          "away": "Bologna"
+        },
+        {
+          "id": "401882759",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-20T13:00:00+00:00",
+          "home": "Rayo Vallecano",
+          "away": "Málaga"
+        },
+        {
+          "id": "401878739",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "home": "Brighton & Hove Albion",
+          "away": "Ipswich Town"
+        },
+        {
+          "id": "401879198",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "home": "Nottingham Forest",
+          "away": "Everton"
+        },
+        {
+          "id": "401878738",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "home": "Sunderland",
+          "away": "Crystal Palace"
+        },
+        {
+          "id": "401874785",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "home": "Torino",
+          "away": "Cagliari"
+        },
+        {
+          "id": "401875118",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-20T14:00:00+00:00",
+          "home": "Venezia",
+          "away": "Monza"
+        },
+        {
+          "id": "401884697",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-20T14:30:00+00:00",
+          "home": "SC Freiburg",
+          "away": "VfB Stuttgart"
+        },
+        {
+          "id": "401882764",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-20T15:15:00+00:00",
+          "home": "Celta Vigo",
+          "away": "Atlético Madrid"
+        },
+        {
+          "id": "401884694",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-20T16:30:00+00:00",
+          "home": "1. FC Union Berlin",
+          "away": "TSG Hoffenheim"
+        },
+        {
+          "id": "401879204",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-20T16:30:00+00:00",
+          "home": "Arsenal",
+          "away": "Manchester United"
+        },
+        {
+          "id": "401875045",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-20T17:00:00+00:00",
+          "home": "Genoa",
+          "away": "Udinese"
+        },
+        {
+          "id": "401882766",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "home": "Alavés",
+          "away": "Elche"
+        },
+        {
+          "id": "401882761",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-20T17:30:00+00:00",
+          "home": "Getafe",
+          "away": "Levante"
+        },
+        {
+          "id": "401884693",
+          "league": "ger.1",
+          "category": "Bundesliga",
+          "kickoff": "2026-12-20T18:30:00+00:00",
+          "home": "Schalke 04",
+          "away": "Borussia Mönchengladbach"
+        },
+        {
+          "id": "401874777",
+          "league": "ita.1",
+          "category": "Serie A",
+          "kickoff": "2026-12-20T19:45:00+00:00",
+          "home": "Atalanta",
+          "away": "Napoli"
+        },
+        {
+          "id": "401882763",
+          "league": "esp.1",
+          "category": "La Liga",
+          "kickoff": "2026-12-20T20:00:00+00:00",
+          "home": "Deportivo",
+          "away": "Real Madrid"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
