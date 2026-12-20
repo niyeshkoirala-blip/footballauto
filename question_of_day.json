@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 14,
+  "next_index": 15,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -157,7 +157,8 @@
     "71e3ee19fdf7593775fcf8e743275b9a9e9226481c4ac25c8d9b40ea795d6ee4",
     "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a",
     "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c",
-    "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d"
+    "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d",
+    "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -173,7 +174,8 @@
     "Premier_League_1992_winner",
     "Premier_League_first_goal",
     "First_Womens_World_Cup_Winner",
-    "Pelé_youngest_World_Cup_final_goal"
+    "Pelé_youngest_World_Cup_final_goal",
+    "2005_CL_final_Miracle_of_Istanbul"
   ],
   "days": {
     "2026-12-07": {
@@ -384,6 +386,21 @@
       "photo_id": "1205292719333556_122136806937378089",
       "photo_comment_done": true,
       "reel_id": "1208451438810942",
+      "reel_comment_done": true
+    },
+    "2026-12-21": {
+      "question": {
+        "question": "Which club won the 2005 UEFA Champions League final known as the ‘Miracle of Istanbul’?",
+        "answer": "Liverpool",
+        "fact_key": "2005_CL_final_Miracle_of_Istanbul",
+        "source_url": "https://www.uefa.com/uefachampionsleague/history/season=2005/matches/round=2205/match=2032047/",
+        "fingerprint": "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb"
+      },
+      "caption_copy": "Brace yourselves: the arena of confident chatter is about to ignite—watch as the boldest fans parade their trivia swagger with the flair of a championship parade!",
+      "image_brief": "Brace yourselves: the arena of confident chatter is about to ignite—watch as the...",
+      "photo_id": "1205292719333556_122136981495378089",
+      "photo_comment_done": true,
+      "reel_id": "1551594283484606",
       "reel_comment_done": true
     }
   }
