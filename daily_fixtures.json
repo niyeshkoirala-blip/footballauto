@@ -971,8 +971,9 @@
           "away": "Real Madrid"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122136823953378089",
+      "published_at": "2026-12-20T08:00:28.777721+05:45"
     }
   }
 }
