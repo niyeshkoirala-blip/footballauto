@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 15,
+  "next_index": 16,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -158,7 +158,8 @@
     "3e12f8ad65dfb993b41046ce130c30d1009345fee2d36fd6b01a10a6844baa0a",
     "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c",
     "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d",
-    "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb"
+    "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb",
+    "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -175,7 +176,8 @@
     "Premier_League_first_goal",
     "First_Womens_World_Cup_Winner",
     "Pelé_youngest_World_Cup_final_goal",
-    "2005_CL_final_Miracle_of_Istanbul"
+    "2005_CL_final_Miracle_of_Istanbul",
+    "Alan_Shearer_single_Premier_League_season_record"
   ],
   "days": {
     "2026-12-07": {
@@ -401,6 +403,21 @@
       "photo_id": "1205292719333556_122136981495378089",
       "photo_comment_done": true,
       "reel_id": "1551594283484606",
+      "reel_comment_done": true
+    },
+    "2026-12-22": {
+      "question": {
+        "question": "Who holds the record for most goals in a single Premier League season?",
+        "answer": "Alan Shearer (34 goals, 1992‑93)",
+        "fact_key": "Alan_Shearer_single_Premier_League_season_record",
+        "source_url": "https://www.premierleague.com/stats/top/players/goals?se=0&ha=0",
+        "fingerprint": "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754"
+      },
+      "caption_copy": "When the crowd roars, it’s not just the goal line that’s electrified—it's the swagger of trivia champions ready to claim the crown of facts. Will their bravado hold up under the ultimate knowledge test?",
+      "image_brief": "When the crowd roars, it’s not just the goal line that’s electrified—it's the swagger...",
+      "photo_id": "1205292719333556_122137193745378089",
+      "photo_comment_done": true,
+      "reel_id": "1862280471667976",
       "reel_comment_done": true
     }
   }
