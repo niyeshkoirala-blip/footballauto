@@ -996,8 +996,9 @@
           "away": "Aston Villa"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122136993387378089",
+      "published_at": "2026-12-21T08:00:17.018039+05:45"
     }
   }
 }
