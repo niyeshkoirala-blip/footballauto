@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 16,
+  "next_index": 17,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -159,7 +159,8 @@
     "ed306a8976c79db40b856c92fd5aaeed300a9033b8e53158973e05b3b5b17d5c",
     "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d",
     "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb",
-    "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754"
+    "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754",
+    "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -177,7 +178,8 @@
     "First_Womens_World_Cup_Winner",
     "Pelé_youngest_World_Cup_final_goal",
     "2005_CL_final_Miracle_of_Istanbul",
-    "Alan_Shearer_single_Premier_League_season_record"
+    "Alan_Shearer_single_Premier_League_season_record",
+    "Just_Fontaine_world_cup_goal_record"
   ],
   "days": {
     "2026-12-07": {
@@ -418,6 +420,21 @@
       "photo_id": "1205292719333556_122137193745378089",
       "photo_comment_done": true,
       "reel_id": "1862280471667976",
+      "reel_comment_done": true
+    },
+    "2026-12-23": {
+      "question": {
+        "question": "Which player scored the most goals in a single World Cup tournament?",
+        "answer": "Just Fontaine (13 goals, 1958)",
+        "fact_key": "Just_Fontaine_world_cup_goal_record",
+        "source_url": "https://en.wikipedia.org/wiki/Just_Fontaine",
+        "fingerprint": "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e"
+      },
+      "caption_copy": "One tiny trivia question. Your group chat's self-appointed professor is up next.",
+      "image_brief": "Your trivia reputation is on the line.",
+      "photo_id": "1205292719333556_122137387305378089",
+      "photo_comment_done": true,
+      "reel_id": "1510927781181168",
       "reel_comment_done": true
     }
   }
