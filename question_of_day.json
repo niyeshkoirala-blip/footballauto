@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 17,
+  "next_index": 18,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -160,7 +160,8 @@
     "31ac5daaa40bb26932509607f32ec49ea30f3ec8d1a355099657baf4996baa4d",
     "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb",
     "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754",
-    "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e"
+    "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e",
+    "dddfc3bfc8af23162beaeb1490613c9cf31ad2ee75452264355f6bb5962793c3"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -179,7 +180,8 @@
     "Pelé_youngest_World_Cup_final_goal",
     "2005_CL_final_Miracle_of_Istanbul",
     "Alan_Shearer_single_Premier_League_season_record",
-    "Just_Fontaine_world_cup_goal_record"
+    "Just_Fontaine_world_cup_goal_record",
+    "Juventus_most_Serie_A_titles"
   ],
   "days": {
     "2026-12-07": {
@@ -435,6 +437,21 @@
       "photo_id": "1205292719333556_122137387305378089",
       "photo_comment_done": true,
       "reel_id": "1510927781181168",
+      "reel_comment_done": true
+    },
+    "2026-12-24": {
+      "question": {
+        "question": "Which club has won the most Serie A titles?",
+        "answer": "Juventus",
+        "fact_key": "Juventus_most_Serie_A_titles",
+        "source_url": "https://www.legaseriea.it/en/serie-a/history",
+        "fingerprint": "dddfc3bfc8af23162beaeb1490613c9cf31ad2ee75452264355f6bb5962793c3"
+      },
+      "caption_copy": "Brace yourselves, the stadium of trivia is about to roar. Watch as confidence kicks off like a kickoff, and see if the fans score a hat‑trick of certainty or a spectacular slip!",
+      "image_brief": "Brace yourselves, the stadium of trivia is about to roar. Watch as confidence kicks...",
+      "photo_id": "1205292719333556_122137529685378089",
+      "photo_comment_done": true,
+      "reel_id": "1524209822925865",
       "reel_comment_done": true
     }
   }
