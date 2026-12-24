@@ -142,7 +142,7 @@
       "fingerprint": "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905"
     }
   ],
-  "next_index": 18,
+  "next_index": 19,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -161,7 +161,8 @@
     "b621e9a7dbe6e3e57bbffdcd6287d851b30fc1e1b1a5e8ff7cc39c22ecbdb2bb",
     "f6bcb6ccb0a55dcdc0b0652c8de86b2382a6e723b421a2d15c767b948a165754",
     "8884708a50cdfcf84fe3b904622bb7d97b8444a303f6ec8c2c27208bf445116e",
-    "dddfc3bfc8af23162beaeb1490613c9cf31ad2ee75452264355f6bb5962793c3"
+    "dddfc3bfc8af23162beaeb1490613c9cf31ad2ee75452264355f6bb5962793c3",
+    "0fc15a7e90eac35801c7a68c70a9f5bb2d537a8263e4a7cdc4d2e50c4cb70542"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -181,7 +182,8 @@
     "2005_CL_final_Miracle_of_Istanbul",
     "Alan_Shearer_single_Premier_League_season_record",
     "Just_Fontaine_world_cup_goal_record",
-    "Juventus_most_Serie_A_titles"
+    "Juventus_most_Serie_A_titles",
+    "Messi_91_goals_calendar_year"
   ],
   "days": {
     "2026-12-07": {
@@ -452,6 +454,21 @@
       "photo_id": "1205292719333556_122137529685378089",
       "photo_comment_done": true,
       "reel_id": "1524209822925865",
+      "reel_comment_done": true
+    },
+    "2026-12-25": {
+      "question": {
+        "question": "Which player scored the most goals in a calendar year?",
+        "answer": "Lionel Messi (91 goals, 2012)",
+        "fact_key": "Messi_91_goals_calendar_year",
+        "source_url": "https://www.fifa.com/news/record-breaking-messi-2012",
+        "fingerprint": "0fc15a7e90eac35801c7a68c70a9f5bb2d537a8263e4a7cdc4d2e50c4cb70542"
+      },
+      "caption_copy": "The stadium lights flicker as fans parade their trivia swagger, each one loudly proclaiming themselves the ultimate knowledge champion—until the next question drops. Will their bravado earn them the crown, or will a single, unexpected query topple their empire?",
+      "image_brief": "The stadium lights flicker as fans parade their trivia swagger, each one loudly...",
+      "photo_id": "1205292719333556_122137713027378089",
+      "photo_comment_done": true,
+      "reel_id": "1929600688202477",
       "reel_comment_done": true
     }
   }
