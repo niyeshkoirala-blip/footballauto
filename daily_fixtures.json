@@ -1092,6 +1092,38 @@
       "status": "published",
       "post_id": "1205292719333556_122137877115378089",
       "published_at": "2026-12-26T08:00:11.512535+05:45"
+    },
+    "2026-12-27": {
+      "window_start": "2026-12-27T07:30:00+05:45",
+      "window_end": "2026-12-28T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401878736",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-27T14:00:00+00:00",
+          "home": "Coventry City",
+          "away": "Chelsea"
+        },
+        {
+          "id": "401879195",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-27T16:30:00+00:00",
+          "home": "Manchester United",
+          "away": "Nottingham Forest"
+        },
+        {
+          "id": "401878735",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-27T19:00:00+00:00",
+          "home": "Crystal Palace",
+          "away": "Arsenal"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
