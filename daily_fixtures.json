@@ -1122,8 +1122,9 @@
           "away": "Arsenal"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122138163099378089",
+      "published_at": "2026-12-27T08:00:00.334761+05:45"
     }
   }
 }
