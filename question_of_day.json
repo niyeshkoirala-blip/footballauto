@@ -142,7 +142,7 @@
       "fingerprint": "6ff921d278a7e380504dea8076e09486f5f24270c0e43402a50a6ff05fe1a569"
     }
   ],
-  "next_index": 2,
+  "next_index": 3,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -165,7 +165,8 @@
     "0fc15a7e90eac35801c7a68c70a9f5bb2d537a8263e4a7cdc4d2e50c4cb70542",
     "2c07d3809563776c562980809747794246f56451f6881221c45e5a7b0ee7f905",
     "0e29aaa3dc2098db66f38769457d5415415b571e885625f94a0467bda8150ded",
-    "235b28d03c37dab91779fe30b2490284982b0c7200ff8c29fdc12e69155687b8"
+    "235b28d03c37dab91779fe30b2490284982b0c7200ff8c29fdc12e69155687b8",
+    "885a9b9420e69c9b1d820217cca1bf7997517db7248a41c3a7d84a535445c720"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -189,7 +190,8 @@
     "Messi_91_goals_calendar_year",
     "Spain_2010_World_Cup_winner",
     "1966_World_Cup_final_winner_goal",
-    "1955_UCL_inaugural_winner"
+    "1955_UCL_inaugural_winner",
+    "Brazil_most_caps_holder"
   ],
   "days": {
     "2026-12-07": {
@@ -520,6 +522,21 @@
       "photo_id": "1205292719333556_122138405919378089",
       "photo_comment_done": true,
       "reel_id": "1645845666821880",
+      "reel_comment_done": true
+    },
+    "2026-12-29": {
+      "question": {
+        "question": "Who holds the record for most international caps for Brazil?",
+        "answer": "Cafu",
+        "fact_key": "Brazil_most_caps_holder",
+        "source_url": "https://en.wikipedia.org/wiki/Cafu",
+        "fingerprint": "885a9b9420e69c9b1d820217cca1bf7997517db7248a41c3a7d84a535445c720"
+      },
+      "caption_copy": "When the whistle blows, the crowd erupts into a symphony of self‑assured chants, each fan ready to outshine the others with their encyclopedic flair.",
+      "image_brief": "When the whistle blows, the crowd erupts into a symphony of self‑assured chants, each...",
+      "photo_id": "1205292719333556_122138612667378089",
+      "photo_comment_done": true,
+      "reel_id": "3105178353153558",
       "reel_comment_done": true
     }
   }
