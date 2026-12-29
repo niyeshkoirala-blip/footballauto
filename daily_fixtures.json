@@ -1162,8 +1162,9 @@
           "away": "Manchester City"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122138628741378089",
+      "published_at": "2026-12-29T08:00:07.142188+05:45"
     }
   }
 }
