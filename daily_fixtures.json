@@ -1227,8 +1227,9 @@
           "away": "Chelsea"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122138796921378089",
+      "published_at": "2026-12-30T08:00:29.410765+05:45"
     }
   }
 }
