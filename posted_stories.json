@@ -1,12 +1,5 @@
 {
   "posted": [
-    "a00ae601c17a8f7985dbf2f4778fdd35",
-    "2f296e0cc2fb16561c5a751e9b46f324",
-    "c069234a3c3e745d33115f418eefbb43",
-    "c64dc1cd5db897161be7e79e3e43d7da",
-    "20bb50d889c682d167a9e74f6cf0d7b3",
-    "043c9c6be2dd97a2cb05101db4d1f800",
-    "76b066b2706c36a5398184c6c4df1b16",
     "befc1c8b88a72be2600d89f3f3f50cbe",
     "28c08fafbf587f6c22487c1ab75713a9",
     "0c7826d5de4daf3c42bd916567902bf2",
@@ -999,12 +992,19 @@
     "4c8355c2f6016060fe8be175856cf0f5",
     "01066c5a6b0c97c30684037f7b0e780b",
     "f317edf8a25d8be21311a2fa622c394f",
-    "1ff0cc132545c59685c59b3e33827c25"
+    "1ff0cc132545c59685c59b3e33827c25",
+    "2cc367c901a5ace71747bce93aaac871",
+    "1a7522903d7722918f796d54fd669611",
+    "b3f2758f74cdb1cef5d472064f686ed2",
+    "007788c4f67c36c9e0448f38a52a15f5",
+    "efe0735cb88d2723a929091c48ecbac9",
+    "ada4cb2f1e92cbeb91ceef90d4faaa09",
+    "9dcf8b2876f2618d5d0f877b4287aeb3"
   ],
   "daily": {
     "2026-12-28": 16,
     "2026-12-29": 24,
-    "2026-12-30": 14
+    "2026-12-30": 21
   },
   "reels": {},
   "telegram_notified": [
