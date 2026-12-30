@@ -142,7 +142,7 @@
       "fingerprint": "6ff921d278a7e380504dea8076e09486f5f24270c0e43402a50a6ff05fe1a569"
     }
   ],
-  "next_index": 4,
+  "next_index": 5,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -167,7 +167,8 @@
     "0e29aaa3dc2098db66f38769457d5415415b571e885625f94a0467bda8150ded",
     "235b28d03c37dab91779fe30b2490284982b0c7200ff8c29fdc12e69155687b8",
     "885a9b9420e69c9b1d820217cca1bf7997517db7248a41c3a7d84a535445c720",
-    "d7eee79973c79027d428535ff5342599eb297ae768e5b7cd86af69cf1195af2f"
+    "d7eee79973c79027d428535ff5342599eb297ae768e5b7cd86af69cf1195af2f",
+    "a199ee04acd3fb87d95d11a839fd166187b1d42de1884f05f529dbc056e203df"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -193,7 +194,8 @@
     "1966_World_Cup_final_winner_goal",
     "1955_UCL_inaugural_winner",
     "Brazil_most_caps_holder",
-    "England_World_Cup_win_year"
+    "England_World_Cup_win_year",
+    "LaLiga_most_titles_club"
   ],
   "days": {
     "2026-12-07": {
@@ -554,6 +556,21 @@
       "photo_id": "1205292719333556_122138779629378089",
       "photo_comment_done": true,
       "reel_id": "2894521974281929",
+      "reel_comment_done": true
+    },
+    "2026-12-31": {
+      "question": {
+        "question": "Which club has won the most La Liga titles?",
+        "answer": "Real Madrid",
+        "fact_key": "LaLiga_most_titles_club",
+        "source_url": "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+        "fingerprint": "a199ee04acd3fb87d95d11a839fd166187b1d42de1884f05f529dbc056e203df"
+      },
+      "caption_copy": "Hold onto your scarves, because the next trivia showdown will have fans shouting confidence louder than a kickoff cheer. Will the crowd’s bravado stand up to the ultimate test of football lore?",
+      "image_brief": "Hold onto your scarves, because the next trivia showdown will have fans shouting...",
+      "photo_id": "1205292719333556_122138968437378089",
+      "photo_comment_done": true,
+      "reel_id": "1172633268706036",
       "reel_comment_done": true
     }
   }
