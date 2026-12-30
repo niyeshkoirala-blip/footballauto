@@ -1165,6 +1165,70 @@
       "status": "published",
       "post_id": "1205292719333556_122138628741378089",
       "published_at": "2026-12-29T08:00:07.142188+05:45"
+    },
+    "2026-12-30": {
+      "window_start": "2026-12-30T07:30:00+05:45",
+      "window_end": "2026-12-31T07:30:00+05:45",
+      "fixtures": [
+        {
+          "id": "401878730",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "home": "Coventry City",
+          "away": "Brentford"
+        },
+        {
+          "id": "401879193",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth"
+        },
+        {
+          "id": "401879191",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "home": "Fulham",
+          "away": "Arsenal"
+        },
+        {
+          "id": "401879188",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "home": "Manchester United",
+          "away": "Sunderland"
+        },
+        {
+          "id": "401879187",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T19:30:00+00:00",
+          "home": "Newcastle United",
+          "away": "Nottingham Forest"
+        },
+        {
+          "id": "401879194",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T20:15:00+00:00",
+          "home": "Aston Villa",
+          "away": "Liverpool"
+        },
+        {
+          "id": "401879189",
+          "league": "eng.1",
+          "category": "Premier League",
+          "kickoff": "2026-12-30T20:15:00+00:00",
+          "home": "Ipswich Town",
+          "away": "Chelsea"
+        }
+      ],
+      "status": "ready",
+      "post_id": null
     }
   }
 }
