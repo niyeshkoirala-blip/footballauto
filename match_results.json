@@ -15010,9 +15010,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 19,
+          "attempts": 20,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-31T13:07:24.972420+00:00"
+          "next_attempt_at": "2026-12-31T16:07:52.277349+00:00"
         }
       },
       "created_at": "2026-12-12T01:45:11.769516+00:00",
@@ -15631,7 +15631,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/96.png\", \"name\": \"Alav\\u00e9s\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1538.png\", \"name\": \"Levante\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 5' (assist: Adri\\u00e1n de la Fuente)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 18'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 51' (assist: Nacho P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 56' (assist: \\u00c1ngel P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 64'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 90'+12'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-31T12:23:49.683330+00:00",
+      "updated_at": "2026-12-31T13:07:52.277349+00:00",
       "correction_checked_at": "2026-12-30T16:06:21.816092+00:00"
     },
     "401874820": {
@@ -15655,9 +15655,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 19,
+          "attempts": 20,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2026-12-31T13:07:24.972420+00:00"
+          "next_attempt_at": "2026-12-31T16:07:52.277349+00:00"
         }
       },
       "created_at": "2026-12-12T01:45:11.769516+00:00",
@@ -16195,7 +16195,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2026-12-31T12:23:49.683330+00:00",
+      "updated_at": "2026-12-31T13:07:52.277349+00:00",
       "corrected_at": "2026-12-30T16:06:21.816092+00:00",
       "correction": {
         "id": "401874820",
