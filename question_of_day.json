@@ -142,7 +142,7 @@
       "fingerprint": "6ff921d278a7e380504dea8076e09486f5f24270c0e43402a50a6ff05fe1a569"
     }
   ],
-  "next_index": 5,
+  "next_index": 6,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -168,7 +168,8 @@
     "235b28d03c37dab91779fe30b2490284982b0c7200ff8c29fdc12e69155687b8",
     "885a9b9420e69c9b1d820217cca1bf7997517db7248a41c3a7d84a535445c720",
     "d7eee79973c79027d428535ff5342599eb297ae768e5b7cd86af69cf1195af2f",
-    "a199ee04acd3fb87d95d11a839fd166187b1d42de1884f05f529dbc056e203df"
+    "a199ee04acd3fb87d95d11a839fd166187b1d42de1884f05f529dbc056e203df",
+    "8d88a46c2964d499594055ad97fc8f46410a846ce673bb37606f0d57d550f17e"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -195,7 +196,8 @@
     "1955_UCL_inaugural_winner",
     "Brazil_most_caps_holder",
     "England_World_Cup_win_year",
-    "LaLiga_most_titles_club"
+    "LaLiga_most_titles_club",
+    "PremierLeague_fastest_hat_trick"
   ],
   "days": {
     "2026-12-07": {
@@ -571,6 +573,21 @@
       "photo_id": "1205292719333556_122138968437378089",
       "photo_comment_done": true,
       "reel_id": "1172633268706036",
+      "reel_comment_done": true
+    },
+    "2027-01-01": {
+      "question": {
+        "question": "Who scored the fastest hat-trick in Premier League history?",
+        "answer": "Sadio Mané",
+        "fact_key": "PremierLeague_fastest_hat_trick",
+        "source_url": "https://www.premierleague.com/news/1642021",
+        "fingerprint": "8d88a46c2964d499594055ad97fc8f46410a846ce673bb37606f0d57d550f17e"
+      },
+      "caption_copy": "When the whistle blows, the stadium erupts in a flurry of swagger—fans flaunting their trivia bravado like it’s the trophy on the table. Who will be left wondering if the real champions are those who dare to question the hype?",
+      "image_brief": "When the whistle blows, the stadium erupts in a flurry of swagger—fans flaunting their...",
+      "photo_id": "1205292719333556_122139172887378089",
+      "photo_comment_done": true,
+      "reel_id": "1193238349783220",
       "reel_comment_done": true
     }
   }
