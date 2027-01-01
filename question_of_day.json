@@ -142,7 +142,7 @@
       "fingerprint": "6ff921d278a7e380504dea8076e09486f5f24270c0e43402a50a6ff05fe1a569"
     }
   ],
-  "next_index": 6,
+  "next_index": 7,
   "seen": [
     "2ebb85435dcda2ecfbd0f2a5aab595bd1d94afebf0e1d7778fb23577c07267a5",
     "18516a311e81707ffc0319ddcd308c5d579aac43771b3bb8a0c5d3954669d478",
@@ -169,7 +169,8 @@
     "885a9b9420e69c9b1d820217cca1bf7997517db7248a41c3a7d84a535445c720",
     "d7eee79973c79027d428535ff5342599eb297ae768e5b7cd86af69cf1195af2f",
     "a199ee04acd3fb87d95d11a839fd166187b1d42de1884f05f529dbc056e203df",
-    "8d88a46c2964d499594055ad97fc8f46410a846ce673bb37606f0d57d550f17e"
+    "8d88a46c2964d499594055ad97fc8f46410a846ce673bb37606f0d57d550f17e",
+    "7cc45030096fe823dca2529f99d6d867b0b651e6a0bb13ce346cef9c001777b4"
   ],
   "used_fact_keys": [
     "Hakan_Sukur_fastest_hat_trick",
@@ -197,7 +198,8 @@
     "Brazil_most_caps_holder",
     "England_World_Cup_win_year",
     "LaLiga_most_titles_club",
-    "PremierLeague_fastest_hat_trick"
+    "PremierLeague_fastest_hat_trick",
+    "1994_World_Cup_host_country"
   ],
   "days": {
     "2026-12-07": {
@@ -588,6 +590,21 @@
       "photo_id": "1205292719333556_122139172887378089",
       "photo_comment_done": true,
       "reel_id": "1193238349783220",
+      "reel_comment_done": true
+    },
+    "2027-01-02": {
+      "question": {
+        "question": "Which country hosted the 1994 FIFA World Cup?",
+        "answer": "United States",
+        "fact_key": "1994_World_Cup_host_country",
+        "source_url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+        "fingerprint": "7cc45030096fe823dca2529f99d6d867b0b651e6a0bb13ce346cef9c001777b4"
+      },
+      "caption_copy": "Watch as the crowd transforms into a parade of self‑proclaimed trivia gurus, each chant sounding more like a lecture than a cheer— their confidence will outshine any scoreline.",
+      "image_brief": "Watch as the crowd transforms into a parade of self‑proclaimed trivia gurus, each...",
+      "photo_id": "1205292719333556_122139339741378089",
+      "photo_comment_done": true,
+      "reel_id": "1718103883228189",
       "reel_comment_done": true
     }
   }
