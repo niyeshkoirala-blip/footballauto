@@ -12732,9 +12732,9 @@
         },
         "instagram": {
           "status": "retry",
-          "attempts": 57,
+          "attempts": 58,
           "last_error": "No Instagram professional account is linked to this Facebook Page; set IG_USER_ID or link the account.",
-          "next_attempt_at": "2027-01-01T13:36:04.894596+00:00"
+          "next_attempt_at": "2027-01-01T16:36:11.461322+00:00"
         }
       },
       "created_at": "2026-12-11T01:51:14.335213+00:00",
@@ -13281,7 +13281,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/179.png\", \"name\": \"Toulouse\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/172.png\", \"name\": \"AJ Auxerre\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Ismail Diallo 49'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Christ Tap\\u00e9 79'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-26T22:23:23.795107+00:00"
     },
     "401874775": {
@@ -13900,7 +13900,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/4057.png\", \"name\": \"Frosinone\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/118.png\", \"name\": \"Udinese\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Far\\u00e8s Ghedjemis 3' (assist: Alessio Zerbin)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Romano Schmid 10' (assist: Far\\u00e8s Ghedjemis)\"}, {\"team\": \"home\", \"text\": \"\\u26bd James Abankwah 32'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Nicol\\u00f2 Zaniolo 75' (assist: M\\u00ebrgim Vojvoda)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Ilario Monterisi 90'+3' (assist: Giacomo Calo)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-28T16:40:45.342809+00:00"
     },
     "401882773": {
@@ -14460,7 +14460,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/243.png\", \"name\": \"Sevilla\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3751.png\", \"name\": \"Elche\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "corrected_at": "2026-12-28T16:40:45.342809+00:00",
       "correction": {
         "id": "401882773",
@@ -15631,7 +15631,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/96.png\", \"name\": \"Alav\\u00e9s\", \"score\": 3, \"shootout\": null}, \"home\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/1538.png\", \"name\": \"Levante\", \"score\": 3, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 5' (assist: Adri\\u00e1n de la Fuente)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 18'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Petar Ratkov 51' (assist: Nacho P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 56' (assist: \\u00c1ngel P\\u00e9rez)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 64'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Toni Mart\\u00ednez 90'+12'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-30T16:06:21.816092+00:00"
     },
     "401874820": {
@@ -16195,7 +16195,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/17530.png\", \"name\": \"Venezia\", \"score\": 0, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/2925.png\", \"name\": \"Cagliari\", \"score\": 0, \"shootout\": null}, \"scorers\": [], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "corrected_at": "2026-12-30T16:06:21.816092+00:00",
       "correction": {
         "id": "401874820",
@@ -17334,7 +17334,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3841.png\", \"name\": \"FC Augsburg\", \"score\": 2, \"shootout\": null}, \"home\": {\"halftime\": 4, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/124.png\", \"name\": \"Borussia Dortmund\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Juma Bah 17'\"}, {\"team\": \"home\", \"text\": \"\\u26bd F\\u00e1bio Silva 27'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Felix Nmecha 36' (assist: Joey Veerman)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Serhou Guirassy 41' (assist: Joey Veerman)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Anton Kade 46'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Fabian Rieder 69' (assist: Robin Fellhauer)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-31T18:00:06.697540+00:00"
     },
     "401884703": {
@@ -17928,7 +17928,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/11420.png\", \"name\": \"RB Leipzig\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 3, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/122.png\", \"name\": \"FC Cologne\", \"score\": 4, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Mikey Moore 5' (assist: Borna Sosa)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Mikey Moore 32' (assist: Said El Mala)\"}, {\"team\": \"home\", \"text\": \"\\u26bd Said El Mala 36'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Christoph Baumgartner 45'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Ragnar Ache 72' (assist: Said El Mala)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-31T18:00:06.697540+00:00"
     },
     "401884701": {
@@ -18542,7 +18542,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 2, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/10388.png\", \"name\": \"SV Elversberg\", \"score\": 4, \"shootout\": null}, \"home\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/3307.png\", \"name\": \"SC Paderborn 07\", \"score\": 1, \"shootout\": null}, \"scorers\": [{\"team\": \"away\", \"text\": \"\\u26bd Lukas Petkov 43' (assist: Noel Futkeu)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Francis-Ikechukwu Onyeka 45'+1' (assist: Noel Futkeu)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Noel Futkeu 49' (assist: Lukas Petkov)\"}, {\"team\": \"away\", \"text\": \"\\u26bd Francis-Ikechukwu Onyeka 51'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Deniz Zeitler 81' (assist: Jano Horst)\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-31T18:00:06.697540+00:00"
     },
     "401884708": {
@@ -19143,7 +19143,7 @@
       "fingerprint": "{\"away\": {\"halftime\": 0, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/598.png\", \"name\": \"1. FC Union Berlin\", \"score\": 1, \"shootout\": null}, \"home\": {\"halftime\": 1, \"logo\": \"https://a.espncdn.com/i/teamlogos/soccer/500/134.png\", \"name\": \"VfB Stuttgart\", \"score\": 2, \"shootout\": null}, \"scorers\": [{\"team\": \"home\", \"text\": \"\\u26bd Chris F\\u00fchrich 37'\"}, {\"team\": \"home\", \"text\": \"\\u26bd Bilal El Khannouss 65'\"}, {\"team\": \"away\", \"text\": \"\\u26bd Tom Rothe 75'\"}], \"status\": \"FT\"}",
       "final_seen_at": "2026-12-13T20:50:03.027310+00:00",
       "correction_check_due_at": "2026-12-14T20:50:03.027310+00:00",
-      "updated_at": "2027-01-01T13:19:52.616197+00:00",
+      "updated_at": "2027-01-01T13:36:11.461322+00:00",
       "correction_checked_at": "2026-12-31T18:00:06.697540+00:00"
     },
     "401879206": {
