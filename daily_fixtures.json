@@ -1428,8 +1428,9 @@
           "away": "Stade Rennais"
         }
       ],
-      "status": "ready",
-      "post_id": null
+      "status": "published",
+      "post_id": "1205292719333556_122139359991378089",
+      "published_at": "2027-01-02T08:00:02.912266+05:45"
     }
   }
 }
